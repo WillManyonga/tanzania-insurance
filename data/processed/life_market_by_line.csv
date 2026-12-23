@@ -1,0 +1,6 @@
+year,line,commission,gross_premium,management_expenses,source,net_premium,claims,benefits,risk_loss_ratio,claims_ratio,loss_ratio_basis,benefits_ratio
+2017,group_life,,59953000.0,,printed_market_total,,,,,,,
+2017,individual_life,,20572000.0,,printed_market_total,,,,,,,
+2017,other_life,,318000.0,,printed_market_total,,,,,,,
+2017,total_risk,,80525000.0,,sum_of_risk_lines,,,,,,,
+2018,total,24558000.0,,20571000.0,printed_market_total,,,,,,,
