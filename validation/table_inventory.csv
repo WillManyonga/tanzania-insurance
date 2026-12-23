@@ -176,10 +176,10 @@ data/raw/annual_report/2016/TZA_2016_annual_report.pdf,2016,,134,Table 3B,tz_lif
 data/raw/annual_report/2016/TZA_2016_annual_report.pdf,2016,,135,Table 3C,tz_gen_nwp,pdf_layout:insurer_rows,297
 data/raw/annual_report/2016/TZA_2016_annual_report.pdf,2016,,137-140,Table 4A,tz_gen_is,pdf_layout:insurer_cols,252
 data/raw/annual_report/2016/TZA_2016_annual_report.pdf,2016,,141,Table 4B,tz_life_is,pdf_layout:insurer_cols,35
-data/raw/annual_report/2017/TZA_2017_annual_report.pdf,2017,,56,Table 3A,tz_gen_gwp,pdf_layout:insurer_rows,297
+data/raw/annual_report/2017/TZA_2017_annual_report.pdf,2017,,56,Table 3A,tz_gen_gwp,pdf_layout:insurer_rows,286
 data/raw/annual_report/2017/TZA_2017_annual_report.pdf,2017,,58,Table 3B,tz_life_gwp,pdf_layout:insurer_rows,30
-data/raw/annual_report/2017/TZA_2017_annual_report.pdf,2017,,59,Table 3C,tz_gen_nwp,pdf_layout:insurer_rows,297
-data/raw/annual_report/2017/TZA_2017_annual_report.pdf,2017,,61-64,Table 4A,tz_gen_is,pdf_layout:insurer_cols,252
+data/raw/annual_report/2017/TZA_2017_annual_report.pdf,2017,,59,Table 3C,tz_gen_nwp,pdf_layout:insurer_rows,286
+data/raw/annual_report/2017/TZA_2017_annual_report.pdf,2017,,61-64,Table 4A,tz_gen_is,pdf_layout:insurer_cols,245
 data/raw/annual_report/2017/TZA_2017_annual_report.pdf,2017,,65,Table 4B,tz_life_is,pdf_layout:insurer_cols,35
 data/raw/annual_report/2018/TZA_2018_annual_report.pdf,2018,,68-69,Table 3A,tz_gen_gwp,pdf_layout:insurer_rows,297
 data/raw/annual_report/2018/TZA_2018_annual_report.pdf,2018,,71,Table 3B,tz_life_gwp,pdf_layout:insurer_rows,24
@@ -189,12 +189,12 @@ data/raw/annual_report/2018/TZA_2018_annual_report.pdf,2018,,78,Table 4B,tz_life
 data/raw/annual_report/2023/TZA_2023_annual_report.pdf,2023,,157,Table 3A (IFRS 17 year),tz_gen_gwp,pdf_layout:insurer_rows,0
 data/raw/annual_report/2023/TZA_2023_annual_report.pdf,2023,,159,Table 3B,tz_life_gwp,pdf_layout:insurer_rows,0
 data/raw/annual_report/2023/TZA_2023_annual_report.pdf,2023,,160-167,Table 4A (IFRS 17),tz_gen_is,pdf_layout:insurer_cols,196
-data/raw/annual_report/2023/TZA_2023_annual_report.pdf,2023,,168-170,Table 4B (IFRS 17),tz_life_is,pdf_layout:insurer_cols,49
+data/raw/annual_report/2023/TZA_2023_annual_report.pdf,2023,,168-170,Table 4B (IFRS 17),tz_life_is,pdf_layout:insurer_cols,42
 data/raw/annual_report/2024/TZA_2024_annual_report.pdf,2024,,176-179,Appendix 3A: classes down; insurers across,tz_gen_gwp,pdf_layout:class_rows,486
-data/raw/annual_report/2024/TZA_2024_annual_report.pdf,2024,,180-183,Appendix 3B (IFRS 17),tz_gen_is,pdf_layout:insurer_cols,139
+data/raw/annual_report/2024/TZA_2024_annual_report.pdf,2024,,180-183,Appendix 3B (IFRS 17),tz_gen_is,pdf_layout:insurer_cols,122
 data/raw/annual_report/2024/TZA_2024_annual_report.pdf,2024,,188,Appendix 3 life GWP (title misprints 2018),tz_life_gwp,pdf_layout:insurer_rows,25
-data/raw/annual_report/2025/TZA_2025_annual_report.pdf,2025,,209-210,Appendix 3A part 1 (starts under Appendix 2P on p209); NHIF (public health fund) left out,tz_gen_gwp,pdf_layout:insurer_rows,45
+data/raw/annual_report/2025/TZA_2025_annual_report.pdf,2025,,209-210,Appendix 3A part 1 (starts under Appendix 2P on p209); NHIF (public health fund) left out,tz_gen_gwp,pdf_layout:insurer_rows,36
 data/raw/annual_report/2025/TZA_2025_annual_report.pdf,2025,,213,Appendix 3A part 2 (p211-212 repeat it with different 2024 totals and are not read),tz_gen_gwp,pdf_layout:insurer_rows,125
-data/raw/annual_report/2025/TZA_2025_annual_report.pdf,2025,,214-219,Appendix 3B (IFRS 17),tz_gen_is,pdf_layout:insurer_cols,131
+data/raw/annual_report/2025/TZA_2025_annual_report.pdf,2025,,214-219,Appendix 3B (IFRS 17),tz_gen_is,pdf_layout:insurer_cols,134
 data/raw/annual_report/2025/TZA_2025_annual_report.pdf,2025,,229,Appendix 3D: life GWP by class (insurers across),tz_life_gwp,pdf_layout:class_rows,40
 data/raw/annual_report/2025/TZA_2025_annual_report.pdf,2025,,229-231,Appendix 3E life income statements (IFRS 17),tz_life_is,pdf_layout:insurer_cols,56
