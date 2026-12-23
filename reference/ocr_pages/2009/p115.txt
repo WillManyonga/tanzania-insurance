@@ -1,0 +1,12 @@
+[Taken from the printed text of the table: its uneven columns cannot be read by position]
+General income statements, last page
+                                                                 CENTURY                MOMENTUM                  BUMACO                 MILEMBE              TOTAL 2009              TOTAL 2008
+Gross Premiums Written                                           4,488.0                 8,012.0                   346.0                   115.0               204,289.5               159,922.0
+Net Premiums Written                                             3,228.8                 2,686.8                   251.9                    38.9               102,161.2                82,330.3
+Net Premiums Earned                                              1,209.4                 1,247.0                    79.0                   (9.0)                91,752.6                74,614.8
+Incurred Claims                                                    495.0                 1,339.0                     3.0                     9.0                50,091.1                38,627.0
+Commissions                                                         38.0                 (147.0)                     3.0                       -                 1,819.0                 1,735.0
+Management Expenses                                                372.0                 1,208.0                   106.0                   147.0                38,577.2                32,671.0
+Underwriting Income (Loss)                                         304.2               (1,152.3)                  (32.7)                 (165.6)                 1,265.3                 1,581.6
+Total Investment Income                                             20.6                 (492.4)                     2.2                       -                10,349.4                 8,981.8
+Net Income after tax                                               227.3               (1,152.5)                   (9.7)                 (165.4)                10,173.2                 9,856.9

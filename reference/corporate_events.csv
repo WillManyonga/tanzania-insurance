@@ -1,2 +1,16 @@
 effective_date,event_type,from_company_id,to_company_id,stream_id,description,source_url
 2025-10-01,rename,sanlam_life_tz,sanlam_life_tz,sanlam_life_tz,Sanlam Life Insurance Tanzania trades as SanlamAllianz after the 2023 Sanlam-Allianz joint venture (Tanzania launch October 2025),https://tanzaniainvest.com/finance/insurance
+2004,rename,sanlam_general_tz,sanlam_general_tz,sanlam_general_tz,Imperial Insurance continues as Niko Insurance (Tanzania): the 2005 report prints Imperial's 2004 premium beside Niko,"TIRA report 2005, table 1A"
+2007,rename,britam_tz,britam_tz,britam_tz,Royal Insurance (T) continues as Real Insurance: the 2007 report prints Royal's 2006 premium beside Real,https://www.tanzaniainvest.com/?p=1029
+2012,rename,meticulous_tz,meticulous_tz,meticulous_tz,Momentum continues as Metropolitan: the 2012 report prints the same 2011 premium,"TIRA report 2012, table 5A"
+2013,rename,icea_lion_tz,icea_lion_tz,icea_lion_tz,Lion of Tanzania continues as ICEA Lion: same 2012 premium in the 2013 report,"TIRA report 2013, table 5A"
+2013,rename,newtan_tz,newtan_tz,newtan_tz,Century continues as UAP Century: same 2012 premium in the 2013 report,"TIRA report 2013, table 5A"
+2013,rename,mo_tz,mo_tz,mo_tz,Golden Crescent continues as MO Assurance: same 2012 premium in the 2013 report,"TIRA report 2013, table 5A"
+2015,rename,britam_tz,britam_tz,britam_tz,Real Insurance integrated into Britam,https://atlas-mag.net/en/articles/real-insurance-acquired-britam-0
+2015-08,rename,sanlam_life_tz,sanlam_life_tz,sanlam_life_tz,African Life Assurance rebranded Sanlam Life Insurance,https://www.tanzaniainvest.com/finance/insurance/sanlam-group-to-develop-tanzania-insurance-industry-with-niko-rebranding
+2015-11,rename,sanlam_general_tz,sanlam_general_tz,sanlam_general_tz,NIKO Insurance (Tanzania) rebranded Sanlam General Insurance Tanzania,https://tzexchange.blogspot.com/2015/11/niko-insurance-rebrands-to-sanlam.html
+2019,rename,assemble_tz,assemble_tz,assemble_tz,"AAR Insurance Tanzania renamed Assemble Insurance Tanzania (year approximate: AAR last printed for 2018, Assemble first for 2019)",https://www.zoomtanzania.net/employer/assemble-insurance-tanzania/
+2021-05-31,ownership,meticulous_tz,meticulous_tz,meticulous_tz,Momentum Metropolitan sells its 67% of Metropolitan Tanzania general and life to local shareholders; they continue as Meticulous General and Metro Life (link inferred),https://momentumgroupltd.co.za/media/2021/06/momentum-metropolitan-holdings-concludes-exit-from-tanzania-local-shareholders-step-up-as-majority-owners
+2023,rename,mua_tz,mua_tz,mua_tz,Phoenix of Tanzania Assurance rebranded MUA Tanzania,https://www.thecitizen.co.tz/tanzania/business/-phoenix-assurance-s-new-name-is-mua-tanzania-4457096
+2024,rename,newtan_tz,newtan_tz,newtan_tz,UAP Insurance renamed Newtan Insurance,https://thecitizen.co.tz/tanzania/business/insurance-firm-targets-smes-small-farmers-after-rebranding-4896520
+2025-06-27,portfolio_transfer,sanlam_general_tz,jubilee_allianz_tz,sanlam_general_tz,"TIRA approval gazetted for the transfer of all Sanlam General policies to Jubilee Allianz, which trades as SanlamAllianz General from September 2025",https://dailynews.co.tz/sanlam-insurances-shareholders-approve-resolution-to-wind-up-the-company/

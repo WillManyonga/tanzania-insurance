@@ -1,0 +1,4 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                             ALLIANCE LIFE       BUMACO LIFE      JUBILEE LIFE        METRO LIFE          NIC LIFE       SANLAM LIFE        TOTAL 2022        TOTAL 2021
+Life Fund at start of period                                         7,938              (89)             3,778             (286)            83,857            92,031           187,229           170,286
+Life Fund at end of period                                           9,715             (235)             4,946               345            83,489           137,143           235,404           178,299

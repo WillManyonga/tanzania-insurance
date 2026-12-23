@@ -1,41 +1,40 @@
 company_id,display_name,stream_id,segment,group,status,notes
-sanlam_life_tz,SanlamAllianz Life Tanzania (Sanlam Life Insurance Tanzania),sanlam_life_tz,life,SanlamAllianz,,Market leader in life; SanlamAllianz brand from October 2025
+sanlam_life_tz,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),sanlam_life_tz,life,SanlamAllianz,,"African Life Assurance to August 2015, Sanlam Life to September 2025"
 nic_life_tz,NIC Insurance (life business),nic_life_tz,life,NIC,,State-owned composite; life business
 alliance_life_tz,Alliance Life Assurance,alliance_life_tz,life,Alliance,,
 jubilee_life_tz,Jubilee Life Insurance Corporation of Tanzania,jubilee_life_tz,life,Jubilee Holdings,,
-metropolitan_life_tz,Metropolitan Life Assurance Tanzania (Metro Life),metropolitan_life_tz,life,Momentum Metropolitan,,
+metropolitan_life_tz,Metro Life Assurance Tanzania (formerly Metropolitan Life),metropolitan_life_tz,life,APA Apollo,,Momentum Metropolitan sold it to local shareholders in 2021; majority owned by APA Apollo from October 2026
 bumaco_life_tz,Bumaco Life Assurance,bumaco_life_tz,life,Bumaco,,
 suma_jkt_life_tz,Suma JKT Life Assurance,suma_jkt_life_tz,life,SUMA JKT,,Reports from 2025
 jubilee_allianz_tz,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),jubilee_allianz_tz,non_life,SanlamAllianz,,"Printed as Jubilee to 2018, Jubilee Allianz 2023-2024 and Sanlam Allianz in 2025"
-sanlam_general_tz,Sanlam General Insurance Tanzania,sanlam_general_tz,non_life,SanlamAllianz,,Printed separately from Sanlam Allianz in 2025
+sanlam_general_tz,Sanlam General Insurance Tanzania (formerly Niko and Imperial),sanlam_general_tz,non_life,SanlamAllianz,,"Imperial to 2004, Niko to 2015; policies transferred to Jubilee Allianz (now SanlamAllianz General) in 2025"
 alliance_general_tz,Alliance Insurance Corporation,alliance_general_tz,non_life,Alliance,,
 heritage_tz,Heritage Insurance Company Tanzania,heritage_tz,non_life,,,
-aar_tz,AAR Insurance Tanzania,aar_tz,non_life,AAR,,Health insurer; last printed 2018
 reliance_tz,Reliance Insurance Company Tanzania,reliance_tz,non_life,,,
-uap_tz,UAP Insurance Tanzania (Old Mutual),uap_tz,non_life,Old Mutual,,
-britam_tz,Britam Insurance Tanzania,britam_tz,non_life,Britam,,
-metropolitan_general_tz,Metropolitan Insurance Tanzania (general),metropolitan_general_tz,non_life,,,
-phoenix_tz,Phoenix of Tanzania Assurance,phoenix_tz,non_life,,,
+britam_tz,Britam Insurance Tanzania (formerly Real and Royal),britam_tz,non_life,Britam,,"Royal Insurance to 2006, Real Insurance to about 2014"
 strategis_tz,Strategis Insurance Tanzania,strategis_tz,non_life,,,Largely health business
 nic_general_tz,NIC Insurance (general business),nic_general_tz,non_life,NIC,,State-owned composite; general business
 zic_tz,Zanzibar Insurance Corporation,zic_tz,non_life,,,
 first_tz,First Assurance Tanzania,first_tz,non_life,,,
 tanzindia_tz,Tanzindia Assurance,tanzindia_tz,non_life,,,
 igt_tz,Insurance Group of Tanzania (IGT),igt_tz,non_life,,,
-icea_lion_tz,ICEA Lion General Insurance Tanzania,icea_lion_tz,non_life,ICEA Lion,,
+icea_lion_tz,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),icea_lion_tz,non_life,ICEA Lion,,Lion of Tanzania to 2012
 mgen_tz,MGen Tanzania Insurance,mgen_tz,non_life,,,
 maxinsure_tz,Maxinsure Tanzania,maxinsure_tz,non_life,,,
 bumaco_tz,Bumaco Insurance,bumaco_tz,non_life,Bumaco,,
-mo_tz,MO Assurance,mo_tz,non_life,,,
+mo_tz,MO Assurance (formerly Golden Crescent),mo_tz,non_life,MeTL,,Golden Crescent Assurance to 2012
 star_general_tz,Star General Insurance Tanzania,star_general_tz,non_life,,,
 resolution_tz,Resolution Insurance,resolution_tz,non_life,,,
 ga_tz,GA Insurance Tanzania,ga_tz,non_life,,,
 milembe_tz,Milembe Insurance,milembe_tz,non_life,,,
 mayfair_tz,Mayfair Insurance Tanzania,mayfair_tz,non_life,,,
-assemble_tz,Assemble Insurance Tanzania,assemble_tz,non_life,,,
+assemble_tz,Assemble Insurance Tanzania (formerly AAR),assemble_tz,non_life,,,AAR Insurance Tanzania to 2018; health insurer
 beema_star_tz,Beema Star Insurance,beema_star_tz,non_life,,,
 crdb_tz,CRDB Insurance Company,crdb_tz,non_life,CRDB,,
-meticulous_tz,Meticulous General Insurance,meticulous_tz,non_life,,,
-mua_tz,MUA Insurance Tanzania,mua_tz,non_life,MUA,,
-newtan_tz,Newtan Insurance,newtan_tz,non_life,,,
+meticulous_tz,Meticulous General Insurance (formerly Metropolitan and Momentum),meticulous_tz,non_life,APA Apollo,,"Momentum to 2011, Metropolitan Tanzania to 2018. The link to Meticulous is inferred from Momentum Metropolitan selling the company to local shareholders in 2021; majority owned by APA Apollo from October 2026"
+mua_tz,MUA Insurance Tanzania (formerly Phoenix),mua_tz,non_life,MUA,,Phoenix of Tanzania Assurance until 2023
+newtan_tz,Newtan Insurance (formerly UAP and Century),newtan_tz,non_life,,,"Century to 2012; UAP Century, then UAP (Old Mutual) to 2024; Newtan since"
 jubilee_health_tz,Jubilee Health Insurance Tanzania,jubilee_health_tz,non_life,Jubilee Holdings,,Health insurer; printed with general insurers
+zic_life_tz,Zanzibar Insurance Corporation (life business),zic_life_tz,life,,,Small annuity and retirement book; last printed in 2011
+prosperity_tz,Prosperity Life (health and general),prosperity_tz,non_life,,,Printed 2006 to 2010
+mwananchi_tz,Mwananchi Insurance,mwananchi_tz,non_life,,,Printed 2012 only

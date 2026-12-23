@@ -2,9 +2,22 @@ kind,year,quarter,resolver,url,link_pattern,save_as,note
 annual_report,2025,,direct,https://www.tira.go.tz/uploads/documents/en-Annual Insurance Market Performance Report 2025.pdf,,,25th edition
 annual_report,2024,,direct,https://www.tira.go.tz/uploads/documents/en-New Annual Insurance Market Performance Report 2024.pdf,,,
 annual_report,2023,,direct,https://www.tira.go.tz/uploads/documents/en-Annual Insurance Market Performance Report 2024.pdf,,,TIRA lists this file as the report for 2023 although its name says 2024
-annual_report,2022,,direct,https://www.tira.go.tz/uploads/documents/en-1702883041-AIMP REPORT 2022_n1-compressed-min-compressed_compressed_compressed_compressed_compressed.pdf,,,Link broken on TIRA's site (Dec 2026)
-annual_report,2021,,direct,https://www.tira.go.tz/uploads/documents/en-1702463097-en-1665003589-Insurance_Market_Performance_Report_For_the_Years_2019-2021_compressed.pdf,,,2019-2021 in one volume; tables are images (not read)
+annual_report,2022,,direct,https://www.tira.go.tz/uploads/documents/sw-1702883041-AIMP_REPORT_2022.pdf,,,Text layer is scrambled; tables read by OCR
+annual_report,2021,,direct,https://www.tira.go.tz/uploads/documents/sw-1702463097-en-1665003589-Insurance_Market_Performance_Report_For_the_Years_2019-2021_compressed.pdf,,,2019-2021 in one volume; appendix tables are images
+quarterly_report,2021,2,direct,https://www.tira.go.tz/uploads/documents/sw-1662556579-QUARTERLY_PERFORMANCE_REPORT_-_APRIL-JUNE_2021.pdf,,,April-June 2021 only (not year to date); market figures in data/processed/quarter_2021_apr_jun.csv
+annual_report,2020,,direct,https://www.tira.go.tz/uploads/documents/sw-1662556069-January-December_2020_-_Tanzania_Insurance_Market_Performance_Report.pdf,,,
+annual_report,2019,,direct,https://www.tira.go.tz/uploads/documents/sw-1662555624-January-December_2019_-_Tanzania_Insurance_Market_Performance_Report.pdf,,,
 annual_report,2018,,direct,https://www.tira.go.tz/uploads/documents/en-1702461457-TiraAnnualReport2018.pdf,,,
 annual_report,2017,,direct,https://www.tira.go.tz/uploads/documents/en-1702461407-TiraAnnualReport2017.pdf,,,
 annual_report,2016,,direct,https://www.tira.go.tz/uploads/documents/en-1702461162-TiraAnnualReport2016.pdf,,,
 annual_report,2015,,direct,https://www.tira.go.tz/uploads/documents/en-1702461066-TiraAnnualReport2015.pdf,,,
+annual_report,2013,,direct,https://www.tira.go.tz/uploads/documents/en-1702458408-TiraAnnualReport2013_compressed.pdf,,,
+annual_report,2012,,direct,https://www.tira.go.tz/uploads/documents/en-1702457467-TiraAnnualReport2012.pdf,,,
+annual_report,2011,,direct,https://www.tira.go.tz/uploads/documents/en-1702457413-TiraAnnualReport2011.pdf,,,
+annual_report,2010,,direct,https://www.tira.go.tz/uploads/documents/en-1702457188-TIraAnnualReport2010.pdf,,,
+annual_report,2009,,direct,https://www.tira.go.tz/uploads/documents/en-1702457146-TiraAnnualReport2009.pdf,,,
+annual_report,2008,,direct,https://www.tira.go.tz/uploads/documents/en-1702456989-TiraAnnualReport2008.pdf,,,
+annual_report,2007,,direct,https://www.tira.go.tz/uploads/documents/en-1702453408-TiraAnnualReport2007.pdf,,,Appendix tables are images
+annual_report,2006,,direct,https://www.tira.go.tz/uploads/documents/en-1702453339-TiraAnnualReport2006.pdf,,,
+annual_report,2005,,direct,https://www.tira.go.tz/uploads/documents/en-1702451125-TiraAnnualReport2005.pdf,,,
+annual_report,2004,,direct,https://www.tira.go.tz/uploads/documents/en-1702450764-TiraAnnualReport2004.pdf,,,

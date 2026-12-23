@@ -1,48 +1,68 @@
 # tanzania-insurance
 
-Tanzania's insurance market by insurer: **life and general (non-life) business**, rebuilt from TIRA's Annual Insurance Market Performance Reports. It covers 2014–2018 and 2023–2025, in TZS and US$.
+Tanzania's insurance market by insurer: **life and general (non-life) business, 2004 to 2025**, rebuilt from the annual market reports of the regulator, TIRA, in TZS and US$.
 
-This is the Tanzania instance of the pan-African insurance dataset. It uses the shared `lifedata` pipeline from the per-country life repositories, extended to non-life. Its outputs have the same schema as the Botswana and Angola repositories.
+This is the Tanzania instance of the pan-African insurance dataset. It uses the shared `lifedata` pipeline, and its outputs have the same schema as the Botswana and Angola repositories.
 
 ## What is in it
 
-| | 2014 | 2015–2018 | 2019–2022 | 2023 | 2024 | 2025 |
-|---|---|---|---|---|---|---|
-| General gross premium by insurer and class | market total | ✓ | – | ✓ | ✓ | ✓ |
-| General net premium by insurer and class | market total | ✓ | – | – | – | – |
-| General income statement by insurer | market total | ✓ (IFRS 4) | – | ✓ (IFRS 17) | ✓ | ✓ |
-| Life gross premium by insurer (individual, group, other) | market total | ✓ | – | ✓ | ✓ | ✓ |
-| Life income statement by insurer | market total | ✓ (IFRS 4) | – | ✓ (IFRS 17) | – | ✓ |
+| | 2003 | 2004–2013 | 2014 | 2015–2018 | 2019–2020 | 2021–2022 | 2023–2025 (IFRS 17) |
+|---|---|---|---|---|---|---|---|
+| General gross premium by insurer | totals | by class | market total | by class | totals | by class | by class |
+| General gross premium by class, market | – | ✓ | – | ✓ | ✓ | ✓ | ✓ |
+| General net premium by insurer | – | 2011–2013 | market total | ✓ | totals | ✓ | – |
+| General income statement by insurer | market total | ✓ | market total | ✓ | market total | ✓ | ✓ |
+| Life gross premium by insurer | totals | by class | market total | by class | totals | by class | by class |
+| Life income statement by insurer | – | ✓ | market total | ✓ | market total | ✓ | ✓ |
 
-The gaps:
-- **2019–2021:** TIRA's single report for these years prints its tables as images, so they can't be read as text.
-- **2022:** the report's link on TIRA's site is broken.
-- **2014:** comes from the prior-year columns of the 2015 report.
-- **2024 life income statement:** left out because its layout could not be read reliably.
+**The gap is 2014:** that report was not available, so 2014 comes from the prior-year columns of the 2015 report.
+
+April–June 2021 is in `data/processed/quarter_2021_apr_jun.csv` (market by class). It is one quarter, not year to date, so it is kept out of the annual tables.
 
 ## How the tables are read
 
-TIRA's tables are text in the PDF, but often on rotated pages, with insurers in rows in some years and across columns in others. `src/lifedata/pdf_layout.py` reads them from `pdftotext -layout` output:
-1. It finds the numeric columns on each page (by right or left edge).
-2. It attaches the header words above each column to that column.
-3. It reads every row against those columns.
+**Printed as text (most years).** `src/lifedata/pdf_layout.py` reads the tables by column position from `pdftotext -layout`. `reference/pdf_tables.csv` lists every table: year, pages, which side holds the insurers, segment, measure and units.
 
-`reference/pdf_tables.csv` lists every table read: the year, the pages, which side holds the insurers, the segment and the measure. It also lists the few fixes each page needs, such as an explicit column list or where a second table on the same page begins.
+**Printed as pictures (2021) or with scrambled text (2022).** `tools/ocr_tables.py` finds the ruled lines, cuts out every cell and reads it with two unrelated OCR engines (Tesseract and RapidOCR). `tools/ocr_resolve.py` settles differences:
+1. 3,126 of 3,269 cells: both engines read the same number.
+2. 44 cells: the reading that makes the row add up.
+3. 99 cells: read by eye from the page image and listed in `reference/ocr_corrections.csv`.
 
-Printed names are resolved by segment in `reference/insurer_names.csv`, because NIC, Alliance and Jubilee are different companies in life and general tables. Two naming decisions:
-- Jubilee (to 2018), Jubilee Allianz (2023–24) and Sanlam Allianz (2025, general) are one line.
-- NHIF, the public health fund printed in the 2025 general appendix, is left out.
+`validation/ocr_checks.csv` then tests class sums, column sums and accounting identities: 510 of 515 hold. Three of the five misses are one printing error in the 2021 report (underwriting result −2,232, where its insurers add up to −2,140; the 2022 report prints −2,139). The other two are minor investment rows that the dataset does not use.
+
+**2007** is scanned too coarsely for OCR. It was read by eye, and every row, column and identity was checked by arithmetic. One cell was corrected that way (Jubilee's underwriting balance: 925).
+
+**A few text tables with uneven columns** were typed in from the printed text. All read or typed pages are in `reference/ocr_pages/`, one text file a page, with the method on the first line. The scheduled refresh uses these files and does not run OCR.
 
 ## Checks
 
-- **Printed totals:** for every table, the insurers are summed against TIRA's printed total (`validation/layout_totals_check.csv`). 193 of 195 agree within 1%; the exceptions are 2024 "other" classes (+12%) and 2024 individual life (−6%).
-- **Next year's report:** every insurer's own-year premium is compared with the prior-year column of the next report. 128 of 129 pairs agree within 2%.
+- **Printed totals** (`validation/layout_totals_check.csv`): 571 of 581 agree within 1%. In the ten misses the report's own total differs from its insurers: net income 2009 and 2010, the underwriting result 2021 and 2022, and six lines of the 2025 general statement (which has no column for Jubilee Health).
+- **Classes against each insurer's total** (`validation/checks.csv`): 492 of 492 agree.
+- **Right insurer** (`validation/names_check.csv`): each income statement is compared in size with the same insurer's premium table. 384 of 389 match; the other five are Star General and Maxinsure, small insurers with much inward reinsurance.
+- **Next year's report:** 487 of 504 premium figures agree within 2% with the prior-year column of the next report. Fourteen misses are in the 2005 and 2008 reports, which print the prior-year column against the wrong insurers. The other three are restatements. Each year's own figure is always the one used.
+
+The general premium in the premium tables includes inward reinsurance and the income statement's first line does not, so the two differ by 2–6%.
+
+## Corrected on 23 December 2026
+
+Earlier versions of this repository had these errors:
+- 2016 and 2018: group life was missing from life premium by class.
+- 2024: theft, travel, goods in transit and miscellaneous were only partly included in "Other non-life".
+- 2025: most insurers had no split for the main general classes, and Strategis, Tanzindia and ZIC were missing from general premium, so the market total was too low.
+- 2025: the general income statement (claims, revenue, profit) was attached to the wrong insurers for most companies.
+
+## Names
+
+Printed names are resolved by segment in `reference/insurer_names.csv`, because NIC, Alliance, Jubilee and ZIC are different businesses in life and general tables. Renamed insurers are one line, with the evidence in `reference/corporate_events.csv`. Where a report prints an old company's prior-year premium beside a new name, that is the proof. The link from Metropolitan to Meticulous is inferred from the 2021 change of ownership.
 
 ## Caveats
 
-- From 2023, insurers report under IFRS 17: incurred claims, insurance revenue and the insurance service result replace net claims, earned premium and the underwriting result, so ratios are not comparable across 2018/2023.
-- General business includes health insurers (AAR, Strategis, Jubilee Health) as TIRA's appendices print them. TIRA's 2025 main text treats health as its own segment, so its headline "general" total differs from the appendix.
-- Composite insurers (NIC) appear once in life and once in general.
+- From 2023, insurers report under IFRS 17, so ratios are not comparable across 2022/2023.
+- To 2008 health is inside "Miscellaneous and accident" (shown as Other non-life). Life was split into pension, annuity and other business, not individual and group.
+- Group credit life is printed only for 2025, inside group life.
+- The 2020 class split is provisional (0.2% above the final total).
+- NHIF, the public health fund printed in the 2025 general appendix, is left out.
+- The printed 2024 total of the life insurance service result (−49,743) does not agree with its insurers (7,090) and is left out.
 
 ## Outputs
 
@@ -69,6 +89,7 @@ pytest -q
 To add a year:
 1. Put the report in `config/sources.csv`.
 2. Find its appendix pages and add one row per table to `reference/pdf_tables.csv`.
-3. Run the pipeline, then check `validation/layout_totals_check.csv` and `validation/unmapped_names.csv`.
+3. If the page is a picture, add it to `reference/ocr_tables.csv` and run the two scripts in `tools/` (they need opencv, pytesseract and rapidocr-onnxruntime).
+4. Run the pipeline, then check `validation/layout_totals_check.csv`, `validation/checks.csv` and `validation/unmapped_names.csv`.
 
 Source: Tanzania Insurance Regulatory Authority, https://www.tira.go.tz/publications/annual-market-report

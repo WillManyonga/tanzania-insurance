@@ -1,33 +1,88 @@
-year,source_kind,pages,table_key,orient,segment,measure,unit_multiplier,cols,drop_names,notes,stop,total_row
-2015,annual_report,150,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,Fire|Engineering|Motor|Accident|Marine|Aviation|Health|Oil & Gas|Other Gen.|2015 Total|2014 Total|%,,Table 5A: general GWP by insurer and class,Market share,
-2015,annual_report,152,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Table 5B: life GWP by insurer and class,Market share,
-2015,annual_report,153,tz_gen_nwp,insurer_rows,non_life,net_premium,1000000,,,Table 5C: general NWP by insurer and class,Market share,
-2015,annual_report,155-158,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 6A: general insurers' income statements,,
-2015,annual_report,159,tz_life_is,insurer_cols,life,,1000000,,,Table 6B: life insurers' income statements,,
-2016,annual_report,132,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,,Table 3A,Market share,
-2016,annual_report,134,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Table 3B,Market share,
-2016,annual_report,135,tz_gen_nwp,insurer_rows,non_life,net_premium,1000000,,,Table 3C,Market share,
-2016,annual_report,137-140,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 4A,,
-2016,annual_report,141,tz_life_is,insurer_cols,life,,1000000,,,Table 4B,,
-2017,annual_report,56,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,,Table 3A,Market share,
-2017,annual_report,58,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Table 3B,Market share,
-2017,annual_report,59,tz_gen_nwp,insurer_rows,non_life,net_premium,1000000,,,Table 3C,Market share,
-2017,annual_report,61-64,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 4A,,
-2017,annual_report,65,tz_life_is,insurer_cols,life,,1000000,,,Table 4B,,
-2018,annual_report,68-69,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,,Table 3A,Market share,
-2018,annual_report,71,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Table 3B,Market share,
-2018,annual_report,72,tz_gen_nwp,insurer_rows,non_life,net_premium,1000000,,,Table 3C,Market share,
-2018,annual_report,74-77,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 4A,,
-2018,annual_report,78,tz_life_is,insurer_cols,life,,1000000,,,Table 4B,,
-2023,annual_report,157,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,,Table 3A (IFRS 17 year),Market share,
-2023,annual_report,159,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Table 3B,Market share,
-2023,annual_report,160-167,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 4A (IFRS 17),,
-2023,annual_report,168-170,tz_life_is,insurer_cols,life,,1000000,,,Table 4B (IFRS 17),,
-2024,annual_report,176-179,tz_gen_gwp,class_rows,non_life,gross_premium,1000000,,,Appendix 3A: classes down; insurers across,,GRAND TOTAL
-2024,annual_report,180-183,tz_gen_is,insurer_cols,non_life,,1000000,,,Appendix 3B (IFRS 17),,
-2024,annual_report,188,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Appendix 3 life GWP (title misprints 2018),Market share,
-2025,annual_report,209-210,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,Fire|Engineering|Motor|Accident|Marine|Aviation|Health|Energy|Agriculture,NHIF,Appendix 3A part 1 (starts under Appendix 2P on p209); NHIF (public health fund) left out,,
-2025,annual_report,213,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,NHIF,Appendix 3A part 2 (p211-212 repeat it with different 2024 totals and are not read),,
-2025,annual_report,214-219,tz_gen_is,insurer_cols,non_life,,1000000,,,Appendix 3B (IFRS 17),,
-2025,annual_report,229,tz_life_gwp,class_rows,life,gross_premium,1000000,ALLIANCE LIFE|BUMACO LIFE|METRO LIFE|JUBILEE LIFE|NIC LIFE|SANLAM LIFE|SUMA JKT|TOTAL,,Appendix 3D: life GWP by class (insurers across),,
-2025,annual_report,229-231,tz_life_is,insurer_cols,life,,1000000,ALLIANCE LIFE|BUMACO LIFE|METRO LIFE|JUBILEE LIFE|NIC LIFE|SANLAM LIFE|SUMA JKT|TOTAL,,Appendix 3E life income statements (IFRS 17),,
+year,source_kind,pages,table_key,orient,segment,measure,unit_multiplier,cols,drop_names,notes,stop,total_row,split,negate,text
+2004,annual_report,58,tz_gen_gwp,insurer_rows,non_life,gross_premium,1,Fire|Engineering|Motor|Marine|Miscel|Aviation|2004 Total|2003 Total|%,,Table 5A,Market share,,,,
+2004,annual_report,59,tz_life_gwp,insurer_rows,life,gross_premium,1,Pension Fund|Retirement|Other Life|2004 Total|2003 Total|%,,Table 5B,Market share,,,,
+2004,annual_report,60,tz_gen_is,insurer_cols,non_life,,1,,,Table 6A(i): revenue account,,,NAME OF INSURER,claims|commission|management_expenses|ceded_premium,
+2004,annual_report,62,tz_life_is,insurer_measures,life,,1,investment_income|claims|management_expenses|commission,,Life income and expenditure statement,,,,,ocr
+2005,annual_report,29,tz_gen_gwp,insurer_rows,non_life,gross_premium,1,Fire|Engineering|Motor|Marine|Miscel|Aviation|2005 Total|2004 Total|%,,Table 1A,Market share,,,,
+2005,annual_report,30,tz_life_gwp,insurer_rows,life,gross_premium,1,Pension Fund|Retirement|Other Life|2005 Total|2004 Total|%,,Table 1B,Market share,,,,
+2005,annual_report,31,tz_gen_is,insurer_cols,non_life,,1,,,Table 6A(i): revenue account,,,NAME OF INSURER,claims|commission|management_expenses|ceded_premium,
+2005,annual_report,33,tz_life_is,insurer_measures,life,,1,investment_income|claims|management_expenses|commission,,Life income and expenditure statement,,,,,ocr
+2006,annual_report,87,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000,Fire|Engineering|Motor|Marine|Miscel|Aviation|2006 Total|2005 Total|%,,Table 5A,Market share,,,,
+2006,annual_report,88,tz_life_gwp,insurer_rows,life,gross_premium,1000,Pension Fund|Retirement|Other Life|2006 Total|2005 Total|%,,Table 5B,Market share,,,,
+2006,annual_report,89,tz_gen_is,insurer_cols,non_life,,1000,,,Table 6A(i): revenue account,,,NAME OF INSURER,claims|commission|management_expenses|ceded_premium,
+2006,annual_report,91,tz_life_is,insurer_measures,life,,1000,investment_income|claims|management_expenses|commission,,Life income and expenditure statement,,,,,ocr
+2007,annual_report,92,tz_life_is,insurer_measures,life,,1000000,investment_income|claims|management_expenses|commission,,Life income and expenditure statement,,,,,ocr
+2007,annual_report,88,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,,Table 5A (image),,,,,ocr
+2007,annual_report,89,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Table 5B (image),,,,,ocr
+2007,annual_report,90,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 6A(i) (image),,,NAME OF INSURER,claims|commission|management_expenses|ceded_premium,ocr
+2008,annual_report,99,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,Fire|Engineering|Motor|Marine|Miscel|Aviation|2008 Total|2007 Total|%,,Table 5A,Market share,,,,
+2008,annual_report,101,tz_life_gwp,insurer_rows,life,gross_premium,1000000,Individual Life|Group Life|Other Life|2008 Total|2007 Total|%,,Table 5B,Market share,,,,
+2008,annual_report,103,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 6A(i): revenue account,,,,claims|commission|management_expenses|ceded_premium,ocr
+2008,annual_report,102,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 6A(i): revenue account,,,NAME OF INSURER,claims|commission|management_expenses|ceded_premium,
+2008,annual_report,105,tz_life_is,insurer_measures,life,,1000000,investment_income|claims|management_expenses|commission,,Life income and expenditure statement,,,,,ocr
+2009,annual_report,110,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,Fire|Engineering|Motor|Marine||Accident|Aviation|Health|Other Gen.|2009 Total|2008 Total|%,,Table 5A,Market share,,,,
+2009,annual_report,112,tz_life_gwp,insurer_rows,life,gross_premium,1000000,Individual Life|Group Life|Other Life|2009 Total|2008 Total|%,,Table 5B,Market share,,,,
+2009,annual_report,113,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 6A: income statements,,,,,
+2009,annual_report,114-115,tz_gen_is,insurer_cols,non_life,,1000000,,,"Table 6A, pages 2-3",,,,,ocr
+2009,annual_report,116,tz_life_is,insurer_cols,life,,1000000,,,Table 6B: income statements,,,,,
+2010,annual_report,111,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,Fire|Engineering|Motor|Marine|Accident|Aviation|Health|Other Gen.|2010 Total|2009 Total|%,,Table 5A,Market share,,,,
+2010,annual_report,113,tz_life_gwp,insurer_rows,life,gross_premium,1000000,Individual Life|Group Life|Other Life|2010 Total|2009 Total|%,,Table 5B,Market share,,,,
+2010,annual_report,114-117,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 6A: income statements,,,,,
+2010,annual_report,118,tz_life_is,insurer_cols,life,,1000000,,,Table 6B: income statements,,,,,
+2011,annual_report,124,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,,Table 5A,Market share,,,,
+2011,annual_report,126,tz_life_gwp,insurer_rows,life,gross_premium,1000000,Individual Life|Group Life|Other Life|2011 Total|2010 Total|%,,Table 5B,Market share,,,,
+2011,annual_report,127,tz_gen_nwp,insurer_rows,non_life,net_premium,1000000,,,Table 5C,Market share,,,,
+2011,annual_report,129-132,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 6A: income statements,,,,,
+2011,annual_report,133,tz_life_is,insurer_cols,life,,1000000,,,Table 6B: income statements,,,,,
+2012,annual_report,107,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,,Table 5A,Market share,,,,
+2012,annual_report,109,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Table 5B,Market share,,,,ocr
+2012,annual_report,110,tz_gen_nwp,insurer_rows,non_life,net_premium,1000000,Fire|Engineering|Motor|Marine|Accident|Aviation|Health|Other Gen.|2012 Total|2011 Total|%,,Table 5C,Market share,,,,
+2012,annual_report,112-115,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 6A: income statements,,,,,
+2012,annual_report,116,tz_life_is,insurer_cols,life,,1000000,,,Table 6B: income statements,,,,,
+2013,annual_report,117,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,,Table 5A,Market share,,,,
+2013,annual_report,119,tz_life_gwp,insurer_rows,life,gross_premium,1000000,Individual Life|Group Life|Other Life|2013 Total|2012 Total|%,,Table 5B,Market share,,,,
+2013,annual_report,120,tz_gen_nwp,insurer_rows,non_life,net_premium,1000000,Fire|Engineering|Motor|Accident|Marine|Aviation|Health|Other Gen.|2013 Total|2012 Total|%,,Table 5C,Market share,,,,
+2013,annual_report,122-125,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 6A: income statements,,,,,
+2013,annual_report,126,tz_life_is,insurer_cols,life,,1000000,,,Table 6B: income statements,,,,,
+2015,annual_report,150,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,Fire|Engineering|Motor|Accident|Marine|Aviation|Health|Oil & Gas|Other Gen.|2015 Total|2014 Total|%,,Table 5A: general GWP by insurer and class,Market share,,,,
+2015,annual_report,152,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Table 5B: life GWP by insurer and class,Market share,,,,
+2015,annual_report,153,tz_gen_nwp,insurer_rows,non_life,net_premium,1000000,,,Table 5C: general NWP by insurer and class,Market share,,,,
+2015,annual_report,155-158,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 6A: general insurers' income statements,,,,,
+2015,annual_report,159,tz_life_is,insurer_cols,life,,1000000,,,Table 6B: life insurers' income statements,,,,,
+2016,annual_report,132,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,,Table 3A,Market share,,,,
+2016,annual_report,134,tz_life_gwp,insurer_rows,life,gross_premium,1000000,Individual Life|Group Life|Group Life|Other Life|Other Life|2016 Total|2015 Total|%,,Table 3B,Market share,,,,
+2016,annual_report,135,tz_gen_nwp,insurer_rows,non_life,net_premium,1000000,,,Table 3C,Market share,,,,
+2016,annual_report,137-140,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 4A,,,,,
+2016,annual_report,141,tz_life_is,insurer_cols,life,,1000000,,,Table 4B,,,,,
+2017,annual_report,56,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,,Table 3A,Market share,,,,
+2017,annual_report,58,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Table 3B,Market share,,,,
+2017,annual_report,59,tz_gen_nwp,insurer_rows,non_life,net_premium,1000000,,,Table 3C,Market share,,,,
+2017,annual_report,61-64,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 4A,,,,,
+2017,annual_report,65,tz_life_is,insurer_cols,life,,1000000,,,Table 4B,,,,,
+2018,annual_report,68-69,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,,Table 3A,Market share,,,,
+2018,annual_report,71,tz_life_gwp,insurer_rows,life,gross_premium,1000000,Individual Life|Group Life|Other Life|2018 Total|2017 Total|%,,Table 3B,Market share,,,,
+2018,annual_report,72,tz_gen_nwp,insurer_rows,non_life,net_premium,1000000,,,Table 3C,Market share,,,,
+2018,annual_report,74-77,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 4A,,,,,
+2018,annual_report,78,tz_life_is,insurer_cols,life,,1000000,,,Table 4B,,,,,
+2021,annual_report,90,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,,Table 3A (image),,,,,ocr
+2021,annual_report,94-95,tz_gen_nwp,insurer_rows,non_life,net_premium,1000000,,,Table 3C (image),,,,,ocr
+2021,annual_report,102,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Life premium by class (image; the report swaps the titles of 3B and 4B),,,,,ocr
+2021,annual_report,92-93,tz_life_is,insurer_cols,life,,1000000,,,Life income statements (image; titled 3B),,,,,ocr
+2021,annual_report,98-101,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 4A (image),,,,,ocr
+2022,annual_report,134-135,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,,Table 3A (scrambled text),,,,,ocr
+2022,annual_report,140-141,tz_gen_nwp,insurer_rows,non_life,net_premium,1000000,,,Table 3C (scrambled text),,,,,ocr
+2022,annual_report,152,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Table 4B (scrambled text),,,,,ocr
+2022,annual_report,137-139,tz_life_is,insurer_cols,life,,1000000,,,Table 3B (scrambled text),,,,,ocr
+2022,annual_report,144-151,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 4A (scrambled text),,,,,ocr
+2023,annual_report,157,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,,Table 3A (IFRS 17 year),Market share,,,,
+2023,annual_report,159,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Table 3B,Market share,,,,
+2023,annual_report,160-167,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 4A (IFRS 17),,,,,
+2023,annual_report,168-170,tz_life_is,insurer_cols,life,,1000000,,,Table 4B (IFRS 17),,,,,
+2024,annual_report,176-179,tz_gen_gwp,class_rows,non_life,gross_premium,1000000,,,Appendix 3A: classes down; insurers across,,GRAND TOTAL,,,
+2024,annual_report,180-183,tz_gen_is,insurer_cols,non_life,,1000000,,,Appendix 3B (IFRS 17),,,,,
+2024,annual_report,188,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Appendix 3 life GWP (title misprints 2018),,,,,ocr
+2024,annual_report,189,tz_life_is,insurer_cols,life,,1000000,,,"Table 3E: life income statement (IFRS 17), main lines",,,,,ocr
+2025,annual_report,209,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,,"Appendix 3A, both parts joined; NHIF (public health fund) left out",,,,,ocr
+2025,annual_report,214,tz_gen_is,insurer_cols,non_life,,1000000,,,"Appendix 3B (IFRS 17), main lines",,,,,ocr
+2025,annual_report,229,tz_life_gwp,class_rows,life,gross_premium,1000000,ALLIANCE LIFE|BUMACO LIFE|METRO LIFE|JUBILEE LIFE|NIC LIFE|SANLAM LIFE|SUMA JKT|TOTAL,^(Annuity|Term Assurance|Whole Life|Endow|Funeral),Appendix 3D: life GWP by class (insurers across),,,,,
+2025,annual_report,229-231,tz_life_is,insurer_cols,life,,1000000,ALLIANCE LIFE|BUMACO LIFE|METRO LIFE|JUBILEE LIFE|NIC LIFE|SANLAM LIFE|SUMA JKT|TOTAL,,Appendix 3E life income statements (IFRS 17),,,,,

@@ -1,0 +1,9 @@
+[Taken from the printed text of the table: its uneven columns cannot be read by position]
+Table 5B: life gross premiums
+                                                         Individual Life              Group Life              Other Life              2012 Total              2011 Total
+African Life                                                    2,448.45               19,296.82                  332.61               22,077.90               17,139.60
+NIC                                                            11,379.04                1,131.58                       -               12,510.60               11,326.90
+Alliance Life                                                      91.42                6,093.95                       -                6,185.40                5,317.50
+Jubilee                                                           318.52                1,192.57                1,376.99                2,888.10                2,401.00
+ZIC                                                                    -                       -                       -                       -                   80.10
+Total                                                          14,237.40               27,714.90                1,709.60               43,661.90               36,265.10

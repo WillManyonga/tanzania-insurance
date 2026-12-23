@@ -13,12 +13,18 @@
     "ytd"
   ],
   "notes": [
-    "TIRA publishes one Annual Insurance Market Performance Report a year (PDF). Its appendix tables give gross premium by insurer and class, net premium by insurer (to 2018) and each insurer's income statement; they are read from the PDF text with lifedata/pdf_layout.py, page ranges set in reference/pdf_tables.csv.",
-    "2019-2022 are missing: the one report covering 2019-2021 prints its tables as images, and the 2022 report's link on TIRA's site is broken. 2014 comes from the prior-year columns of the 2015 report (totals only).",
-    "From 2023 insurers report under IFRS 17: income statements print insurance revenue, incurred claims and the insurance service result instead of earned premium and net claims, so ratios before and after are not comparable.",
-    "General business includes health insurers (AAR, Strategis, Jubilee Health) as TIRA's appendices print them. The National Health Insurance Fund, printed in the 2025 appendix, is left out. TIRA's 2025 main tables treat health as a separate segment, so its headline general totals differ from the appendix.",
-    "Composite names are resolved by segment (reference/insurer_names.csv): NIC and Alliance in a life table are the life companies, in a general table the general ones. Jubilee (to 2018), Jubilee Allianz (2023-2024) and Sanlam Allianz (2025) are one line.",
-    "Life gross premium by class splits individual, group and other life to 2024; 2025 also prints group credit within group life."
+    "Source: TIRA's Annual Insurance Market Performance Reports for 2004-2013 and 2015-2025, plus its short January-December reports for 2019 and 2020. Table positions are in reference/pdf_tables.csv.",
+    "2003 and 2014 come from the prior-year columns of the next report: 2003 has insurers' total premium, 2014 has totals only.",
+    "2019 and 2020: each insurer has total gross and net premium but no split by class or income statement. The class split is for the market only, from the short reports. Their 2020 classes add up to TZS 689,952m; the later report has 688,643m.",
+    "The 2007 and 2021 tables are images and the 2022 report's text is scrambled. 2021 and 2022 were read by two OCR engines and settled by arithmetic (reference/ocr_corrections.csv lists the cells settled by eye). The 2007 scan is too coarse for OCR, so it was read by eye and checked by arithmetic.",
+    "Classes change over time. To 2008 'Other non-life' is TIRA's 'Miscellaneous and accident' and includes health; accident and health are separate from 2009. In life, 2003-2008 is split into pension, retirement annuity and other life; individual and group life start in 2009.",
+    "The 2025 general income statement has no column for Jubilee Health, and TIRA's printed 2025 totals differ from the sum of its insurers by 2% to 11%.",
+    "Group credit life is printed only for 2025, inside group life. It is shown as a part of group life and is not added again.",
+    "From 2023 insurers report under IFRS 17, so claims and expense ratios before and after are not comparable. TIRA's 2023 claims are incurred claims before reinsurance.",
+    "Life claims are the 'Claims' line of the income statement and leave out annuities, surrenders and the change in liabilities, which are in 'All benefits' where printed.",
+    "General business includes the health insurers. The public National Health Insurance Fund, printed in the 2025 appendix, is left out, so the 2025 general total is TIRA's printed 2,140,032m less NHIF's 773,418m.",
+    "In 2025 ZIC's premium includes TZS 96,984m of travel insurance (28,699m in 2024), which drives most of the growth in other classes.",
+    "Renamed insurers are one line: African Life to Sanlam Life; Royal to Real to Britam; Imperial to Niko to Sanlam General; Lion to ICEA Lion; Century to UAP to Newtan; Golden Crescent to MO; Momentum to Metropolitan to Meticulous (the last step is inferred); AAR to Assemble; Phoenix to MUA. Evidence is in reference/corporate_events.csv."
   ],
   "discover": [
     {
@@ -35,7 +41,9 @@
     }
   ],
   "coverage": [
-    "By insurer: general gross premium by class 2015-2018 and 2023-2025 (2014 and 2022 market totals from prior-year columns); general net premium 2015-2018; life gross premium 2015-2018 and 2023-2025; income statements 2015-2018 and 2023-2025 (life 2024 left out: its layout could not be read reliably).",
-    "Checks: every table's insurers are summed against TIRA's printed total (validation/layout_totals_check.csv: 193 of 195 within 1%; the two exceptions are the 2024 other classes and 2024 individual life), and every insurer's figure is compared with the prior-year column of the next report (128 of 129 within 2%)."
-  ]
+    "By insurer: general and life gross premium by class 2004-2013, 2015-2018 and 2021-2025; totals for 2003, 2019 and 2020; general net premium 2011-2013 and 2015-2022; income statements 2004-2013, 2015-2018 and 2021-2025.",
+    "Checks: 571 of 581 table totals agree with TIRA's printed totals within 1%; every insurer's classes add up to its printed total (492 of 492); 384 of 389 income statements match the same insurer's premium in size; 487 of 504 premium figures agree within 2% with the prior-year column of the next report. The exceptions are explained in the README."
+  ],
+  "skip_generic_pdf": true,
+  "source_label": "TIRA's published annual market reports"
 }

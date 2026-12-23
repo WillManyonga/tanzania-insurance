@@ -1,0 +1,10 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                                 STRATEGIS         TANZINDIA               UAP               ZIC        TOTAL 2022        TOTAL 2021
+Investment expenses                                                      -               578                 -                 -             1,163           (1,376)
+Total Investment Income                                              7,852                46             1,977               286            63,995            57,049
+Income transferred from Life Fund                                        -                 -                 -                 -                 -                 -
+Other income                                                            34                 -                 -             1,104             6,407             2,449
+Net operating income                                                 (129)               888           (5,927)             1,676             (110)           (2,139)
+Non recurring income/(losses)                                            -                 -                 -                 -              (27)              (14)
+Tax                                                                (2,110)             (287)           (1,967)               600          (15,260)          (15,254)
+Net Income after tax                                                 5,646               648           (5,917)             3,666            55,005            42,091

@@ -1,0 +1,9 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                           Individual Life        Group Life        Other life        2021 Total        2020 Total        2019 Total
+Sanlam Life                                                         12,623            97,417                25           110,066            94,575            80,997
+Alliance Life                                                          429            19,898                 -            20,327            16,290            15,055
+Jubilee Life                                                         4,300             8,721                 -            13,021             9,063            10,037
+NIC                                                                  8,295             2,699                 -            10,993            12,552            11,413
+Metro Life                                                           7,959             2,525                 -            10,483             3,141             2,103
+BUMACO Life                                                             61                94                 -               154                84                 1
+Total                                                               33,665           131,354                25           165,045           135,705           119,606

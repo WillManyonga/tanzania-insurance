@@ -27,6 +27,24 @@ def main():
     r = pd.DataFrame(rows)
     r["status"] = ["ok" if (d is not None and d == d and abs(d) <= 1) or (s == 0 and t == 0) else "check"
                    for d, s, t in zip(r.diff_pct, r.sum_of_insurers, r.printed_total)]
+    # Names: an insurer's income statement must be about the size of its premium in the premium table. A table read
+    # against the wrong header row still adds up to its total, but fails here.
+    own = d[(d.is_total == 0) & mapped & d.line_std.isin(["total", "nl_total"])]
+    size = own[own.measure.isin(["gross_premium", "insurance_revenue"])].groupby(["year", "line_std", "raw_name", "table_key", "measure"]).value.sum().unstack(["table_key", "measure"])
+    names = []
+    for prem, stat in (("tz_gen_gwp", "tz_gen_is"), ("tz_life_gwp", "tz_life_is")):
+        for m in ("gross_premium", "insurance_revenue"):
+            if (stat, m) in size and (prem, "gross_premium") in size:
+                x = size[[(prem, "gross_premium"), (stat, m)]].dropna()
+                x.columns = ["premium", "statement"]
+                x = x[x.premium > 2e9].reset_index()
+                x["measure"], x["ratio"] = m, (x.statement / x.premium).round(3)
+                names.append(x)
+    if names:
+        n = pd.concat(names)
+        n["status"] = ["ok" if (0.7 if m == "gross_premium" else 0.4) <= q <= 1.6 else "check" for q, m in zip(n.ratio, n.measure)]
+        n.to_csv(os.path.join(VALIDATION, "names_check.csv"), index=False)
+        print(f"names: {(n.status == 'ok').sum()} of {len(n)} statements match the insurer's premium in size")
     r.to_csv(os.path.join(VALIDATION, "layout_totals_check.csv"), index=False)
     print(f"layout tables: {len(r)} totals checked, {(r.status == 'ok').sum()} within 1%")
     return 0

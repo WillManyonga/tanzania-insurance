@@ -1,0 +1,18 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                                 STRATEGIS         TANZINDIA               UAP               ZIC        TOTAL 2022        TOTAL 2021
+Gross Premiums Written                                              93,325            16,583            16,530            34,910           895,122           747,439
+Reinsurance Premium                                                 17,094            10,408             8,059             9,335           452,776           353,539
+Net Premiums Written                                                76,230             6,175             8,471            25,575           442,346           393,900
+Change in unearned premiums                                        (3,306)             (194)                70           (1,835)          (24,834)          (23,273)
+Net Premiums Earned                                                 72,924             5,982             8,541            23,739           417,512           370,626
+Incurred Claims                                                     52,917             1,664             4,045            10,857           198,143           184,200
+Commissions                                                          8,424               241               330             1,289            29,921            21,304
+Management Expenses                                                 11,712             3,188            10,092             9,917           189,558           167,262
+Total Underwriting Expenses                                         73,053             5,093            14,468            22,063           417,623           372,765
+Underwritng Income (Loss)                                            (129)               888           (5,927)             1,676             (110)           (2,139)
+Interest                                                             7,852               526             1,977                 -            56,679            52,694
+Dividends                                                                -                73                 -                 -             2,171             1,003
+Realized gains (losses)                                                  -                10                 -                 -                10                 5
+Unrealized gains (losses)                                                -                 -                 -                 -               602               227
+Foreign exchange gains (losses)                                          -                15                 -               286               910               809
+Other investment income                                                  -                 1                 -                 -             4,786               937

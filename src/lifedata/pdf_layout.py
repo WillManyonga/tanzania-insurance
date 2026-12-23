@@ -19,7 +19,11 @@ Which pages to read, and which side holds the insurers, is set in reference/pdf_
            class_rows          classes down the rows, insurers across the columns
   segment = life | non_life | reinsurance  (sets the total line and which insurer names apply)
   measure = the measure for premium tables (gross_premium, net_premium); income statements map row labels
-  options = drop_names=<regex>  rows or columns to leave out (e.g. a public health fund)
+           insurer_measures     insurers down the rows, income-statement items across; `cols` names the measures ("" = skip)
+  drop_names = rows or columns to leave out (e.g. a public health fund)
+  split   = regex: a page holding several stacked tables is cut at each matching line and read block by block
+  negate  = measures printed as deductions (in brackets), e.g. claims|commission, whose sign is turned
+  text    = ocr: read reference/ocr_pages/<year>/p<page>.txt, made from page images by tools/ocr_tables.py
 
 Insurer names are resolved here, per segment, from reference/insurer_names.csv (scope, pattern, company_id),
 because the same printed name (NIC, Alliance) is a different company in life and in general tables.
@@ -38,18 +42,21 @@ SEG_TOTAL = {"life": "total", "non_life": "nl_total", "reinsurance": "re_total"}
 
 CLASS_LINES = [  # header or row text -> standard line, first match wins
     (r"INDIVIDUAL", "individual_life"), (r"GROUP\W*LIFE|^GROUP$", "group_life"), (r"CREDIT", "credit_life"),
-    (r"OTHER\s*LIFE", "other_life"), (r"FIRE|PROPERTY", "nl_property"), (r"ENGINEER", "nl_engineering"),
+    (r"OTHER\s*LIFE", "other_life"), (r"PENSION", "pensions"), (r"RETIREMENT|ANNUIT", "annuities"), (r"FIRE|PROPERTY", "nl_property"), (r"ENGINEER|ENGIN", "nl_engineering"),
     (r"MOTOR", "nl_motor"), (r"ACCIDENT", "nl_accident"), (r"MARINE", "nl_marine"), (r"AVIATION|AVIA", "nl_aviation"),
     (r"HEALTH|MEDICAL", "nl_health"), (r"OIL|GAS|ENERGY", "nl_oil_gas"), (r"AGRIC", "nl_agriculture"),
     (r"BOND|GUARANT", "nl_bonds"), (r"LIABIL", "nl_liability"),
-    (r"OTHER\s*GEN|MISC|THEFT|THE.T|TRANSIT|TRAVEL|OTHER", "nl_other"),
+    (r"OTHER\s*GEN|MISC|THEFT|^THE.T?$|TRANSIT|TRAVEL|OTHER", "nl_other"),
 ]
 MEASURES = [  # income-statement row labels -> measure, first match wins
     (r"^GROSS PREMIUMS? (WRITTEN|INCOME)|^GROSS WRITTEN PREMIUM|^TOTAL GROSS PREMIUM", "gross_premium"),
     (r"^NET PREMIUMS? WRITTEN|^NET WRITTEN PREMIUM", "net_premium"),
     (r"^NET PREMIUMS? EARNED|^NET EARNED PREMIUM", "net_earned_premium"),
     (r"^(NET )?INCURRED CLAIMS|^NET CLAIMS INCURRED|^CLAIMS INCURRED", "claims"),
-    (r"^(TOTAL )?POLICYHOLDERS?.? BENEFITS|^TOTAL BENEFITS|^BENEFITS PAID|^CLAIMS AND BENEFITS", "benefits"),
+    (r"^CLAIMS$", "claims"),
+    (r"^(TOTAL )?POLICY ?HOLDERS?.? BENEFITS|^TOTAL BENEFITS|^BENEFITS PAID|^CLAIMS AND BENEFITS", "benefits"),
+    (r"^NET CLAIMS INCURRED", "claims"), (r"^OUTWARD REINSURANCE|^REINSURANCE PREMIUM", "ceded_premium"), (r"^NET COMMISSION", "commission"),
+    (r"^EXPENSES$", "management_expenses"), (r"^UNDERWRITING BALANCE", "underwriting_result"),
     (r"^COMMISSIONS?\b(?! RECEIVED| EARNED)", "commission"),
     (r"^MANAGEMENT EXPENSES", "management_expenses"),
     (r"^UNDERWRIT\w* INCOME|^UNDERWRIT\w* (PROFIT|RESULT)", "underwriting_result"),
@@ -75,7 +82,13 @@ def num(tok):
     return -v if neg else v
 
 
-def pages_text(path, first, last):
+def pages_text(path, first, last, ocr_year=""):
+    if ocr_year:
+        out = []
+        for p in range(first, last + 1):
+            f = os.path.join(REF, "ocr_pages", str(ocr_year), f"p{p:03d}.txt")
+            out.append(open(f, encoding="utf-8").read() if os.path.exists(f) else "")
+        return out
     out = subprocess.run(["pdftotext", "-layout", "-f", str(first), "-l", str(last), path, "-"],
                          capture_output=True, text=True, check=True).stdout
     return out.split("\f")[: last - first + 1]
@@ -86,6 +99,8 @@ def parse_rows(text):
     lines = text.split("\n")
     rows = []
     for i, raw in enumerate(lines):
+        raw = re.sub(r"(?<=\s)- (?=\d)", " -", raw)  # "- 620" is a negative number printed with a space
+        raw = re.sub(r"(?<=\d)[’'](?=\d{3}\b)", ",", raw)
         line = SN.sub(lambda m: m.group(1) + " " * len(m.group(2)), raw)
         toks = list(NUM.finditer(line))
         if len(toks) < 2:
@@ -199,6 +214,15 @@ def read_page(text, carry=None, stop=None):
     recs = []
     for i, label, toks in rows:
         cells = {}
+        if len(toks) > len(anchors):  # a dash that sits in no column is the minus sign of the number after it ("-    834")
+            keep, sign = [], ""
+            for e, t in toks:
+                if t in "-–—" and min(abs(a - pos(e, t)) for a in anchors) > 4:
+                    sign = "-"
+                    continue
+                keep.append((e, sign + t if re.match(r"\d", t) else t))
+                sign = ""
+            toks = keep
         for e, t in toks:
             k = min(range(len(anchors)), key=lambda j: abs(anchors[j] - pos(e, t)))
             if abs(anchors[k] - pos(e, t)) <= 4 and k not in cells:
@@ -249,6 +273,16 @@ def year_of_head(h, year):
     return int(ys[-1]) if ys else year
 
 
+def split_page(text, rx):
+    if not rx:
+        return [text]
+    lines, cuts = text.split("\n"), []
+    cuts = [i for i, x in enumerate(lines) if re.search(rx, x, re.I)]
+    if not cuts:
+        return [text]
+    return ["\n".join(lines[a:b]) for a, b in zip(cuts, cuts[1:] + [len(lines)])]
+
+
 def read_table(path, spec, names):
     """Yield dict records for one row of reference/pdf_tables.csv."""
     year, seg, orient = int(spec["year"]), spec["segment"], spec["orient"]
@@ -257,11 +291,16 @@ def read_table(path, spec, names):
     unit = float(spec.get("unit_multiplier") or 1e6)
     total_rx = re.compile(spec["total_row"], re.I) if spec.get("total_row") else None
     seen_total = {}
+    negate = set((spec.get("negate") or "").split("|"))
+    blocks = []
     for part in spec["pages"].split(";"):
         a, _, b = part.partition("-")
         first, last = int(a), int(b or a)
+        texts = pages_text(path, first, last, year if spec.get("text") == "ocr" else "")
+        blocks.append([(p, t) for p, page in zip(range(first, last + 1), texts) for t in split_page(page, spec.get("split"))])
+    for block in blocks:
         carry = None
-        for p, text in zip(range(first, last + 1), pages_text(path, first, last)):
+        for p, text in block:
             heads, recs = read_page(text, carry, spec.get("stop") or None)
             if spec.get("cols"):
                 fixed = spec["cols"].split("|")
@@ -273,7 +312,19 @@ def read_table(path, spec, names):
             if not heads:
                 continue
             for label, cells in recs:
-                if orient == "insurer_rows":
+                if orient == "insurer_measures":
+                    if not label or (drop and drop.search(label)):
+                        continue
+                    cid = "_MARKET" if TOTAL.search(label) else names(label, seg)
+                    agg = {}
+                    for k, tok in cells.items():
+                        m, v = heads[k] if k < len(heads) else "", num(tok)
+                        if m and v is not None:
+                            agg[m] = agg.get(m, 0.0) + v
+                    for m, v in agg.items():
+                        yield dict(raw=label, cid=cid, line=tl, measure=m, label_year=year, value=v * unit * (-1 if m in negate else 1),
+                                   where=f"p{p}", label=f"{label} | {m}")
+                elif orient == "insurer_rows":
                     name = label
                     if not name or (drop and drop.search(name)):
                         continue
@@ -312,7 +363,7 @@ def read_table(path, spec, names):
                             n = seen_total.get(p, 0)
                             seen_total[p] = n + 1
                             row_year = year - n  # GRAND TOTAL (this year), then GRAND TOTAL (prior year)
-                    if not m or not line:
+                    if not m or not line or (orient == "class_rows" and drop and drop.search(re.sub(r"^\d+\.?\s*", "", norm(label)))):
                         continue
                     for k, tok in cells.items():
                         h = heads[k] if k < len(heads) else ""
@@ -328,5 +379,7 @@ def read_table(path, spec, names):
                         v = num(tok)
                         if v is None:
                             continue
+                        if m in negate:
+                            v = -v
                         yield dict(raw=h, cid=cid, line=line, measure=m, label_year=ly, value=v * unit,
                                    where=f"p{p}", label=f"{norm(label)} | {h}")

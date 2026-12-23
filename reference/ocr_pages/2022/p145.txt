@@ -1,0 +1,12 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                                  ASSEMBLE          ALLIANCE            BRITAM            BUMACO             FIRST                GA          HERITAGE
+Foreign exchange gains (losses)                                          -                65                 -                 -                19                41                12
+Other investment income                                                  -              (25)                 -                 -                 -                 -                 -
+Investment expenses                                                      -                 -                 -                 -                 -                 1                 -
+Total Investment Income                                                955             5,349             2,763             1,956               783               843             2,503
+Income transferred from Life Fund                                        -                 -                 -                 -                 -                 -                 -
+Other income                                                           455                 2             3,477                 -                 -                 -                15
+Net operating income                                               (4,162)             5,047             (242)               422             (252)                25               104
+Non recurring income/(losses)                                            -                 -                 -                 -                 -                 -              (27)
+Tax                                                                    589           (3,061)           (1,932)             (713)             (370)             (194)             (480)
+Net Income after tax                                               (2,164)             7,337             4,067             1,665               161               674             2,115

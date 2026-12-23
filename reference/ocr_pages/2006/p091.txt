@@ -1,0 +1,10 @@
+[Taken from the printed text of Table 6B: its uneven columns cannot be read by position]
+Life income and expenditure
+                                                         investment_income                    claims       management_expenses                commission
+NIC                                                              2,254,107                 5,675,010                 3,239,760                   804,705
+JUBILEE                                                            132,755                    15,086                   105,090                    30,604
+ALLIANCE                                                            26,401                   257,786                   211,449                   122,438
+ZIC                                                                 38,347                    38,617                    35,978                       122
+AFRICAN LIFE                                                        84,280                    47,854                 1,384,993                   117,391
+Total                                                            2,535,888                 6,034,353                 4,977,270                 1,075,260
+

@@ -1,0 +1,29 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                                  ASSEMBLE          ALLIANCE            BRITAM            BUMACO             FIRST                GA          HERITAGE
+Gross Premiums Written                                              31,243            71,250            34,164            14,450            12,760             6,747            52,072
+Reinsurance Assumed                                                      -             4,982             2,007                 -                 -             1,493             4,899
+Reinsurance Ceded to Tan Re                                          (151)          (10,527)           (9,992)           (1,528)           (1,571)           (1,214)          (24,632)
+Reinsurance Ceded to other local companies                             (2)           (2,845)           (3,482)                 -             (556)             (622)           (7,592)
+Reinsurance Ceded to foreign companies                             (5,105)          (20,349)           (6,160)             (186)           (1,224)           (2,884)           (7,792)
+Net Premiums Written                                                25,985            42,510            16,538            12,736             9,409             3,519            16,955
+Change in unearned premiums                                          1,739           (3,430)           (1,893)             (896)           (3,000)             (395)             (389)
+Net Premiums Earned                                                 27,725            39,080            14,645            11,840             6,409             3,125            16,566
+Incurred Claims                                                     15,775            15,615             5,078             4,995             2,011               855            10,738
+Commissions                                                          3,752             5,612               540             1,141               644              (47)             1,511
+Management Expenses                                                  7,895            11,662            10,305             5,320             4,032             2,877             7,020
+Total Underwriting Expenses                                         27,423            32,890            15,922            11,456             6,687             3,684            19,270
+Underwritng Income (Loss)                                              302             6,190           (1,278)               384             (277)             (560)           (2,703)
+Interest                                                             1,203             4,375             2,398             1,855               666               670             2,726
+Dividends                                                                -               434                 -                 -                 -                 -                34
+Realized gains (losses)                                                  -                 -                 -                 -                 -                 -                 -
+Unrealized gains (losses)                                                -                 -                 -                 -                 -                 -               154
+Foreign exchange gains (losses)                                          -                66               713                 -              (10)               119             (236)
+Other investment income                                                  -               (4)                 -                 -                 -                 -                 -
+Investment expenses                                                      -             (916)                 -                 -                 -               (1)                 -
+Total Investment Income                                              1,203             3,955             3,111             1,855               656               789             2,677
+Income transferred from Life Fund                                        -                 -                 -                 -                 -                 -                 -
+Other income                                                           502               (1)                 -                 -                 -                15               188
+Net operating income                                                   302             6,190           (1,278)               384             (277)             (560)           (2,703)
+Non recurring income (losses)                                            -                 -                 -                 -                 -                 -              (14)
+Tax                                                                  (785)           (2,517)             (634)             (672)              (47)             (196)              (63)
+Net Income after tax                                                 1,222             7,628             1,199             1,567               331                48                85

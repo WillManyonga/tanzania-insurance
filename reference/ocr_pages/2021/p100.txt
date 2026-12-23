@@ -1,0 +1,29 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                                   MILEMBE                MO               NIC           PHOENIX          RELIANCE        RESOLUTION    SANLAM GENERAL
+Gross Premiums Written                                               4,053            18,183            69,252            30,266            33,555             3,796            25,796
+Reinsurance Assumed                                                      -             2,451               951             5,928             1,032                 -             1,709
+Reinsurance Ceded to Tan Re                                          (218)           (2,219)           (6,139)           (7,136)           (4,433)              (24)           (5,192)
+Reinsurance Ceded to other local companies                               -           (4,386)          (32,305)           (3,833)           (4,201)              (37)           (2,849)
+Reinsurance Ceded to foreign companies                               (206)           (5,141)           (8,437)          (13,905)           (5,093)           (2,181)           (7,400)
+Net Premiums Written                                                 3,629             8,887            23,321            11,320            20,861             1,555            12,065
+Change in unearned premiums                                          (134)             (595)           (2,634)               736             (746)               152             (935)
+Net Premiums Earned                                                  3,495             8,292            20,688            12,056            20,115             1,707            11,130
+Incurred Claims                                                        946             3,323             4,396             5,067            10,555             1,876             4,208
+Commissions                                                            580           (1,165)           (6,188)             (342)             2,874             1,073             1,185
+Management Expenses                                                  2,546             3,910            10,440             6,261             9,934             3,606             8,104
+Total Underwriting Expenses                                          4,072             6,068             8,647            10,986            23,363             6,556            13,498
+Underwritng Income (Loss)                                            (577)             2,224            12,040             1,070           (3,248)           (4,849)           (2,367)
+Interest                                                                 -             1,112            11,028             4,174             3,063                51               858
+Dividends                                                                -                60                13                67               212                 -                15
+Realized gains (losses)                                                  -                 -                 5                 -                 -                 -                 -
+Unrealized gains (losses)                                                -                41                 -                 -                 -                 -                 -
+Foreign exchange gains (losses)                                          -                67                 -                22                19             (103)                 -
+Other investment income                                                260                 -               381               208               202                 -                22
+Investment expenses                                                      -                 1                 -             (157)                 -                 -                 -
+Total Investment Income                                                260             1,281            11,427             4,314             3,496              (52)               894
+Income transferred from Life Fund                                        -                 -                 -                 -                 -                 -                 -
+Other income                                                            26                 -                 -               131               220                 -                 -
+Net operating income                                                 (577)             2,224            12,040             1,070           (3,248)           (4,849)           (2,367)
+Non recurring income (losses)                                            -                 -                 -                 -                 -                 -                 -
+Tax                                                                    450           (1,116)                 -           (1,666)             (283)               (8)             (176)
+Net Income after tax                                                   158             2,389            23,467             3,849               185           (4,908)           (1,648)

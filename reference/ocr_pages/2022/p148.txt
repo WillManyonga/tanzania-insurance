@@ -1,0 +1,18 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                                      MGEN           MILEMBE                MO               NIC           PHOENIX          RELIANCE    SANLAM GENERAL
+Gross Premiums Written                                               5,406             5,425            24,241           139,980            42,057            40,664            34,297
+Reinsurance Premium                                                  1,731               739            14,157           111,790            31,243            16,268            18,956
+Net Premiums Written                                                 3,675             4,686            10,084            28,190            10,814            24,396            15,340
+Change in unearned premiums                                          (361)             (537)             (849)             2,767               (4)           (2,644)           (2,010)
+Net Premiums Earned                                                  3,314             4,149             9,235            30,957            10,810            21,752            13,330
+Incurred Claims                                                        926               902             3,358             2,701             5,014            11,643             4,466
+Commissions                                                            300               550           (1,316)           (8,021)             (801)             3,387             1,550
+Management Expenses                                                  2,030             2,775             5,329            21,645             8,653             9,246             7,254
+Total Underwriting Expenses                                          3,256             4,227             7,371            16,324            12,866            24,276            13,271
+Underwritng Income (Loss)                                               57              (78)             1,864            14,632           (2,056)           (2,524)                59
+Interest                                                                16                 -             1,394            13,727             3,994             4,097             1,137
+Dividends                                                                -                 -                71               101                 -               116                24
+Realized gains (losses)                                                  -                 -                 -                 -                 -                 -                 -
+Unrealized gains (losses)                                              (3)                 -                20                 -                 -                 -                 -
+Foreign exchange gains (losses)                                         22                 -                17                48               279                49                17
+Other investment income                                                 29               500                 -               817               424               119                40

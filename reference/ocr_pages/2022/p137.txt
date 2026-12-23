@@ -1,0 +1,15 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                             ALLIANCE LIFE       BUMACO LIFE      JUBILEE LIFE        METRO LIFE          NIC LIFE       SANLAM LIFE        TOTAL 2022        TOTAL 2021
+Gross premiums written                                              33,761               327            14,286            11,542            19,135           163,114           242,163           165,045
+Reinsurance ceded to Tan Re                                          4,240                12             1,586             1,250                 -            14,975            22,063            15,766
+Reinsurance ceded to other local companies                               -                 -                 -                 -                 -                 -                 -                 -
+Reinsurance ceded to foreign companies                               7,953                 -             1,797               843                 -             2,018            12,611             7,808
+Net Premiums written                                                21,567               314            10,903             9,450            19,135           146,121           207,490           141,471
+Interest                                                             1,144               143             1,974               221             4,010             8,719            16,211            13,472
+Dividends                                                                -                 -                 -                 -                 -               105               105             2,317
+Realized gains (losses)                                                  -                 -                 -                 -                 -               979               979               439
+Foreign exchange gains (losses)                                         26                 -                 -                 3                 1                35                65               (2)
+Other investment income                                                  -                 -                 -                 -             1,363               733             2,097             2,639
+Investment expenses                                                     99                 -                 -                 -                78             1,731             1,908             1,632
+Total Investment Income                                              1,071               143             1,974               224             5,297             8,841            17,550            17,233
+Fee Income                                                               -                 -                 -                 -                 -                 -                 -                 -

@@ -1,0 +1,9 @@
+[Taken from the printed text of the table: its layout cannot be read by position]
+Life income statement, main lines (TABLE 3E). The printed 2024 total of the service result (-49,743) does not agree with its insurers and is left out
+                                                     ALLIANCE LIFE       BUMACO LIFE        METRO LIFE      JUBILEE LIFE          NIC LIFE       SANLAM LIFE        TOTAL 2024        TOTAL 2023
+Total Insurance Revenue                                     33,585               644            17,082            19,395            12,107           125,721           208,534           178,248
+Incurred claims                                             17,428               132             3,974            14,975            15,193            41,278            92,980            79,720
+Insurance service expenses                                  28,452               235            11,636            18,754            18,288           107,904           185,270           183,764
+INSURANCE SERVICE RESULT                                     1,538               396             3,215               378           (6,955)             8,518                            (19,763)
+Total Investment Income                                      2,215               342               342             3,055             8,024            21,558            35,536            23,486
+

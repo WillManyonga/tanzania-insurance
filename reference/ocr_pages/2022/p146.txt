@@ -1,0 +1,17 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                                 ICEA LION               IGT   JUBILEE ALLIANZ    JUBILEE HEALTH         MAXINSURE           MAYFAIR        METICULOUS
+Gross Premiums Written                                              18,699             2,433            71,542            31,702             7,190            33,468            25,525
+Reinsurance Premium                                                  9,610               820            39,962            12,210             3,396            18,194            15,472
+Net Premiums Written                                                 9,088             1,613            31,580            19,492             3,794            15,273            10,053
+Change in unearned premiums                                        (1,112)               445           (3,409)           (1,893)           (2,507)             (683)               641
+Net Premiums Earned                                                  7,977             2,058            28,171            17,600             1,287            14,590            10,694
+Incurred Claims                                                      2,877               830            12,732            11,591               981             6,194             3,843
+Commissions                                                            742               321             5,190             2,129                67             1,233               104
+Management Expenses                                                  5,148             2,886            13,205             7,010             2,400             6,294             6,117
+Total Underwriting Expenses                                          8,767             4,037            31,127            20,730             3,448            13,720            10,064
+Underwritng Income (Loss)                                            (790)           (1,979)           (2,956)           (3,130)           (2,161)               870               630
+Interest                                                             1,008                91             1,604             2,499               128             1,423               934
+Dividends                                                              134                21                 -               991                 -                 -                 -
+Realized gains (losses)                                                  -                 -                 -                 -                 -                 -                 -
+Unrealized gains (losses)                                              413                30                 -                 -                 -                 -                15
+Foreign exchange gains (losses)                                          -               (1)                 -                 -                16                27                 -

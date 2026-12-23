@@ -1,0 +1,516 @@
+table,check,item,expected,got,diff,ok
+general premium 2021,classes = total,Jubilee,93495.0,93495.0,0.0,1
+general premium 2021,classes = total,Strategis,82967.0,82967.0,0.0,1
+general premium 2021,classes = total,Alliance,76233.0,76233.0,0.0,1
+general premium 2021,classes = total,NIC,70203.0,70204.0,1.0,1
+general premium 2021,classes = total,Heritage,56971.0,56972.0,1.0,1
+general premium 2021,classes = total,Phoenix,36194.0,36195.0,1.0,1
+general premium 2021,classes = total,Britam,36172.0,36171.0,-1.0,1
+general premium 2021,classes = total,Reliance,34588.0,34588.0,0.0,1
+general premium 2021,classes = total,Assemble,31243.0,31243.0,0.0,1
+general premium 2021,classes = total,Meticulous,28922.0,28922.0,0.0,1
+general premium 2021,classes = total,Sanlam General,27506.0,27507.0,1.0,1
+general premium 2021,classes = total,Mayfair,27081.0,27081.0,0.0,1
+general premium 2021,classes = total,MO,20633.0,20633.0,0.0,1
+general premium 2021,classes = total,ZIC,20325.0,20325.0,0.0,1
+general premium 2021,classes = total,ICEA Lion,17255.0,17256.0,1.0,1
+general premium 2021,classes = total,UAP,16016.0,16016.0,0.0,1
+general premium 2021,classes = total,Bumaco,14450.0,14451.0,1.0,1
+general premium 2021,classes = total,Tanzindia,13060.0,13059.0,-1.0,1
+general premium 2021,classes = total,First,12760.0,12758.0,-2.0,1
+general premium 2021,classes = total,GA,8240.0,8240.0,0.0,1
+general premium 2021,classes = total,IGT,6884.0,6884.0,0.0,1
+general premium 2021,classes = total,MGen,4137.0,4138.0,1.0,1
+general premium 2021,classes = total,Milembe,4053.0,4053.0,0.0,1
+general premium 2021,classes = total,Resolution,3796.0,3796.0,0.0,1
+general premium 2021,classes = total,Maxinsure,3263.0,3263.0,0.0,1
+general premium 2021,classes = total,Beema Star,0.0,0.0,0.0,1
+general premium 2021,classes = total,Total,746446.0,746445.0,-1.0,1
+general premium 2021,insurers = total,Fire,160189.0,160191.0,2.0,1
+general premium 2021,insurers = total,Engineering,27373.0,27374.0,1.0,1
+general premium 2021,insurers = total,Motor,264738.0,264740.0,2.0,1
+general premium 2021,insurers = total,Accident,52481.0,52482.0,1.0,1
+general premium 2021,insurers = total,Marine,32311.0,32309.0,-2.0,1
+general premium 2021,insurers = total,Aviation,35298.0,35297.0,-1.0,1
+general premium 2021,insurers = total,Health,137165.0,137165.0,0.0,1
+general premium 2021,insurers = total,Oil & Gas,519.0,519.0,0.0,1
+general premium 2021,insurers = total,Other Gen.,36371.0,36373.0,2.0,1
+general premium 2021,insurers = total,2021 Total,746446.0,746447.0,1.0,1
+general premium 2021,insurers = total,2020 Total,688643.0,688642.0,-1.0,1
+general premium 2021,insurers = total,2019 Total,694894.0,694893.0,-1.0,1
+net premium 2021,classes = total,Strategis,67715.0,67715.0,0.0,1
+net premium 2021,classes = total,Jubilee,44998.0,44998.0,0.0,1
+net premium 2021,classes = total,Alliance,42510.0,42511.0,1.0,1
+net premium 2021,classes = total,Assemble,25985.0,25985.0,0.0,1
+net premium 2021,classes = total,NIC,23344.0,23345.0,1.0,1
+net premium 2021,classes = total,Reliance,20861.0,20860.0,-1.0,1
+net premium 2021,classes = total,Heritage,16955.0,16956.0,1.0,1
+net premium 2021,classes = total,Britam,16538.0,16538.0,0.0,1
+net premium 2021,classes = total,ZIC,15963.0,15962.0,-1.0,1
+net premium 2021,classes = total,BUMACO,12736.0,12736.0,0.0,1
+net premium 2021,classes = total,Sanlam General,12065.0,12065.0,0.0,1
+net premium 2021,classes = total,Mayfair,11768.0,11768.0,0.0,1
+net premium 2021,classes = total,Phoenix,11320.0,11320.0,0.0,1
+net premium 2021,classes = total,Meticulous,10810.0,10810.0,0.0,1
+net premium 2021,classes = total,First,9409.0,9409.0,0.0,1
+net premium 2021,classes = total,UAP,8913.0,8913.0,0.0,1
+net premium 2021,classes = total,MO,8887.0,8888.0,1.0,1
+net premium 2021,classes = total,ICEA Lion,7662.0,7662.0,0.0,1
+net premium 2021,classes = total,Tanzindia,6116.0,6117.0,1.0,1
+net premium 2021,classes = total,IGT,5844.0,5844.0,0.0,1
+net premium 2021,classes = total,Milembe,3629.0,3630.0,1.0,1
+net premium 2021,classes = total,GA,3519.0,3520.0,1.0,1
+net premium 2021,classes = total,MGen,2968.0,2967.0,-1.0,1
+net premium 2021,classes = total,Maxinsure,1867.0,1867.0,0.0,1
+net premium 2021,classes = total,Resolution,1555.0,1554.0,-1.0,1
+net premium 2021,classes = total,Beema Star,0.0,0.0,0.0,1
+net premium 2021,classes = total,Total,393937.0,393937.0,0.0,1
+net premium 2021,insurers = total,Fire,26324.0,26324.0,0.0,1
+net premium 2021,insurers = total,Engineering,7956.0,7956.0,0.0,1
+net premium 2021,insurers = total,Motor,214417.0,214418.0,1.0,1
+net premium 2021,insurers = total,Accident,15448.0,15447.0,-1.0,1
+net premium 2021,insurers = total,Marine,10931.0,10929.0,-2.0,1
+net premium 2021,insurers = total,Aviation,856.0,857.0,1.0,1
+net premium 2021,insurers = total,Health,104318.0,104319.0,1.0,1
+net premium 2021,insurers = total,Oil & Gas,0.0,0.0,0.0,1
+net premium 2021,insurers = total,Other Gen.,13687.0,13690.0,3.0,1
+net premium 2021,insurers = total,2021 Total,393937.0,393937.0,0.0,1
+net premium 2021,insurers = total,2020 Total,359558.0,359555.0,-3.0,1
+net premium 2021,insurers = total,2019 Total,371455.0,371457.0,2.0,1
+life premium 2021,classes = total,Sanlam Life,110066.0,110065.0,-1.0,1
+life premium 2021,classes = total,Alliance Life,20327.0,20327.0,0.0,1
+life premium 2021,classes = total,Jubilee Life,13021.0,13021.0,0.0,1
+life premium 2021,classes = total,NIC,10993.0,10994.0,1.0,1
+life premium 2021,classes = total,Metro Life,10483.0,10484.0,1.0,1
+life premium 2021,classes = total,BUMACO Life,154.0,155.0,1.0,1
+life premium 2021,classes = total,Total,165045.0,165044.0,-1.0,1
+life premium 2021,insurers = total,Individual Life,33665.0,33667.0,2.0,1
+life premium 2021,insurers = total,Group Life,131354.0,131354.0,0.0,1
+life premium 2021,insurers = total,Other life,25.0,25.0,0.0,1
+life premium 2021,insurers = total,2021 Total,165045.0,165044.0,-1.0,1
+life premium 2021,insurers = total,2020 Total,135705.0,135705.0,0.0,1
+life premium 2021,insurers = total,2019 Total,119606.0,119606.0,0.0,1
+general premium 2022,classes = total,NIC,139980.0,139978.0,-2.0,1
+general premium 2022,classes = total,Strategis,93325.0,93325.0,0.0,1
+general premium 2022,classes = total,Alliance,90309.0,90309.0,0.0,1
+general premium 2022,classes = total,Jubilee Allianz,71542.0,71541.0,-1.0,1
+general premium 2022,classes = total,Heritage,55288.0,55288.0,0.0,1
+general premium 2022,classes = total,Phoenix,42057.0,42057.0,0.0,1
+general premium 2022,classes = total,Reliance,40664.0,40664.0,0.0,1
+general premium 2022,classes = total,ZIC,34910.0,34909.0,-1.0,1
+general premium 2022,classes = total,Sanlam General,34297.0,34297.0,0.0,1
+general premium 2022,classes = total,Mayfair,33468.0,33467.0,-1.0,1
+general premium 2022,classes = total,Britam,32854.0,32854.0,0.0,1
+general premium 2022,classes = total,Jubilee Health,31702.0,31702.0,0.0,1
+general premium 2022,classes = total,Assemble,30106.0,30106.0,0.0,1
+general premium 2022,classes = total,Meticulous,25525.0,25525.0,0.0,1
+general premium 2022,classes = total,MO,24241.0,24242.0,1.0,1
+general premium 2022,classes = total,Icea Lion,18699.0,18699.0,0.0,1
+general premium 2022,classes = total,Tanzindia,16583.0,16584.0,1.0,1
+general premium 2022,classes = total,UAP,16530.0,16530.0,0.0,1
+general premium 2022,classes = total,Bumaco,16348.0,16348.0,0.0,1
+general premium 2022,classes = total,First,15150.0,15149.0,-1.0,1
+general premium 2022,classes = total,Ga,11093.0,11094.0,1.0,1
+general premium 2022,classes = total,Maxinsure,7190.0,7190.0,0.0,1
+general premium 2022,classes = total,Milembe,5425.0,5424.0,-1.0,1
+general premium 2022,classes = total,Mgen,5406.0,5406.0,0.0,1
+general premium 2022,classes = total,IGT,2433.0,2433.0,0.0,1
+general premium 2022,classes = total,Beema Star,0.0,0.0,0.0,1
+general premium 2022,classes = total,Resolution,0.0,0.0,0.0,1
+general premium 2022,classes = total,Total,895122.0,895122.0,0.0,1
+general premium 2022,insurers = total,Fire,177740.0,177739.0,-1.0,1
+general premium 2022,insurers = total,Engineering,98433.0,98434.0,1.0,1
+general premium 2022,insurers = total,Motor,287246.0,287247.0,1.0,1
+general premium 2022,insurers = total,Accident,65876.0,65875.0,-1.0,1
+general premium 2022,insurers = total,Marine,34841.0,34840.0,-1.0,1
+general premium 2022,insurers = total,Aviation,33057.0,33056.0,-1.0,1
+general premium 2022,insurers = total,Health,139278.0,139278.0,0.0,1
+general premium 2022,insurers = total,Oil & Gas,5708.0,5708.0,0.0,1
+general premium 2022,insurers = total,Other Gen.,52943.0,52944.0,1.0,1
+general premium 2022,insurers = total,2022 Total,895122.0,895125.0,3.0,1
+general premium 2022,insurers = total,2021 Total,746446.0,746447.0,1.0,1
+net premium 2022,classes = total,Strategis,76230.0,76231.0,1.0,1
+net premium 2022,classes = total,Alliance,50205.0,50205.0,0.0,1
+net premium 2022,classes = total,Jubilee Allianz,31580.0,31580.0,0.0,1
+net premium 2022,classes = total,Nic,28190.0,28189.0,-1.0,1
+net premium 2022,classes = total,Assemble,25604.0,25603.0,-1.0,1
+net premium 2022,classes = total,Zic,25575.0,25575.0,0.0,1
+net premium 2022,classes = total,Reliance,24396.0,24396.0,0.0,1
+net premium 2022,classes = total,Jubilee Health,19492.0,19492.0,0.0,1
+net premium 2022,classes = total,Britam,16054.0,16055.0,1.0,1
+net premium 2022,classes = total,Heritage,15420.0,15420.0,0.0,1
+net premium 2022,classes = total,Sanlam General,15340.0,15341.0,1.0,1
+net premium 2022,classes = total,Mayfair,15273.0,15275.0,2.0,1
+net premium 2022,classes = total,Bumaco,14337.0,14337.0,0.0,1
+net premium 2022,classes = total,First,11336.0,11336.0,0.0,1
+net premium 2022,classes = total,Phoenix,10814.0,10813.0,-1.0,1
+net premium 2022,classes = total,Mo,10084.0,10083.0,-1.0,1
+net premium 2022,classes = total,Meticulous,10053.0,10054.0,1.0,1
+net premium 2022,classes = total,Icea Lion,9088.0,9088.0,0.0,1
+net premium 2022,classes = total,Uap,8471.0,8470.0,-1.0,1
+net premium 2022,classes = total,Tanzindia,6175.0,6174.0,-1.0,1
+net premium 2022,classes = total,Ga,4861.0,4860.0,-1.0,1
+net premium 2022,classes = total,Milembe,4686.0,4687.0,1.0,1
+net premium 2022,classes = total,Maxinsure,3794.0,3794.0,0.0,1
+net premium 2022,classes = total,Mgen,3675.0,3675.0,0.0,1
+net premium 2022,classes = total,Igt,1613.0,1613.0,0.0,1
+net premium 2022,classes = total,Beema Star,0.0,0.0,0.0,1
+net premium 2022,classes = total,Resolution,0.0,0.0,0.0,1
+net premium 2022,classes = total,Total,442346.0,442347.0,1.0,1
+net premium 2022,insurers = total,Fire,31567.0,31566.0,-1.0,1
+net premium 2022,insurers = total,Engineering,10155.0,10154.0,-1.0,1
+net premium 2022,insurers = total,Motor,241541.0,241543.0,2.0,1
+net premium 2022,insurers = total,Accident,15333.0,15331.0,-2.0,1
+net premium 2022,insurers = total,Marine,11321.0,11322.0,1.0,1
+net premium 2022,insurers = total,Aviation,170.0,170.0,0.0,1
+net premium 2022,insurers = total,Health,111758.0,111758.0,0.0,1
+net premium 2022,insurers = total,Oil & Gas,0.0,0.0,0.0,1
+net premium 2022,insurers = total,Other Gen.,20502.0,20502.0,0.0,1
+net premium 2022,insurers = total,2022 Total,442346.0,442346.0,0.0,1
+net premium 2022,insurers = total,2021 Total,393937.0,393937.0,0.0,1
+life premium 2022,classes = total,Alliance Life,33761.0,33761.0,0.0,1
+life premium 2022,classes = total,Bumaco Life,327.0,327.0,0.0,1
+life premium 2022,classes = total,Jubilee Life,14286.0,14285.0,-1.0,1
+life premium 2022,classes = total,Metropolitan Life,11542.0,11542.0,0.0,1
+life premium 2022,classes = total,NIC,19135.0,19134.0,-1.0,1
+life premium 2022,classes = total,Sanlam Life,163114.0,163114.0,0.0,1
+life premium 2022,classes = total,Total,242163.0,242163.0,0.0,1
+life premium 2022,insurers = total,Individual Life,37724.0,37724.0,0.0,1
+life premium 2022,insurers = total,Group Life,204403.0,204403.0,0.0,1
+life premium 2022,insurers = total,Other life,36.0,36.0,0.0,1
+life premium 2022,insurers = total,2022 Total,242163.0,242165.0,2.0,1
+life premium 2022,insurers = total,2021 Total,165045.0,165044.0,-1.0,1
+general statements 2021,identity,Net Premiums Written | ASSEMBLE,25985.0,25985.0,0.0,1
+general statements 2021,identity,Net Premiums Written | ALLIANCE,42510.0,42511.0,1.0,1
+general statements 2021,identity,Net Premiums Written | BRITAM,16538.0,16537.0,-1.0,1
+general statements 2021,identity,Net Premiums Written | BUMACO,12736.0,12736.0,0.0,1
+general statements 2021,identity,Net Premiums Written | FIRST,9409.0,9409.0,0.0,1
+general statements 2021,identity,Net Premiums Written | GA,3519.0,3520.0,1.0,1
+general statements 2021,identity,Net Premiums Written | HERITAGE,16955.0,16955.0,0.0,1
+general statements 2021,identity,Net Premiums Written | ICEA LION,7662.0,7662.0,0.0,1
+general statements 2021,identity,Net Premiums Written | IGT,5844.0,5844.0,0.0,1
+general statements 2021,identity,Net Premiums Written | JUBILEE,44998.0,44999.0,1.0,1
+general statements 2021,identity,Net Premiums Written | MAXINSURE,1867.0,1866.0,-1.0,1
+general statements 2021,identity,Net Premiums Written | MAYFAIR,11768.0,11767.0,-1.0,1
+general statements 2021,identity,Net Premiums Written | METICULOUS,10810.0,10810.0,0.0,1
+general statements 2021,identity,Net Premiums Written | MGEN,2951.0,2951.0,0.0,1
+general statements 2021,identity,Net Premiums Written | MILEMBE,3629.0,3629.0,0.0,1
+general statements 2021,identity,Net Premiums Written | MO,8887.0,8888.0,1.0,1
+general statements 2021,identity,Net Premiums Written | NIC,23321.0,23322.0,1.0,1
+general statements 2021,identity,Net Premiums Written | PHOENIX,11320.0,11320.0,0.0,1
+general statements 2021,identity,Net Premiums Written | RELIANCE,20861.0,20860.0,-1.0,1
+general statements 2021,identity,Net Premiums Written | RESOLUTION,1555.0,1554.0,-1.0,1
+general statements 2021,identity,Net Premiums Written | SANLAM GENERAL,12065.0,12064.0,-1.0,1
+general statements 2021,identity,Net Premiums Written | BEEMA STAR,0.0,0.0,0.0,1
+general statements 2021,identity,Net Premiums Written | STRATEGIS,67715.0,67714.0,-1.0,1
+general statements 2021,identity,Net Premiums Written | TANZINDIA,6118.0,6119.0,1.0,1
+general statements 2021,identity,Net Premiums Written | UAP,8913.0,8914.0,1.0,1
+general statements 2021,identity,Net Premiums Written | ZIC,15963.0,15963.0,0.0,1
+general statements 2021,identity,Net Premiums Written | TOTAL 2021,393900.0,393900.0,0.0,1
+general statements 2021,identity,Net Premiums Written | TOTAL 2020,359558.0,359558.0,0.0,1
+general statements 2021,identity,Net Premiums Written | TOTAL 2019,371455.0,371455.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | ASSEMBLE,27725.0,27724.0,-1.0,1
+general statements 2021,identity,Net Premiums Earned | ALLIANCE,39080.0,39080.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | BRITAM,14645.0,14645.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | BUMACO,11840.0,11840.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | FIRST,6409.0,6409.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | GA,3125.0,3124.0,-1.0,1
+general statements 2021,identity,Net Premiums Earned | HERITAGE,16566.0,16566.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | ICEA LION,7313.0,7313.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | IGT,6203.0,6203.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | JUBILEE,43667.0,43667.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | MAXINSURE,1338.0,1338.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | MAYFAIR,10020.0,10020.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | METICULOUS,9464.0,9464.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | MGEN,2726.0,2727.0,1.0,1
+general statements 2021,identity,Net Premiums Earned | MILEMBE,3495.0,3495.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | MO,8292.0,8292.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | NIC,20688.0,20687.0,-1.0,1
+general statements 2021,identity,Net Premiums Earned | PHOENIX,12056.0,12056.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | RELIANCE,20115.0,20115.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | RESOLUTION,1707.0,1707.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | SANLAM GENERAL,11130.0,11130.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | BEEMA STAR,0.0,0.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | STRATEGIS,61646.0,61647.0,1.0,1
+general statements 2021,identity,Net Premiums Earned | TANZINDIA,5176.0,5176.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | UAP,8514.0,8513.0,-1.0,1
+general statements 2021,identity,Net Premiums Earned | ZIC,17686.0,17686.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | TOTAL 2021,370626.0,370627.0,1.0,1
+general statements 2021,identity,Net Premiums Earned | TOTAL 2020,365012.0,365012.0,0.0,1
+general statements 2021,identity,Net Premiums Earned | TOTAL 2019,363842.0,363842.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | ASSEMBLE,27423.0,27422.0,-1.0,1
+general statements 2021,identity,Total Underwriting Expenses | ALLIANCE,32890.0,32889.0,-1.0,1
+general statements 2021,identity,Total Underwriting Expenses | BRITAM,15922.0,15923.0,1.0,1
+general statements 2021,identity,Total Underwriting Expenses | BUMACO,11456.0,11456.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | FIRST,6687.0,6687.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | GA,3684.0,3685.0,1.0,1
+general statements 2021,identity,Total Underwriting Expenses | HERITAGE,19270.0,19269.0,-1.0,1
+general statements 2021,identity,Total Underwriting Expenses | ICEA LION,7838.0,7838.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | IGT,9503.0,9503.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | JUBILEE,44990.0,44989.0,-1.0,1
+general statements 2021,identity,Total Underwriting Expenses | MAXINSURE,1857.0,1857.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | MAYFAIR,8673.0,8673.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | METICULOUS,9209.0,9208.0,-1.0,1
+general statements 2021,identity,Total Underwriting Expenses | MGEN,2603.0,2603.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | MILEMBE,4072.0,4072.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | MO,6068.0,6068.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | NIC,8647.0,8648.0,1.0,1
+general statements 2021,identity,Total Underwriting Expenses | PHOENIX,10986.0,10986.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | RELIANCE,23363.0,23363.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | RESOLUTION,6556.0,6555.0,-1.0,1
+general statements 2021,identity,Total Underwriting Expenses | SANLAM GENERAL,13498.0,13497.0,-1.0,1
+general statements 2021,identity,Total Underwriting Expenses | BEEMA STAR,0.0,0.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | STRATEGIS,63217.0,63217.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | TANZINDIA,4666.0,4666.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | UAP,14463.0,14464.0,1.0,1
+general statements 2021,identity,Total Underwriting Expenses | ZIC,15226.0,15226.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | TOTAL 2021,372765.0,372766.0,1.0,1
+general statements 2021,identity,Total Underwriting Expenses | TOTAL 2020,353327.0,353327.0,0.0,1
+general statements 2021,identity,Total Underwriting Expenses | TOTAL 2019,340824.0,340824.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | ASSEMBLE,302.0,302.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | ALLIANCE,6190.0,6190.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | BRITAM,-1278.0,-1277.0,1.0,1
+general statements 2021,identity,Underwritng Income (Loss) | BUMACO,384.0,384.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | FIRST,-277.0,-278.0,-1.0,1
+general statements 2021,identity,Underwritng Income (Loss) | GA,-560.0,-559.0,1.0,1
+general statements 2021,identity,Underwritng Income (Loss) | HERITAGE,-2703.0,-2704.0,-1.0,1
+general statements 2021,identity,Underwritng Income (Loss) | ICEA LION,-525.0,-525.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | IGT,-3300.0,-3300.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | JUBILEE,-1323.0,-1323.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | MAXINSURE,-519.0,-519.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | MAYFAIR,1347.0,1347.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | METICULOUS,256.0,255.0,-1.0,1
+general statements 2021,identity,Underwritng Income (Loss) | MGEN,123.0,123.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | MILEMBE,-577.0,-577.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | MO,2224.0,2224.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | NIC,12040.0,12041.0,1.0,1
+general statements 2021,identity,Underwritng Income (Loss) | PHOENIX,1070.0,1070.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | RELIANCE,-3248.0,-3248.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | RESOLUTION,-4849.0,-4849.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | SANLAM GENERAL,-2367.0,-2368.0,-1.0,1
+general statements 2021,identity,Underwritng Income (Loss) | BEEMA STAR,0.0,0.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | STRATEGIS,-1571.0,-1571.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | TANZINDIA,511.0,510.0,-1.0,1
+general statements 2021,identity,Underwritng Income (Loss) | UAP,-5950.0,-5949.0,1.0,1
+general statements 2021,identity,Underwritng Income (Loss) | ZIC,2460.0,2460.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | TOTAL 2021,-2232.0,-2139.0,93.0,0
+general statements 2021,identity,Underwritng Income (Loss) | TOTAL 2020,11685.0,11685.0,0.0,1
+general statements 2021,identity,Underwritng Income (Loss) | TOTAL 2019,23018.0,23018.0,0.0,1
+general statements 2021,insurers = total,Change in unearned premiums,-23273.0,-23275.0,-2.0,1
+general statements 2021,insurers = total,Commissions,21304.0,21302.0,-2.0,1
+general statements 2021,insurers = total,Dividends,1003.0,1003.0,0.0,1
+general statements 2021,insurers = total,Foreign exchange gains (losses),809.0,809.0,0.0,1
+general statements 2021,insurers = total,Gross Premiums Written,704523.0,704523.0,0.0,1
+general statements 2021,insurers = total,Income transferred from Life Fund,0.0,0.0,0.0,1
+general statements 2021,insurers = total,Incurred Claims,184200.0,184201.0,1.0,1
+general statements 2021,insurers = total,Interest,52694.0,52695.0,1.0,1
+general statements 2021,insurers = total,Investment expenses,-1376.0,-1376.0,0.0,1
+general statements 2021,insurers = total,Management Expenses,167262.0,167261.0,-1.0,1
+general statements 2021,insurers = total,Net Income after tax,39339.0,39338.0,-1.0,1
+general statements 2021,insurers = total,Net Premiums Earned,370626.0,370626.0,0.0,1
+general statements 2021,insurers = total,Net Premiums Written,393900.0,393899.0,-1.0,1
+general statements 2021,insurers = total,Net operating income,-2232.0,-2140.0,92.0,0
+general statements 2021,insurers = total,Non recurring income (losses),-14.0,-14.0,0.0,1
+general statements 2021,insurers = total,Other income,2449.0,2448.0,-1.0,1
+general statements 2021,insurers = total,Other investment income,937.0,938.0,1.0,1
+general statements 2021,insurers = total,Realized gains (losses),5.0,5.0,0.0,1
+general statements 2021,insurers = total,Reinsurance Assumed,42916.0,42915.0,-1.0,1
+general statements 2021,insurers = total,Reinsurance Ceded to Tan Re,-112358.0,-112357.0,1.0,1
+general statements 2021,insurers = total,Reinsurance Ceded to foreign companies,-152832.0,-152832.0,0.0,1
+general statements 2021,insurers = total,Reinsurance Ceded to other local companies,-88349.0,-88350.0,-1.0,1
+general statements 2021,insurers = total,Tax,-15254.0,-15256.0,-2.0,1
+general statements 2021,insurers = total,Total Investment Income,54297.0,54299.0,2.0,1
+general statements 2021,insurers = total,Total Underwriting Expenses,372765.0,372767.0,2.0,1
+general statements 2021,insurers = total,Underwritng Income (Loss),-2232.0,-2140.0,92.0,0
+general statements 2021,insurers = total,Unrealized gains (losses),227.0,227.0,0.0,1
+life statements 2021,insurers = total,29 income transfer to shareholders,-13522.0,-13522.0,0.0,1
+life statements 2021,insurers = total,Annuity Payments,0.0,0.0,0.0,1
+life statements 2021,insurers = total,Change in actuarial liabilities,25366.0,25366.0,0.0,1
+life statements 2021,insurers = total,Claims,70192.0,70192.0,0.0,1
+life statements 2021,insurers = total,Commissions,42113.0,42114.0,1.0,1
+life statements 2021,insurers = total,Dividends,2317.0,2317.0,0.0,1
+life statements 2021,insurers = total,Fee Income,0.0,0.0,0.0,1
+life statements 2021,insurers = total,Foreign exchanges gains (losses),-2.0,-2.0,0.0,1
+life statements 2021,insurers = total,Gross premiums written,165045.0,165044.0,-1.0,1
+life statements 2021,insurers = total,Interest,13472.0,13473.0,1.0,1
+life statements 2021,insurers = total,Interest on policy holder amounts,0.0,0.0,0.0,1
+life statements 2021,insurers = total,Investment expenses,1632.0,1632.0,0.0,1
+life statements 2021,insurers = total,Life Fund at end of period,178299.0,178299.0,0.0,1
+life statements 2021,insurers = total,Life Fund at start of period,170286.0,170287.0,1.0,1
+life statements 2021,insurers = total,Management Expenses,26093.0,26093.0,0.0,1
+life statements 2021,insurers = total,Net Operating Income,-3301.0,-3301.0,0.0,1
+life statements 2021,insurers = total,Net Premiums written,141471.0,141471.0,0.0,1
+life statements 2021,insurers = total,Nonrecurring Income (expenses ),-2208.0,-2208.0,0.0,1
+life statements 2021,insurers = total,Other Income,1898.0,1898.0,0.0,1
+life statements 2021,insurers = total,Other investment income,2639.0,2638.0,-1.0,1
+life statements 2021,insurers = total,Other policy holder benefits,139.0,139.0,0.0,1
+life statements 2021,insurers = total,Policy surrenders,0.0,0.0,0.0,1
+life statements 2021,insurers = total,Realized gains (losses),439.0,439.0,0.0,1
+life statements 2021,insurers = total,Reinsurance ceded to Tan Re,15766.0,15767.0,1.0,1
+life statements 2021,insurers = total,Reinsurance ceded to foreign companies,7808.0,7809.0,1.0,1
+life statements 2021,insurers = total,Reinsurance ceded to other local companies,0.0,0.0,0.0,1
+life statements 2021,insurers = total,Total Income,-5509.0,-5510.0,-1.0,1
+life statements 2021,insurers = total,Total Investment income,17233.0,17233.0,0.0,1
+life statements 2021,insurers = total,Total Policy Holder benefits,95697.0,95697.0,0.0,1
+life statements 2021,insurers = total,Total expenses,68205.0,68206.0,1.0,1
+life statements 2022,insurers = total,Annuity Payments,0.0,0.0,0.0,1
+life statements 2022,insurers = total,Change in actuarial liabilities,46280.0,46281.0,1.0,1
+life statements 2022,insurers = total,Claims,75624.0,75624.0,0.0,1
+life statements 2022,insurers = total,Commissions,62366.0,62367.0,1.0,1
+life statements 2022,insurers = total,Dividends,105.0,105.0,0.0,1
+life statements 2022,insurers = total,Fee Income,0.0,0.0,0.0,1
+life statements 2022,insurers = total,Foreign exchange gains (losses),65.0,65.0,0.0,1
+life statements 2022,insurers = total,Gross premiums written,242163.0,242165.0,2.0,1
+life statements 2022,insurers = total,Interest,16211.0,16211.0,0.0,1
+life statements 2022,insurers = total,Interest on policy holder amounts,0.0,0.0,0.0,1
+life statements 2022,insurers = total,Investment expenses,1908.0,1908.0,0.0,1
+life statements 2022,insurers = total,Life Fund at end of period,235404.0,235403.0,-1.0,1
+life statements 2022,insurers = total,Life Fund at start of period,187229.0,187229.0,0.0,1
+life statements 2022,insurers = total,Management Expenses,30568.0,30567.0,-1.0,1
+life statements 2022,insurers = total,Net Operating Income,11069.0,11068.0,-1.0,1
+life statements 2022,insurers = total,Net Premiums written,207490.0,207490.0,0.0,1
+life statements 2022,insurers = total,Nonrecurring Income (expenses),-2225.0,-2225.0,0.0,1
+life statements 2022,insurers = total,Other investment income,2097.0,2096.0,-1.0,1
+life statements 2022,insurers = total,Other policy holder benefits,256.0,256.0,0.0,1
+life statements 2022,insurers = total,Policy surrenders,0.0,0.0,0.0,1
+life statements 2022,insurers = total,Realized gains (losses),979.0,979.0,0.0,1
+life statements 2022,insurers = total,Reinsurance ceded to Tan Re,22063.0,22063.0,0.0,1
+life statements 2022,insurers = total,Reinsurance ceded to foreign companies,12611.0,12611.0,0.0,1
+life statements 2022,insurers = total,Reinsurance ceded to other local companies,0.0,0.0,0.0,1
+life statements 2022,insurers = total,Total Income,226163.0,226163.0,0.0,1
+life statements 2022,insurers = total,Total Income (2),8844.0,8843.0,-1.0,1
+life statements 2022,insurers = total,Total Investment Income,17550.0,17550.0,0.0,1
+life statements 2022,insurers = total,Total Policy Holder benefits,122160.0,122160.0,0.0,1
+life statements 2022,insurers = total,Total expenses,92934.0,92934.0,0.0,1
+general statements 2022,identity,Net Premiums Written | ASSEMBLE,25604.0,25604.0,0.0,1
+general statements 2022,identity,Net Premiums Written | ALLIANCE,50205.0,50205.0,0.0,1
+general statements 2022,identity,Net Premiums Written | BRITAM,16054.0,16054.0,0.0,1
+general statements 2022,identity,Net Premiums Written | BUMACO,14337.0,14337.0,0.0,1
+general statements 2022,identity,Net Premiums Written | FIRST,11336.0,11336.0,0.0,1
+general statements 2022,identity,Net Premiums Written | GA,4861.0,4861.0,0.0,1
+general statements 2022,identity,Net Premiums Written | HERITAGE,15420.0,15420.0,0.0,1
+general statements 2022,identity,Net Premiums Written | ICEA LION,9088.0,9089.0,1.0,1
+general statements 2022,identity,Net Premiums Written | IGT,1613.0,1613.0,0.0,1
+general statements 2022,identity,Net Premiums Written | JUBILEE ALLIANZ,31580.0,31580.0,0.0,1
+general statements 2022,identity,Net Premiums Written | JUBILEE HEALTH,19492.0,19492.0,0.0,1
+general statements 2022,identity,Net Premiums Written | MAXINSURE,3794.0,3794.0,0.0,1
+general statements 2022,identity,Net Premiums Written | MAYFAIR,15273.0,15274.0,1.0,1
+general statements 2022,identity,Net Premiums Written | METICULOUS,10053.0,10053.0,0.0,1
+general statements 2022,identity,Net Premiums Written | MGEN,3675.0,3675.0,0.0,1
+general statements 2022,identity,Net Premiums Written | MILEMBE,4686.0,4686.0,0.0,1
+general statements 2022,identity,Net Premiums Written | MO,10084.0,10084.0,0.0,1
+general statements 2022,identity,Net Premiums Written | NIC,28190.0,28190.0,0.0,1
+general statements 2022,identity,Net Premiums Written | PHOENIX,10814.0,10814.0,0.0,1
+general statements 2022,identity,Net Premiums Written | RELIANCE,24396.0,24396.0,0.0,1
+general statements 2022,identity,Net Premiums Written | SANLAM GENERAL,15340.0,15341.0,1.0,1
+general statements 2022,identity,Net Premiums Written | STRATEGIS,76230.0,76231.0,1.0,1
+general statements 2022,identity,Net Premiums Written | TANZINDIA,6175.0,6175.0,0.0,1
+general statements 2022,identity,Net Premiums Written | UAP,8471.0,8471.0,0.0,1
+general statements 2022,identity,Net Premiums Written | ZIC,25575.0,25575.0,0.0,1
+general statements 2022,identity,Net Premiums Written | TOTAL 2022,442346.0,442346.0,0.0,1
+general statements 2022,identity,Net Premiums Written | TOTAL 2021,393900.0,393900.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | ASSEMBLE,23659.0,23659.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | ALLIANCE,46855.0,46855.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | BRITAM,17238.0,17238.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | BUMACO,13656.0,13656.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | FIRST,9944.0,9943.0,-1.0,1
+general statements 2022,identity,Net Premiums Earned | GA,4074.0,4074.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | HERITAGE,14979.0,14979.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | ICEA LION,7977.0,7976.0,-1.0,1
+general statements 2022,identity,Net Premiums Earned | IGT,2058.0,2058.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | JUBILEE ALLIANZ,28171.0,28171.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | JUBILEE HEALTH,17600.0,17599.0,-1.0,1
+general statements 2022,identity,Net Premiums Earned | MAXINSURE,1287.0,1287.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | MAYFAIR,14590.0,14590.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | METICULOUS,10694.0,10694.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | MGEN,3314.0,3314.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | MILEMBE,4149.0,4149.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | MO,9235.0,9235.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | NIC,30957.0,30957.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | PHOENIX,10810.0,10810.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | RELIANCE,21752.0,21752.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | SANLAM GENERAL,13330.0,13330.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | STRATEGIS,72924.0,72924.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | TANZINDIA,5982.0,5981.0,-1.0,1
+general statements 2022,identity,Net Premiums Earned | UAP,8541.0,8541.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | ZIC,23739.0,23740.0,1.0,1
+general statements 2022,identity,Net Premiums Earned | TOTAL 2022,417512.0,417512.0,0.0,1
+general statements 2022,identity,Net Premiums Earned | TOTAL 2021,370626.0,370627.0,1.0,1
+general statements 2022,identity,Total Underwriting Expenses | ASSEMBLE,27821.0,27821.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | ALLIANCE,41808.0,41808.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | BRITAM,17480.0,17480.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | BUMACO,13233.0,13234.0,1.0,1
+general statements 2022,identity,Total Underwriting Expenses | FIRST,10196.0,10196.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | GA,4049.0,4048.0,-1.0,1
+general statements 2022,identity,Total Underwriting Expenses | HERITAGE,14875.0,14874.0,-1.0,1
+general statements 2022,identity,Total Underwriting Expenses | ICEA LION,8767.0,8767.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | IGT,4037.0,4037.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | JUBILEE ALLIANZ,31127.0,31127.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | JUBILEE HEALTH,20730.0,20730.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | MAXINSURE,3448.0,3448.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | MAYFAIR,13720.0,13721.0,1.0,1
+general statements 2022,identity,Total Underwriting Expenses | METICULOUS,10064.0,10064.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | MGEN,3256.0,3256.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | MILEMBE,4227.0,4227.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | MO,7371.0,7371.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | NIC,16324.0,16325.0,1.0,1
+general statements 2022,identity,Total Underwriting Expenses | PHOENIX,12866.0,12866.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | RELIANCE,24276.0,24276.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | SANLAM GENERAL,13271.0,13270.0,-1.0,1
+general statements 2022,identity,Total Underwriting Expenses | STRATEGIS,73053.0,73053.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | TANZINDIA,5093.0,5093.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | UAP,14468.0,14467.0,-1.0,1
+general statements 2022,identity,Total Underwriting Expenses | ZIC,22063.0,22063.0,0.0,1
+general statements 2022,identity,Total Underwriting Expenses | TOTAL 2022,417623.0,417622.0,-1.0,1
+general statements 2022,identity,Total Underwriting Expenses | TOTAL 2021,372765.0,372766.0,1.0,1
+general statements 2022,identity,Underwritng Income (Loss) | ASSEMBLE,-4162.0,-4162.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | ALLIANCE,5047.0,5047.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | BRITAM,-242.0,-242.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | BUMACO,422.0,423.0,1.0,1
+general statements 2022,identity,Underwritng Income (Loss) | FIRST,-252.0,-252.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | GA,25.0,25.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | HERITAGE,104.0,104.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | ICEA LION,-790.0,-790.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | IGT,-1979.0,-1979.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | JUBILEE ALLIANZ,-2956.0,-2956.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | JUBILEE HEALTH,-3130.0,-3130.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | MAXINSURE,-2161.0,-2161.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | MAYFAIR,870.0,870.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | METICULOUS,630.0,630.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | MGEN,57.0,58.0,1.0,1
+general statements 2022,identity,Underwritng Income (Loss) | MILEMBE,-78.0,-78.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | MO,1864.0,1864.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | NIC,14632.0,14633.0,1.0,1
+general statements 2022,identity,Underwritng Income (Loss) | PHOENIX,-2056.0,-2056.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | RELIANCE,-2524.0,-2524.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | SANLAM GENERAL,59.0,59.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | STRATEGIS,-129.0,-129.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | TANZINDIA,888.0,889.0,1.0,1
+general statements 2022,identity,Underwritng Income (Loss) | UAP,-5927.0,-5927.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | ZIC,1676.0,1676.0,0.0,1
+general statements 2022,identity,Underwritng Income (Loss) | TOTAL 2022,-110.0,-111.0,-1.0,1
+general statements 2022,identity,Underwritng Income (Loss) | TOTAL 2021,-2139.0,-2139.0,0.0,1
+general statements 2022,insurers = total,Change in unearned premiums,-24834.0,-24834.0,0.0,1
+general statements 2022,insurers = total,Commissions,29921.0,29919.0,-2.0,1
+general statements 2022,insurers = total,Dividends,2171.0,2172.0,1.0,1
+general statements 2022,insurers = total,Foreign exchange gains (losses),910.0,912.0,2.0,1
+general statements 2022,insurers = total,Gross Premiums Written,895122.0,895125.0,3.0,1
+general statements 2022,insurers = total,Income transferred from Life Fund,0.0,0.0,0.0,1
+general statements 2022,insurers = total,Incurred Claims,198143.0,198144.0,1.0,1
+general statements 2022,insurers = total,Interest,56679.0,56681.0,2.0,1
+general statements 2022,insurers = total,Investment expenses,1163.0,831.0,-332.0,0
+general statements 2022,insurers = total,Management Expenses,189558.0,189559.0,1.0,1
+general statements 2022,insurers = total,Net Income after tax,55005.0,55006.0,1.0,1
+general statements 2022,insurers = total,Net Premiums Earned,417512.0,417515.0,3.0,1
+general statements 2022,insurers = total,Net Premiums Written,442346.0,442346.0,0.0,1
+general statements 2022,insurers = total,Net operating income,-110.0,-112.0,-2.0,1
+general statements 2022,insurers = total,Non recurring income/(losses),-27.0,-27.0,0.0,1
+general statements 2022,insurers = total,Other income,6407.0,6407.0,0.0,1
+general statements 2022,insurers = total,Other investment income,4786.0,1905.0,-2881.0,0
+general statements 2022,insurers = total,Realized gains (losses),10.0,10.0,0.0,1
+general statements 2022,insurers = total,Reinsurance Premium,452776.0,452775.0,-1.0,1
+general statements 2022,insurers = total,Tax,-15260.0,-15259.0,1.0,1
+general statements 2022,insurers = total,Total Investment Income,63995.0,63997.0,2.0,1
+general statements 2022,insurers = total,Total Underwriting Expenses,417623.0,417623.0,0.0,1
+general statements 2022,insurers = total,Underwritng Income (Loss),-110.0,-112.0,-2.0,1
+general statements 2022,insurers = total,Unrealized gains (losses),602.0,602.0,0.0,1

@@ -1,0 +1,16 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                                  ASSEMBLE          ALLIANCE            BRITAM            BUMACO             FIRST                GA          HERITAGE
+Gross Premiums Written                                              30,106            90,309            32,854            16,348            15,150            11,093            55,288
+Reinsurance Premium                                                  4,502            40,104            16,800             2,011             3,814             6,232            39,868
+Net Premiums Written                                                25,604            50,205            16,054            14,337            11,336             4,861            15,420
+Change in unearned premiums                                        (1,945)           (3,350)             1,184             (681)           (1,393)             (787)             (441)
+Net Premiums Earned                                                 23,659            46,855            17,238            13,656             9,944             4,074            14,979
+Incurred Claims                                                     16,425            21,990             6,618             5,239             2,514               966             6,851
+Commissions                                                          3,550             6,171             1,442             1,878               833               123               203
+Management Expenses                                                  7,846            13,647             9,420             6,117             6,849             2,959             7,820
+Total Underwriting Expenses                                         27,821            41,808            17,480            13,233            10,196             4,049            14,875
+Underwritng Income (Loss)                                          (4,162)             5,047             (242)               422             (252)                25               104
+Interest                                                               955             4,728             2,747             1,956               765               803             2,320
+Dividends                                                                -               581                 -                 -                 -                 -                60
+Realized gains (losses)                                                  -                 -                 -                 -                 -                 -                 -
+Unrealized gains (losses)                                                -                 -                16                 -                 -                 -               111

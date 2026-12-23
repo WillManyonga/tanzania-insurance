@@ -1,0 +1,16 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                             ALLIANCE LIFE       BUMACO LIFE      JUBILEE LIFE        METRO LIFE          NIC LIFE       SANLAM LIFE        TOTAL 2022        TOTAL 2021
+Total Income                                                        23,345               457            12,878             9,673            24,849           154,961           226,163           160,601
+Claims                                                               6,447                31             2,537             4,986            21,394            40,229            75,624            70,192
+Annuity Payments                                                         -                 -                 -                 -                 -                 -                 -                 -
+Policy surrenders                                                        -                 -                 -                 -                 -                 -                 -                 -
+Change in actuarial liabilities                                      1,778                 -             1,812           (1,566)                 -            44,257            46,280            25,366
+Interest on policy holder amounts                                        -                 -                 -                 -                 -                 -                 -                 -
+Other policy holder benefits                                             -               256                 -                 -                 -                 -               256               139
+Total Policy Holder benefits                                         8,225               286             4,349             3,420            21,394            84,486           122,160            95,697
+Commissions                                                          9,493                18             2,251             3,499             1,261            45,845            62,366            42,113
+Management Expenses                                                  4,750               299             5,255             2,123             2,561            15,579            30,568            26,093
+Total expenses                                                      14,242               318             7,506             5,622             3,822            61,424            92,934            68,205
+Net Operating Income                                                   878             (147)             1,023               631             (368)             9,051            11,069           (3,301)
+Nonrecurring Income (expenses)                                       (164)                 -               146                 -                 -           (2,207)           (2,225)           (2,208)
+Total Income                                                           714             (147)             1,168               631             (368)             6,845             8,844           160,601

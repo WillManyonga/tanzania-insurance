@@ -10,12 +10,12 @@ order,scope,pattern,company_id,notes
 90,non_life,^SANLAM GENERAL$,sanlam_general_tz,
 100,non_life,^ALLIANCE$,alliance_general_tz,
 110,non_life,^HERITAGE$,heritage_tz,
-120,non_life,^AAR$,aar_tz,
+120,non_life,^AAR$,assemble_tz,
 130,non_life,^RELIANCE\b,reliance_tz,
-140,non_life,^UAP$,uap_tz,
+140,non_life,^UAP$,newtan_tz,
 150,non_life,^BRITAM$,britam_tz,
-160,non_life,^METROPOLI ?TAN$,metropolitan_general_tz,
-170,non_life,^PHOENIX$,phoenix_tz,
+160,non_life,^METROPOLI ?TAN$,meticulous_tz,
+170,non_life,^PHOENIX$,mua_tz,
 180,non_life,^STRATEGIS$,strategis_tz,
 190,non_life,^NIC$,nic_general_tz,
 200,non_life,^ZIC$,zic_tz,
@@ -40,5 +40,27 @@ order,scope,pattern,company_id,notes
 390,non_life,^NEWTAN$,newtan_tz,
 400,non_life,^JUBILEE HEALTH$,jubilee_health_tz,
 400,non_life,^SANLAM$,sanlam_general_tz,Wrapped name (Sanlam / General) in the 2017-2018 tables
-410,non_life,^METROPOLITA$,metropolitan_general_tz,Wrapped name in the 2017-2018 tables
+410,non_life,^METROPOLITA$,meticulous_tz,Wrapped name in the 2017-2018 tables
 420,non_life,^STAR$,star_general_tz,Wrapped name (Star / General)
+500,life,^NATIONAL INSURANCE|^NIC ?T$|^NIC T\b,nic_life_tz,
+510,life,^AFRICAN( LIFE)?\b,sanlam_life_tz,African Life Assurance became Sanlam Life in August 2015
+520,life,^ALLIANCE\b,alliance_life_tz,"Composite Alliance Insurance Corporation to 2010, then Alliance Life"
+530,life,^JUBILEE\b,jubilee_life_tz,
+540,life,^ZIC$|^ZANZIBAR,zic_life_tz,
+550,non_life,^NATIONAL INSURANCE,nic_general_tz,
+560,non_life,^HERITAGE\b,heritage_tz,
+570,non_life,^PHOENIX\b,mua_tz,
+580,non_life,^ALLIANCE INSURANCE,alliance_general_tz,
+590,non_life,^JUBILEE INSURANCE,jubilee_allianz_tz,
+600,non_life,^LION\b,icea_lion_tz,Same prior-year total under ICEA Lion in the 2013 report
+610,non_life,^(ROYAL|REAL)\b,britam_tz,Royal became Real (same 2006 total in the 2007 report); Real became Britam
+620,non_life,^(IMPERIAL|NIKO)\b,sanlam_general_tz,Imperial became Niko (same 2004 total in the 2005 report); Niko became Sanlam General in 2015
+630,non_life,^ZANZIBAR,zic_tz,
+640,non_life,^TANZINDIA\b,tanzindia_tz,
+650,non_life,^STRATEGIS\b,strategis_tz,
+660,non_life,^(UAP )?CENTURY\b,newtan_tz,Century became UAP Century (same 2012 total in the 2013 report)
+670,non_life,^MOMENTUM\b,meticulous_tz,Momentum became Metropolitan (same 2011 total in the 2012 report)
+680,non_life,^GOLDEN\b|^G CRESCENT\b|^G/CRESCENT,mo_tz,Golden Crescent became MO Assurance (same 2012 total in the 2013 report)
+690,non_life,^PROSPERITY\b,prosperity_tz,
+700,non_life,^MWANANCHI\b,mwananchi_tz,
+710,non_life,^METROPOLI ?-? ?TAN\b,meticulous_tz,

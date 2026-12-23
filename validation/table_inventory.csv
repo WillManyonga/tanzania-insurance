@@ -1,200 +1,88 @@
 source_file,year,quarter,where,title,table_key,layout,rows_read
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p1.t1,INSURANCE MARKET PERFORMANCE REPORT,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p1.t2,PERFORMANCE,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p2.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p3.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p4.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p5.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p6.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p6.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p7.t1,CONTENTS ix WELCOMENOTE x LETTEROFTRANSIMITTAL xi STATEMENTOFTHECOMMISSIONEROFINSURANCE xii KEYFIGURESFOR2021. xv TANZANIAINSURANCEREGULATORYAUTHORITY(TIRA)OPERATIONS xviii SENIORMANAGEMENT 1 OPERATIONSREPORT. 1.BACKGROUNDOFTHEINSURANCEMARKET 1.1.DescriptionoftheInsuranceBusiness. 1.2.TanzaniaInsuranceRegulatoryAuthorityanditsobjectives 1.3.Licensing 6 2.SUPERVISION 2.1.RiskBasedInspections. 2.2.SupervisoryManagementSystems. 2.3.RegulatoryFrameworkfortheIndustry. 3.INSURANCEMARKETDEVELOPMENTANDOUTLOOK 8 3.1.PublicAwarenessandEducationPrograms. 3.2.FutureOutlook 12 4.INSURANCEMARKETOVERVIEW 4.1.GlobalInsurancePerformance. 4.2.AfricaInsuranceMarketPerformanceReview. 4.3.RegionalInsuranceMarketDevelopments. 4.4.ImpactofCOVID19ontheInsuranceIndustry. 4.5.NationalEconomicDevelopmentsandSectoralPerformance. 4.6.ContributionofCommercialInsurancetotheGrossDomesticProduct(GDP) 4.7.InsuranceContributiontoEconomicActivities. 4.8.ContributionofInsurancetotheIndustrialSector. 4.9.InsurancePerCapita/Density. 4.10.TanzaniaInsuranceInvestmentOpportunities. 4.11.OwnershipStructure. 4.12.InsuranceIndustryManagementComposition. 4.13.NatureofBusinessConducted. 4.14.NewInsuranceProducts. 4.15.InsuranceBusinessPerformanceHighlights. 22 5.GENERALINSURANCE-MARKETPERFORMANCEOVERVIEW 5.1.VolumeofBusiness. 5.2.GeneralInsurance-PortfolioMix. 5.3.PremiumCeded. 5.4.GeneralInsuranceUnderwritingResults(Classwise) 5.5.BusinessProfitResults. 5.6.GeneralInsurance–KeyPerformanceIndicators. 5.7.GeneralInsurance–UnderwritingTrends. 30 6.LIFEASSURANCEMARKETPERFORMANCEOVERVIEW. 6.1.CompaniesTransactingLifeInsurance. 6.2.LifeAssuranceProductsinTanzaniaMarket 6.3.LifeAssuranceBusinessAnalysis. 6.4.PremiumCeded. 6.5.LongTermAssuranceKeyPerformanceIndicators. 6.6.LifeAssurance-UnderwritingTrends. 6.7.LifeAssurance-ClaimsandBenefitsPayments. 6.8.LifeAssurance-ManagementExpenses. 6.9.MarketLeadersLifeInsurance. 34 7.INTERMEDIARIESPERFOMANCE. 7.1.BrokersParticipationInInsuranceUnderwriting: 7.2.AgentsParticipationinInsuranceUnderwriting. 7.3.BancassuranceAgents’ParticipationInInsuranceUnderwriting. 37 8.DISTRIBUTIONOFINSURANCEBUSINESSREGIONALWISEINTANZANIA.,skip,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p8.t1,CONTENTS 39 9.OPERATIONALRESULTSOFREINSURANCECOMPANIESINTANZANIA. 9.1.VolumeofbusinessandMarketshareofReinsuranceCompanies. 9.2.KeyPerformanceIndicatorsforReinsuranceCompanies. 42 10.OPERATIONALRESULTSOFREINSURANCEBROKERSINTANZANIA. 10.1.AnalysisofReinsuranceBrokers’Performance. 10.2.AssessmentofStatementofComprehensiveIncome. 43 11.ReinsuranceAnalysisandRegulationsinTanzania. 11.1.ProjectinLocalizationofLifeAssuranceBusiness. 11.2.EstablishmentofOil&GasConsortium. 11.3.AchievementsaftertheIntroductionofCircular55 11.4.RetentionLevelforGeneralInsurancebusiness. 11.5.IndividualCompaniesRetentionAnalysisforGeneralInsurance. 11.6.ClassWiseRetentionAnalysisforGeneralInsurance. 11.7.RetentionAnalysisforLifeAssuranceBusiness. 11.8.RetentionAnalysisLifeAssurance. 49 12.STATEMENTOFRISKMANAGEMENT. 12.1.ExternalRisk. 12.2.MarketRisk. 12.3.LiquidityRisk 12.4.Governancerisk 12.5.Fraudrisk 12.6.Litigationrisk 12.7.Underwritingrisk 12.8.Insurancerisk 12.9.Compliancerisk 12.10.Cyberrisk 53 TANZANIAINSURANCEOMBUDSMANREPORT. 1.Introduction. 2.DisputeDetermination. 2.1.NatureofDisputesandStagesofResolutionDuringthePeriodUnderReview. 2.2.RegistrantsAgainstWhomComplaintsWereFiled. 2.3.OtherActivitiesPerformed.,skip,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p9.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p10.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p11.t2,requirementsandclaimsmanagementpractises.,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p12.t3,TOTALINDUSTRYASSETS(TZSMILLION) KEYRATIOSFORNON-LIFE,skip,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p12.t4,TOTALNUMBEROFCLAIMSPAID,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p12.t5,GROSSWRITTENPREMIUM(TZSMILLION),,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p12.t6,LIFE,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p12.t7,INVESTMENTASSETS(LIFE),,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p12.t8,"LIFE 222999222,,,333555111",,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p13.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p14.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p15.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p16.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p17.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p17.t3,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p18.t3,HUMANRESOURCEMANAGEMENT,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p19.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p20.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p21.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p22.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p23.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p24.t2,insurancefromtimetotime. industry.,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p25.t2,(GDP) by ensuring Sharia compliant consumers are repudiation of claims which were equally attended some,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p26.t2,disseminateawareness.(SeeTable3.2).,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p27.t2,2017 2018 2019 2020 2021,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p28.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p29.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p29.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p30.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p31.t2,insurers can offer in guaranteed life assurance products.,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p32.t2,by 7.4% in Uganda and 4.8% in Kenya and Non-life GWP,skip,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p33.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p34.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p35.t2,"premium per capita for 2021 was TZS 15,334.1 compared",,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p36.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p37.t2,transactedbothlifeand Table4.9).,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p38.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p39.t2,"RelatedParties 999,,,777777666",,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p39.t3,"777555,,,000888999",,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p39.t5,"777666,,,111111999",,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p39.t6,0 100k 200k 300k,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p40.t2,Percentage,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p41.t2,Table4A-appended).,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p42.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p43.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p44.t2,Expenses to Net Premiums Earned increased to 45.2% in,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p45.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p46.t2,e,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p47.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p48.t2,0 25 50,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p49.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p50.t2,36,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p50.t3,"6.9.MarketLeadersLifeInsurance 777,,,999333111",,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p50.t4,Charts6.4to6.8. NI C LI F N L A M LI F U BI L E E LI F L LI A N C E L E T R O P O L U M A C O LI,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p51.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p52.t2,"Accident (31.0%), Motor (30.9%), Aviation (27.9 %) and Other Life 10.6% (2020: 12.5%) and individual life 0.2%",,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p53.t2,oftotalinsurancepremiumwritten.,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p54.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p55.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p56.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p57.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p58.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p59.t2,TotalAssets GWP,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p60.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p61.t2,Clause 29 of the circular referred above requires life the Tanzanian market and development of technical skills,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p62.t2,taxoverthelastthreeyears2019to2021.,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p63.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p64.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p65.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p66.t2,T,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p67.t2,healthyliquiditystatusoftheindustry.,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p68.t2,for both non life insurance and life assurance portfolios.,skip,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p69.t2,otherplayerstoadopttheresiliencemeasures.,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p70.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p71.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p72.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p73.t2,CORPORATEINFORMATION,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p73.t3,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p74.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p75.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p76.t2,Week. Participation to these events to a large extent on their rights and process of insurance claims. About 50,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p77.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p78.t1,INSURANCE MARKET PERFORMANCE TABLES,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p79.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p80.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p81.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p82.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p83.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p84.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p85.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p86.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p87.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p88.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p89.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p90.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p91.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p92.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p93.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p94.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p95.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p96.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p97.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p98.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p99.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p100.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p101.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p102.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p103.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p104.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p105.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p106.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p107.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p108.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p109.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p110.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p111.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p112.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p113.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p114.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p115.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p116.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p117.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p118.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p119.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p120.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p121.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p122.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p123.t2,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p124.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p125.t2,RAHC,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p126.t2,TRAHC,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p127.t2,RAHC,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p128.t3,k053 k003 k052 k002 k051 k001 k05 0,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p129.t2,2,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p130.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p130.t2,102,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p131.t2,02,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p132.t3,102,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p133.t2,3,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p133.t3,k004 k003 k002 k001 0,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p134.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p134.t2,7,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p134.t3,k002 k051 k001 k05 0,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p135.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p135.t2,9,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p135.t3,k005 k052 0,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p136.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p137.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p138.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p139.t1,"INSURANCE BROKERS 1. Completed Application form together with 12. Attested declaration on solvency and non-conviction nonrefundable application fees of TZS 25,000/= Payment in criminal offences of Members under 9, 10 and 11 shouldbemadethroughcontrolnumberprovidedbythe above. Authority. 13.ValidTrading/Businesslicense 2.CopiesofMemorandumandArticlesofAssociation. 14. Details of financial interest in other Insurance 3. Payment of Registration and Annual fees of TZS Companies,Brokingfirm(s)andAgencies 2,500,000/= and TZS 750,000/= respectively. Payment 15.FulldetailsofCompanyAuditors. shouldbemadethroughcontrolnumberprovidedbythe 16.ParticularsofyourBankers. Authority. 17.Fulldetailsoflegaladvisors 4. Copy of the Certificate of incorporation of the 18. Three to five years Business Plan of the Company to CompanyinTanzania/Certificateofregistration. include among other things, Company profile, Strategies, 5. Copies of Memorandum and Articles of Association of SWOT analysis, and the following Projected Financial Corporateshareholders,ifany. statements: 6. Professional Indemnity Insurance Cover with Sum a.Balancesheet InsuredofTZS100,000,000/=(Minimum) b.RevenueAccount 7.FidelityGuaranteeInsuranceCoverwithSumInsuredof c.LossandProfitAccount TZS50,000,000/=(Minimum) d.Cashflowstatement 8. Proof/Evidence of Minimum paid up share capital of 19. Organization and Administrative Structure of the TZS 18,100,000/=, in case of foreign investors, evidence Company. ofactualremittanceoffundinTanzaniamustbeprovided 20.PhysicaladdressofyourofficesinTanzania and at least one third of the shares should be owned by 21.CopyofshareCertificatesissuedtoyourshareholders Tanzanians. 22.Copyofpassportforallcompanydirectors. 9.ParticularsofPrincipalOfficer 23. Copy of passports/birth affidavits for the company a.UpdatedCV directors b. Professional certificates (Minimum advanced diploma 24. At the renewal of License in additional to the above, in Insurance and experience of at least three years in thefollowinginformationisrequired: insurancebusiness. a.Compliancewithstatutoryreturns. c.Employmentcontract. b. Confirmation from insurers that the broker has no d. Declaration statements on solvency and good overdue outstanding premium to them as at 30th character. September. e. Birth certificate/affidavit, in case of foreigner a copy of c.Pendingissues,withotherinsurers,ifany. passport,workpermitneedstobesubmitted. d.Complaints,ifany. f.Twopassportsizephotographsoftheprincipalofficer e. Compliance with Conditional Imposed at last 10. Particulars of Board Members of the Company. Your Registration. Boardmusthaveatleastthreemembers. 25. Business Operations must commence within 12 a.UpdatedCV monthsfromthedatethelicenseisgranted. b.Copyofpassport/BirthCertificate/Affidavit. c. Declaration statements on solvency and good character d.Workpermitandcopyofpassportsmustbesubmitted. (Incaseofforeigners. 11.ParticularsofSeniorManagementStaff.(sameasitem No.10)",skip,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p140.t1,"BANCASSURANCE AGENTS 1.ABancassuranceagentmayactforaminimumofthree 11.ParticularsofPrincipalOfficer(s):- andamaximumofteninsurers; a.UpdatedCurriculumVitae(CV) 2. Completed Application form together with b. Professional certificates (Bachelor ‘s degree or its nonrefundableapplicationfeesofTshs.25,000/=.; equivalent in insurance, bank, risk management, law, 3. Payments of Annual license maintenance fees of Tzs. actuarial science, finance or related field from recognized 1,000,000/-andRegistrationfeeofTzs.5,000,000/=; institution)andworkingexperienceofatleastthreeyears 4. On item 2 and 3; you will be required to be provided ininsuranceindustry with Control Number(s) from TIRA for making payments c.SwornDeclarationofgoodcharacterandsolvency. of Application Fee, Annual license maintenance and d.Attesteddeclarationonsolvencyandnon-convictionin RegistrationFee.Pleasecontactusatcoi@tira.go.tz; criminaloffences; 5. A resolution of the board of directors of the bank or e.His/herEmploymentcontract; financial institution that the bank or financial institution f.Twopassportsizephotographsoftheprincipalofficer. asthecasemaybemayconductBancassurancebusiness; 12.Particularsofspecifiedpersons:- 6.AletterofnoobjectionissuedbytheBankofTanzania; a.UpdatedCurriculumVitae(CV) 7. An agency agreement between the bank or financial b. Professional certificates (Minimum certificate in institution and an insurer; The Bancassurance agency insurance/CoP) agreement between the Bancassurance agent and an c.SwornDeclarationofgoodcharacterandsolvency. insurer required under sub-regulation (3)(c) shall d.Attesteddeclarationonsolvencyandnon-convictionin indicate:- criminaloffences; a. the mode to be used to remit premium to the insurer e.His/herEmploymentcontract; whichshallbeconsistentwithSection72oftheInsurance f.Twopassportsizephotographsoftheprincipalofficer. Act; 13.ValidTrading/Businesslicense; b.theclaimshandlingprocesstobeused; 14.Particularsofshareholdingpattern; c. the safeguards to be made available to the policy 15.Particularsofyourbankers; holders; 16. Evidence of professional indemnity insurance and d. the commission and fees to be charged and the mode fidelity insurance for the Bancassurance principal officer ofpayment andthespecifiedperson e.ascheduleoftheproductsandservicestobeoffered; 17. The branches of the bank or financial institution that f.theproceduretobeusedtosettleanyconflictbetween aretobeusedbytheBancassuranceagentinconducting theBancassuranceagentandaninsurer; Bancassurancebusiness; g. Modalities and frequency for reconciliation of the 18. Names and particulars of specified persons to be premiums and the other funds resulting from stationed at each of the branches referred to under Bancassurancebusiness;and paragraph(h)hereinabove; h.AnyotherrequirementastheAuthoritymaydeemfit. 19. Affidavit of each of the principal officer or specified 8. A duly filled fit-and-proper requirements questionnaire person to the effect that they have never been adjudged for the Bancassurance principal officer and specified bankrupt; compounded with creditors; or convicted by a persons, prescribed in Form 3 as specified in the Second court of competent jurisdiction in any country of any scheduleofRegulations; offenceinvolvingfraud,dishonestyorfelony;and 9. Copies of Memorandum and Articles of 20.AnyotherinformationthattheAuthoritymayrequire. Association/ExtractfromRegistrar. 10. Copy of the Certificate of incorporation of the CompanyinTanzania/Certificateofregistration.",skip,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p141.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p142.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p143.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p144.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p145.t1,,,,0
-data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,p146.t1,,,,0
+data/raw/annual_report/2004/TZA_2004_annual_report.pdf,2004,,58,Table 5A,tz_gen_gwp,pdf_layout:insurer_rows,103
+data/raw/annual_report/2004/TZA_2004_annual_report.pdf,2004,,59,Table 5B,tz_life_gwp,pdf_layout:insurer_rows,24
+data/raw/annual_report/2004/TZA_2004_annual_report.pdf,2004,,60,Table 6A(i): revenue account,tz_gen_is,pdf_layout:insurer_cols,98
+data/raw/annual_report/2004/TZA_2004_annual_report.pdf,2004,,62,Life income and expenditure statement,tz_life_is,pdf_layout:insurer_measures,20
+data/raw/annual_report/2005/TZA_2005_annual_report.pdf,2005,,29,Table 1A,tz_gen_gwp,pdf_layout:insurer_rows,98
+data/raw/annual_report/2005/TZA_2005_annual_report.pdf,2005,,30,Table 1B,tz_life_gwp,pdf_layout:insurer_rows,29
+data/raw/annual_report/2005/TZA_2005_annual_report.pdf,2005,,31,Table 6A(i): revenue account,tz_gen_is,pdf_layout:insurer_cols,98
+data/raw/annual_report/2005/TZA_2005_annual_report.pdf,2005,,33,Life income and expenditure statement,tz_life_is,pdf_layout:insurer_measures,24
+data/raw/annual_report/2006/TZA_2006_annual_report.pdf,2006,,87,Table 5A,tz_gen_gwp,pdf_layout:insurer_rows,118
+data/raw/annual_report/2006/TZA_2006_annual_report.pdf,2006,,88,Table 5B,tz_life_gwp,pdf_layout:insurer_rows,30
+data/raw/annual_report/2006/TZA_2006_annual_report.pdf,2006,,89,Table 6A(i): revenue account,tz_gen_is,pdf_layout:insurer_cols,112
+data/raw/annual_report/2006/TZA_2006_annual_report.pdf,2006,,91,Life income and expenditure statement,tz_life_is,pdf_layout:insurer_measures,24
+data/raw/annual_report/2007/TZA_2007_annual_report.pdf,2007,,92,Life income and expenditure statement,tz_life_is,pdf_layout:insurer_measures,24
+data/raw/annual_report/2007/TZA_2007_annual_report.pdf,2007,,88,Table 5A (image),tz_gen_gwp,pdf_layout:insurer_rows,136
+data/raw/annual_report/2007/TZA_2007_annual_report.pdf,2007,,89,Table 5B (image),tz_life_gwp,pdf_layout:insurer_rows,30
+data/raw/annual_report/2007/TZA_2007_annual_report.pdf,2007,,90,Table 6A(i) (image),tz_gen_is,pdf_layout:insurer_cols,126
+data/raw/annual_report/2008/TZA_2008_annual_report.pdf,2008,,99,Table 5A,tz_gen_gwp,pdf_layout:insurer_rows,136
+data/raw/annual_report/2008/TZA_2008_annual_report.pdf,2008,,101,Table 5B,tz_life_gwp,pdf_layout:insurer_rows,30
+data/raw/annual_report/2008/TZA_2008_annual_report.pdf,2008,,103,Table 6A(i): revenue account,tz_gen_is,pdf_layout:insurer_cols,32
+data/raw/annual_report/2008/TZA_2008_annual_report.pdf,2008,,102,Table 6A(i): revenue account,tz_gen_is,pdf_layout:insurer_cols,94
+data/raw/annual_report/2008/TZA_2008_annual_report.pdf,2008,,105,Life income and expenditure statement,tz_life_is,pdf_layout:insurer_measures,24
+data/raw/annual_report/2009/TZA_2009_annual_report.pdf,2009,,110,Table 5A,tz_gen_gwp,pdf_layout:insurer_rows,199
+data/raw/annual_report/2009/TZA_2009_annual_report.pdf,2009,,112,Table 5B,tz_life_gwp,pdf_layout:insurer_rows,30
+data/raw/annual_report/2009/TZA_2009_annual_report.pdf,2009,,113,Table 6A: income statements,tz_gen_is,pdf_layout:insurer_cols,72
+data/raw/annual_report/2009/TZA_2009_annual_report.pdf,2009,,114-115,"Table 6A, pages 2-3",tz_gen_is,pdf_layout:insurer_cols,126
+data/raw/annual_report/2009/TZA_2009_annual_report.pdf,2009,,116,Table 6B: income statements,tz_life_is,pdf_layout:insurer_cols,49
+data/raw/annual_report/2010/TZA_2010_annual_report.pdf,2010,,111,Table 5A,tz_gen_gwp,pdf_layout:insurer_rows,246
+data/raw/annual_report/2010/TZA_2010_annual_report.pdf,2010,,113,Table 5B,tz_life_gwp,pdf_layout:insurer_rows,30
+data/raw/annual_report/2010/TZA_2010_annual_report.pdf,2010,,114-117,Table 6A: income statements,tz_gen_is,pdf_layout:insurer_cols,224
+data/raw/annual_report/2010/TZA_2010_annual_report.pdf,2010,,118,Table 6B: income statements,tz_life_is,pdf_layout:insurer_cols,49
+data/raw/annual_report/2011/TZA_2011_annual_report.pdf,2011,,124,Table 5A,tz_gen_gwp,pdf_layout:insurer_rows,238
+data/raw/annual_report/2011/TZA_2011_annual_report.pdf,2011,,126,Table 5B,tz_life_gwp,pdf_layout:insurer_rows,30
+data/raw/annual_report/2011/TZA_2011_annual_report.pdf,2011,,127,Table 5C,tz_gen_nwp,pdf_layout:insurer_rows,238
+data/raw/annual_report/2011/TZA_2011_annual_report.pdf,2011,,129-132,Table 6A: income statements,tz_gen_is,pdf_layout:insurer_cols,225
+data/raw/annual_report/2011/TZA_2011_annual_report.pdf,2011,,133,Table 6B: income statements,tz_life_is,pdf_layout:insurer_cols,49
+data/raw/annual_report/2012/TZA_2012_annual_report.pdf,2012,,107,Table 5A,tz_gen_gwp,pdf_layout:insurer_rows,243
+data/raw/annual_report/2012/TZA_2012_annual_report.pdf,2012,,109,Table 5B,tz_life_gwp,pdf_layout:insurer_rows,30
+data/raw/annual_report/2012/TZA_2012_annual_report.pdf,2012,,110,Table 5C,tz_gen_nwp,pdf_layout:insurer_rows,260
+data/raw/annual_report/2012/TZA_2012_annual_report.pdf,2012,,112-115,Table 6A: income statements,tz_gen_is,pdf_layout:insurer_cols,243
+data/raw/annual_report/2012/TZA_2012_annual_report.pdf,2012,,116,Table 6B: income statements,tz_life_is,pdf_layout:insurer_cols,49
+data/raw/annual_report/2013/TZA_2013_annual_report.pdf,2013,,117,Table 5A,tz_gen_gwp,pdf_layout:insurer_rows,251
+data/raw/annual_report/2013/TZA_2013_annual_report.pdf,2013,,119,Table 5B,tz_life_gwp,pdf_layout:insurer_rows,26
+data/raw/annual_report/2013/TZA_2013_annual_report.pdf,2013,,120,Table 5C,tz_gen_nwp,pdf_layout:insurer_rows,251
+data/raw/annual_report/2013/TZA_2013_annual_report.pdf,2013,,122-125,Table 6A: income statements,tz_gen_is,pdf_layout:insurer_cols,234
+data/raw/annual_report/2013/TZA_2013_annual_report.pdf,2013,,126,Table 6B: income statements,tz_life_is,pdf_layout:insurer_cols,56
 data/raw/annual_report/2015/TZA_2015_annual_report.pdf,2015,,150,Table 5A: general GWP by insurer and class,tz_gen_gwp,pdf_layout:insurer_rows,286
 data/raw/annual_report/2015/TZA_2015_annual_report.pdf,2015,,152,Table 5B: life GWP by insurer and class,tz_life_gwp,pdf_layout:insurer_rows,27
 data/raw/annual_report/2015/TZA_2015_annual_report.pdf,2015,,153,Table 5C: general NWP by insurer and class,tz_gen_nwp,pdf_layout:insurer_rows,286
 data/raw/annual_report/2015/TZA_2015_annual_report.pdf,2015,,155-158,Table 6A: general insurers' income statements,tz_gen_is,pdf_layout:insurer_cols,243
-data/raw/annual_report/2015/TZA_2015_annual_report.pdf,2015,,159,Table 6B: life insurers' income statements,tz_life_is,pdf_layout:insurer_cols,35
+data/raw/annual_report/2015/TZA_2015_annual_report.pdf,2015,,159,Table 6B: life insurers' income statements,tz_life_is,pdf_layout:insurer_cols,49
 data/raw/annual_report/2016/TZA_2016_annual_report.pdf,2016,,132,Table 3A,tz_gen_gwp,pdf_layout:insurer_rows,297
-data/raw/annual_report/2016/TZA_2016_annual_report.pdf,2016,,134,Table 3B,tz_life_gwp,pdf_layout:insurer_rows,19
+data/raw/annual_report/2016/TZA_2016_annual_report.pdf,2016,,134,Table 3B,tz_life_gwp,pdf_layout:insurer_rows,27
 data/raw/annual_report/2016/TZA_2016_annual_report.pdf,2016,,135,Table 3C,tz_gen_nwp,pdf_layout:insurer_rows,297
 data/raw/annual_report/2016/TZA_2016_annual_report.pdf,2016,,137-140,Table 4A,tz_gen_is,pdf_layout:insurer_cols,252
-data/raw/annual_report/2016/TZA_2016_annual_report.pdf,2016,,141,Table 4B,tz_life_is,pdf_layout:insurer_cols,35
+data/raw/annual_report/2016/TZA_2016_annual_report.pdf,2016,,141,Table 4B,tz_life_is,pdf_layout:insurer_cols,49
 data/raw/annual_report/2017/TZA_2017_annual_report.pdf,2017,,56,Table 3A,tz_gen_gwp,pdf_layout:insurer_rows,297
 data/raw/annual_report/2017/TZA_2017_annual_report.pdf,2017,,58,Table 3B,tz_life_gwp,pdf_layout:insurer_rows,30
 data/raw/annual_report/2017/TZA_2017_annual_report.pdf,2017,,59,Table 3C,tz_gen_nwp,pdf_layout:insurer_rows,297
 data/raw/annual_report/2017/TZA_2017_annual_report.pdf,2017,,61-64,Table 4A,tz_gen_is,pdf_layout:insurer_cols,252
-data/raw/annual_report/2017/TZA_2017_annual_report.pdf,2017,,65,Table 4B,tz_life_is,pdf_layout:insurer_cols,35
+data/raw/annual_report/2017/TZA_2017_annual_report.pdf,2017,,65,Table 4B,tz_life_is,pdf_layout:insurer_cols,49
 data/raw/annual_report/2018/TZA_2018_annual_report.pdf,2018,,68-69,Table 3A,tz_gen_gwp,pdf_layout:insurer_rows,297
-data/raw/annual_report/2018/TZA_2018_annual_report.pdf,2018,,71,Table 3B,tz_life_gwp,pdf_layout:insurer_rows,24
-data/raw/annual_report/2018/TZA_2018_annual_report.pdf,2018,,72,Table 3C,tz_gen_nwp,pdf_layout:insurer_rows,270
+data/raw/annual_report/2018/TZA_2018_annual_report.pdf,2018,,71,Table 3B,tz_life_gwp,pdf_layout:insurer_rows,30
+data/raw/annual_report/2018/TZA_2018_annual_report.pdf,2018,,72,Table 3C,tz_gen_nwp,pdf_layout:insurer_rows,297
 data/raw/annual_report/2018/TZA_2018_annual_report.pdf,2018,,74-77,Table 4A,tz_gen_is,pdf_layout:insurer_cols,252
-data/raw/annual_report/2018/TZA_2018_annual_report.pdf,2018,,78,Table 4B,tz_life_is,pdf_layout:insurer_cols,35
+data/raw/annual_report/2018/TZA_2018_annual_report.pdf,2018,,78,Table 4B,tz_life_is,pdf_layout:insurer_cols,49
+data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,90,Table 3A (image),tz_gen_gwp,pdf_layout:insurer_rows,324
+data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,94-95,Table 3C (image),tz_gen_nwp,pdf_layout:insurer_rows,324
+data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,102,Life premium by class (image; the report swaps the titles of 3B and 4B),tz_life_gwp,pdf_layout:insurer_rows,42
+data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,92-93,Life income statements (image; titled 3B),tz_life_is,pdf_layout:insurer_cols,63
+data/raw/annual_report/2021/TZA_2021_annual_report.pdf,2021,,98-101,Table 4A (image),tz_gen_is,pdf_layout:insurer_cols,261
+data/raw/annual_report/2022/TZA_2022_annual_report.pdf,2022,,134-135,Table 3A (scrambled text),tz_gen_gwp,pdf_layout:insurer_rows,308
+data/raw/annual_report/2022/TZA_2022_annual_report.pdf,2022,,140-141,Table 3C (scrambled text),tz_gen_nwp,pdf_layout:insurer_rows,308
+data/raw/annual_report/2022/TZA_2022_annual_report.pdf,2022,,152,Table 4B (scrambled text),tz_life_gwp,pdf_layout:insurer_rows,35
+data/raw/annual_report/2022/TZA_2022_annual_report.pdf,2022,,137-139,Table 3B (scrambled text),tz_life_is,pdf_layout:insurer_cols,56
+data/raw/annual_report/2022/TZA_2022_annual_report.pdf,2022,,144-151,Table 4A (scrambled text),tz_gen_is,pdf_layout:insurer_cols,270
 data/raw/annual_report/2023/TZA_2023_annual_report.pdf,2023,,157,Table 3A (IFRS 17 year),tz_gen_gwp,pdf_layout:insurer_rows,0
 data/raw/annual_report/2023/TZA_2023_annual_report.pdf,2023,,159,Table 3B,tz_life_gwp,pdf_layout:insurer_rows,0
 data/raw/annual_report/2023/TZA_2023_annual_report.pdf,2023,,160-167,Table 4A (IFRS 17),tz_gen_is,pdf_layout:insurer_cols,196
 data/raw/annual_report/2023/TZA_2023_annual_report.pdf,2023,,168-170,Table 4B (IFRS 17),tz_life_is,pdf_layout:insurer_cols,49
-data/raw/annual_report/2024/TZA_2024_annual_report.pdf,2024,,176-179,Appendix 3A: classes down; insurers across,tz_gen_gwp,pdf_layout:class_rows,486
+data/raw/annual_report/2024/TZA_2024_annual_report.pdf,2024,,176-179,Appendix 3A: classes down; insurers across,tz_gen_gwp,pdf_layout:class_rows,418
 data/raw/annual_report/2024/TZA_2024_annual_report.pdf,2024,,180-183,Appendix 3B (IFRS 17),tz_gen_is,pdf_layout:insurer_cols,139
-data/raw/annual_report/2024/TZA_2024_annual_report.pdf,2024,,188,Appendix 3 life GWP (title misprints 2018),tz_life_gwp,pdf_layout:insurer_rows,25
-data/raw/annual_report/2025/TZA_2025_annual_report.pdf,2025,,209-210,Appendix 3A part 1 (starts under Appendix 2P on p209); NHIF (public health fund) left out,tz_gen_gwp,pdf_layout:insurer_rows,45
-data/raw/annual_report/2025/TZA_2025_annual_report.pdf,2025,,213,Appendix 3A part 2 (p211-212 repeat it with different 2024 totals and are not read),tz_gen_gwp,pdf_layout:insurer_rows,125
-data/raw/annual_report/2025/TZA_2025_annual_report.pdf,2025,,214-219,Appendix 3B (IFRS 17),tz_gen_is,pdf_layout:insurer_cols,131
+data/raw/annual_report/2024/TZA_2024_annual_report.pdf,2024,,188,Appendix 3 life GWP (title misprints 2018),tz_life_gwp,pdf_layout:insurer_rows,28
+data/raw/annual_report/2024/TZA_2024_annual_report.pdf,2024,,189,"Table 3E: life income statement (IFRS 17), main lines",tz_life_is,pdf_layout:insurer_cols,39
+data/raw/annual_report/2025/TZA_2025_annual_report.pdf,2025,,209,"Appendix 3A, both parts joined; NHIF (public health fund) left out",tz_gen_gwp,pdf_layout:insurer_rows,392
+data/raw/annual_report/2025/TZA_2025_annual_report.pdf,2025,,214,"Appendix 3B (IFRS 17), main lines",tz_gen_is,pdf_layout:insurer_cols,182
 data/raw/annual_report/2025/TZA_2025_annual_report.pdf,2025,,229,Appendix 3D: life GWP by class (insurers across),tz_life_gwp,pdf_layout:class_rows,40
-data/raw/annual_report/2025/TZA_2025_annual_report.pdf,2025,,229-231,Appendix 3E life income statements (IFRS 17),tz_life_is,pdf_layout:insurer_cols,56
+data/raw/annual_report/2025/TZA_2025_annual_report.pdf,2025,,229-231,Appendix 3E life income statements (IFRS 17),tz_life_is,pdf_layout:insurer_cols,64

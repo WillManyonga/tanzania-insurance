@@ -1,0 +1,11 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                               SANLAM LIFE               NIC     ALLIANCE LIFE      JUBILEE LIFE        METRO LIFE       BUMACO LIFE        TOTAL 2021        TOTAL 2020        TOTAL 2019
+Commissions                                                         30,263               940             6,070             1,686             3,155                 -            42,113            35,011            29,474
+Management Expenses                                                 11,184             5,283             3,772             3,869             1,784               201            26,093            22,800            25,117
+Total expenses                                                      41,447             6,223             9,842             5,554             4,939               201            68,205            57,811            54,591
+Net Operating Income                                               (2,554)             (810)               251               246             (379)              (55)           (3,301)            10,009             9,022
+Nonrecurring Income (expenses )                                    (1,659)                 -             (215)             (334)                 -                 -           (2,208)           (3,170)           (2,036)
+Total Income                                                       (4,214)             (810)                36              (88)             (379)              (55)           (5,509)             6,839             6,987
+29 income transfer to shareholders                                (21,474)                 -             7,952                 -                 -                 -          (13,522)          (15,908)          (11,938)
+Life Fund at start of period                                        74,771            84,667             7,916             3,866           (1,092)               159           170,286           123,423           128,374
+Life Fund at end of period                                          92,031            83,857                 -             3,778           (1,471)               104           178,299           114,353           123,423

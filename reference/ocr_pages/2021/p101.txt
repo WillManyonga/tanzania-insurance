@@ -1,0 +1,29 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                                BEEMA STAR         STRATEGIS         TANZINDIA               UAP               ZIC        TOTAL 2021        TOTAL 2020        TOTAL 2019
+Gross Premiums Written                                                   -            81,257             9,679            16,016            20,325           704,523           648,958           657,802
+Reinsurance Assumed                                                      -             1,709             4,374                 -                 -            42,916            39,684            37,092
+Reinsurance Ceded to Tan Re                                              -           (2,155)           (1,650)           (2,774)           (1,929)         (112,358)         (101,260)          (88,677)
+Reinsurance Ceded to other local companies                               -           (4,529)           (2,724)             (982)             (596)          (88,349)          (90,320)          (98,957)
+Reinsurance Ceded to foreign companies                                   -           (8,568)           (3,560)           (3,346)           (1,837)         (152,832)         (137,504)         (135,805)
+Net Premiums Written                                                     -            67,715             6,118             8,913            15,963           393,900           359,558           371,455
+Change in unearned premiums                                              -           (6,068)             (942)             (400)             1,723          (23,273)             5,454           (7,613)
+Net Premiums Earned                                                      -            61,646             5,176             8,514            17,686           370,626           365,012           363,842
+Incurred Claims                                                          -            46,032             1,211             3,329             4,712           184,200           160,917           159,997
+Commissions                                                              -             7,575               268               779             1,888            21,304            30,602            26,200
+Management Expenses                                                      -             9,610             3,187            10,356             8,626           167,262           161,808           154,627
+Total Underwriting Expenses                                              -            63,217             4,666            14,463            15,226           372,765           353,327           340,824
+Underwritng Income (Loss)                                                -           (1,571)               511           (5,950)             2,460           (2,232)            11,685            23,018
+Interest                                                                 -             8,076               536             2,214               561            52,694            46,840            31,713
+Dividends                                                                -                 -                41                 -                 -             1,003             1,117               887
+Realized gains (losses)                                                  -                 -                 -                 -                 -                 5               454               361
+Unrealized gains (losses)                                                -                 -                 -                 -                 -               227             1,292             (618)
+Foreign exchange gains (losses)                                          -                 -                37                 -                13               809               173               380
+Other investment income                                                  -                 -                46                32                 -               937             2,231             2,247
+Investment expenses                                                      -                 -             (128)                 -                 -           (1,376)               481           (2,922)
+Total Investment Income                                                  -             8,076               532             2,246               574            54,297            52,588            32,048
+Income transferred from Life Fund                                        -                 -                 -                 -                 -                 -                 -                 -
+Other income                                                             -                12                 -                 -               774             2,449             3,637             5,222
+Net operating income                                                     -           (1,571)               511           (5,950)             2,460           (2,232)            11,685            23,018
+Non recurring income (losses)                                            -                 -                 -                 -                 -              (14)           (1,498)           (1,564)
+Tax                                                                      -           (1,631)             (330)           (2,808)             (810)          (15,254)          (14,559)          (12,914)
+Net Income after tax                                                     -             4,887               713           (6,512)             2,997            39,339            51,853            45,810

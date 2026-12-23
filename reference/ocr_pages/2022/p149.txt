@@ -1,0 +1,9 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                                      MGEN           MILEMBE                MO               NIC           PHOENIX          RELIANCE    SANLAM GENERAL
+Total Investment Income                                                 64               500             1,499            14,692             4,384             4,381             1,200
+Income transferred from Life Fund                                        -                 -                 -                 -                 -                 -                 -
+Other income                                                            99                29                 -                 -               196               366                20
+Net operating income                                                    57              (78)             1,864            14,632           (2,056)           (2,524)                59
+Non recurring income/(losses)                                            -                 -                 -                 -                 -                 -                 -
+Tax                                                                   (19)             (134)           (1,023)                 -             (784)             (652)             (311)
+Net Income after tax                                                   201               317             2,340            29,324             1,740             1,571               969

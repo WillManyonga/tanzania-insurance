@@ -117,7 +117,8 @@ def test_risk_loss_ratio(built):
     assert r.risk_loss_ratio == pytest.approx(20 / 40)
     assert r.loss_ratio_basis == "net"
     tr = c[(c.company_id == "alpha_life") & (c.year == 2021) & (c.line == "total_risk")].iloc[0]
-    assert tr.risk_loss_ratio == pytest.approx((45 + 20 + 5) / (90 + 40 + 25))
+    # DETAIL_LINES: in Tanzania group credit is printed inside group life, so it is not added again
+    assert tr.risk_loss_ratio == pytest.approx((45 + 20) / (90 + 40))
     tot = c[(c.year == 2021) & (c.line == "total")].set_index("company_id")
     assert tot.loc["gamma_life", "rank"] == 1
     assert tot["market_share"].sum() == pytest.approx(1.0)

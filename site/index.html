@@ -53,6 +53,7 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin
   <label>Compare with<select id="cmp"></select></label>
   <label id="insL">Highlight insurer<select id="ins"></select></label>
   <label>Ratio<select id="rat">
+    <option value="glr">Gross loss ratio: gross claims ÷ gross written premium</option>
     <option value="lr">Loss ratio: net claims ÷ net earned premium</option>
     <option value="rlr">Risk loss ratio: net claims ÷ net written premium</option>
     <option value="xr">Expense ratio: commission + expenses ÷ net earned premium</option>
@@ -98,6 +99,7 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin
   <div class="card"><h2>Coverage and sources</h2><div id="nCov"></div></div>
   <div class="card"><h2>Definitions</h2><ul class="notes">
     <li>Loss ratio = net claims ÷ net earned premium; where no earned premium is printed, net written premium is used.</li>
+    <li>Gross loss ratio = gross claims incurred (paid + change in claims provision, before reinsurance) ÷ gross written premium. Cession rate = premium ceded ÷ gross written premium. Net margin = profit after tax ÷ gross written premium.</li>
     <li>Risk loss ratio = net claims ÷ net written premium, as in the Kenya repository. On total life it includes maturities and surrenders wherever the regulator's claims figure does.</li>
     <li>Expense ratio = (net acquisition costs, or commission where that is all that is printed, + management expenses) ÷ net earned premium.</li>
     <li>Combined ratio = loss ratio + expense ratio. Profit margin = profit before tax ÷ gross premium.</li>

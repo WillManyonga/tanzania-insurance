@@ -1,0 +1,67 @@
+year,line,measure,value,report,page,table
+2019,nl_property,gross_premium,143457,2020,16,Table 2.4: gross premium by class
+2019,nl_engineering,gross_premium,54701,2020,16,Table 2.4: gross premium by class
+2019,nl_motor,gross_premium,223627,2020,16,Table 2.4: gross premium by class
+2019,nl_accident,gross_premium,52233,2020,16,Table 2.4: gross premium by class
+2019,nl_marine,gross_premium,31684,2020,16,Table 2.4: gross premium by class
+2019,nl_aviation,gross_premium,28917,2020,16,Table 2.4: gross premium by class
+2019,nl_health,gross_premium,128596,2020,16,Table 2.4: gross premium by class
+2019,nl_oil_gas,gross_premium,4549,2020,16,Table 2.4: gross premium by class
+2019,nl_other,gross_premium,27130,2020,16,Table 2.4: gross premium by class
+2020,nl_property,gross_premium,156750,2020,16,Table 2.4: gross premium by class
+2020,nl_engineering,gross_premium,21885,2020,16,Table 2.4: gross premium by class
+2020,nl_motor,gross_premium,227817,2020,16,Table 2.4: gross premium by class
+2020,nl_accident,gross_premium,55320,2020,16,Table 2.4: gross premium by class
+2020,nl_marine,gross_premium,31886,2020,16,Table 2.4: gross premium by class
+2020,nl_aviation,gross_premium,28623,2020,16,Table 2.4: gross premium by class
+2020,nl_health,gross_premium,135426,2020,16,Table 2.4: gross premium by class
+2020,nl_oil_gas,gross_premium,3306,2020,16,Table 2.4: gross premium by class
+2020,nl_other,gross_premium,28941,2020,16,Table 2.4: gross premium by class
+2018,nl_property,claims_paid,62141,2019,13,Table 2.3: gross claims payments
+2018,nl_engineering,claims_paid,7099,2019,13,Table 2.3: gross claims payments
+2018,nl_motor,claims_paid,86675,2019,13,Table 2.3: gross claims payments
+2018,nl_accident,claims_paid,18554,2019,13,Table 2.3: gross claims payments
+2018,nl_marine,claims_paid,7901,2019,13,Table 2.3: gross claims payments
+2018,nl_aviation,claims_paid,16012,2019,13,Table 2.3: gross claims payments
+2018,nl_health,claims_paid,108103,2019,13,Table 2.3: gross claims payments
+2018,nl_oil_gas,claims_paid,1106,2019,13,Table 2.3: gross claims payments
+2018,nl_other,claims_paid,8628,2019,13,Table 2.3: gross claims payments
+2018,nl_total,claims_paid,316220,2019,13,Table 2.3: gross claims payments
+2019,nl_property,claims_paid,48657,2020,15,Table 2.3: gross claims payments
+2019,nl_engineering,claims_paid,7418,2020,15,Table 2.3: gross claims payments
+2019,nl_motor,claims_paid,88060,2020,15,Table 2.3: gross claims payments
+2019,nl_accident,claims_paid,11212,2020,15,Table 2.3: gross claims payments
+2019,nl_marine,claims_paid,7066,2020,15,Table 2.3: gross claims payments
+2019,nl_aviation,claims_paid,2965,2020,15,Table 2.3: gross claims payments
+2019,nl_health,claims_paid,96023,2020,15,Table 2.3: gross claims payments
+2019,nl_oil_gas,claims_paid,0,2020,15,Table 2.3: gross claims payments
+2019,nl_other,claims_paid,6990,2020,15,Table 2.3: gross claims payments
+2019,nl_total,claims_paid,268393,2020,15,Table 2.3: gross claims payments
+2020,nl_property,claims_paid,55170,2020,15,Table 2.3: gross claims payments
+2020,nl_engineering,claims_paid,7097,2020,15,Table 2.3: gross claims payments
+2020,nl_motor,claims_paid,93920,2020,15,Table 2.3: gross claims payments
+2020,nl_accident,claims_paid,13360,2020,15,Table 2.3: gross claims payments
+2020,nl_marine,claims_paid,8967,2020,15,Table 2.3: gross claims payments
+2020,nl_aviation,claims_paid,13394,2020,15,Table 2.3: gross claims payments
+2020,nl_health,claims_paid,88451,2020,15,Table 2.3: gross claims payments
+2020,nl_oil_gas,claims_paid,0,2020,15,Table 2.3: gross claims payments
+2020,nl_other,claims_paid,8559,2020,15,Table 2.3: gross claims payments
+2020,nl_total,claims_paid,288916,2020,15,Table 2.3: gross claims payments
+2019,individual_life,gross_premium,21354,2020,19,Table 3.4: life gross premium by class
+2019,group_life,gross_premium,96312,2020,19,Table 3.4: life gross premium by class
+2019,other_life,gross_premium,1941,2020,19,Table 3.4: life gross premium by class
+2020,individual_life,gross_premium,24638,2020,19,Table 3.4: life gross premium by class
+2020,group_life,gross_premium,109701,2020,19,Table 3.4: life gross premium by class
+2020,other_life,gross_premium,3569,2020,19,Table 3.4: life gross premium by class
+2018,individual_life,claims_paid,9114,2019,17,Table 3.3.2: life claims and benefits by class
+2018,group_life,claims_paid,33483,2019,17,Table 3.3.2: life claims and benefits by class
+2018,other_life,claims_paid,1055,2019,17,Table 3.3.2: life claims and benefits by class
+2018,total,claims_paid,43653,2019,17,Table 3.3.2: life claims and benefits by class
+2019,individual_life,claims_paid,20060,2020,18,Table 3.3.2: life claims and benefits by class
+2019,group_life,claims_paid,29658,2020,18,Table 3.3.2: life claims and benefits by class
+2019,other_life,claims_paid,434,2020,18,Table 3.3.2: life claims and benefits by class
+2019,total,claims_paid,50151,2020,18,Table 3.3.2: life claims and benefits by class
+2020,individual_life,claims_paid,13630,2020,18,Table 3.3.2: life claims and benefits by class
+2020,group_life,claims_paid,45321,2020,18,Table 3.3.2: life claims and benefits by class
+2020,other_life,claims_paid,5276,2020,18,Table 3.3.2: life claims and benefits by class
+2020,total,claims_paid,64227,2020,18,Table 3.3.2: life claims and benefits by class

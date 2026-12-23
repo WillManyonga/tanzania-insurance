@@ -115,7 +115,19 @@ def layout_tables(manifest, cfg, inv):
             continue
         src = os.path.relpath(path, ROOT).replace(os.sep, "/")
         n = 0
+        rows, at = [], {}
         for r in pdf_layout.read_table(path, spec, names):
+            k = (r["cid"], r["line"], r["measure"], r["label_year"])
+            part = k in at and (rows[at[k]]["raw"] != r["raw"] and r["cid"] not in ("", "_MARKET")  # one company under two names
+                                or spec["orient"] == "class_rows" and rows[at[k]]["label"] != r["label"]
+                                and r["line"] not in pdf_layout.SEG_TOTAL.values())  # small classes on one standard line
+            if part:
+                rows[at[k]]["value"] += r["value"]
+                rows[at[k]]["label"] += " + " + r["label"]
+                continue
+            at[k] = len(rows)
+            rows.append(r)
+        for r in rows:
             ly = int(r["label_year"])
             out.append(dict(country=cfg["iso3"], year=int(spec["year"]), quarter=4, period_type="annual",
                             source_kind=spec["source_kind"], source_file=src, source_sha256_12="", where=r["where"],
@@ -127,6 +139,19 @@ def layout_tables(manifest, cfg, inv):
             n += 1
         inv.append(dict(source_file=src, year=spec["year"], quarter="", where=spec["pages"], title=spec["notes"],
                         table_key=spec["table_key"], layout=f"pdf_layout:{spec['orient']}", rows_read=n))
+    return out
+
+
+def market_items(cfg):
+    """Single market figures typed in from the short 2019 and 2020 reports: reference/market_items.csv."""
+    out = []
+    for r in read_csv(os.path.join(REF_DIR, "market_items.csv")):
+        y = int(r["year"])
+        out.append(dict(country=cfg["iso3"], year=int(r["report"]), quarter=4, period_type="annual", source_kind="annual_report",
+                        source_file=f"data/raw/annual_report/{r['report']}/TZA_{r['report']}_annual_report.pdf", source_sha256_12="",
+                        where=f"p{r['page']}", table_key="tz_market_items", table_kind="flow", table_title=r["table"], raw_name="_MARKET",
+                        is_total=1, label_raw=r["table"], line_std=r["line"], measure=r["measure"], label_year=y,
+                        comparative=int(y != int(r["report"])), unit_multiplier=1, value=float(r["value"]) * 1e6, source_ref=f"p{r['page']} {r['table']}"))
     return out
 
 
@@ -147,6 +172,8 @@ def main():
                    source_file=src, source_sha256_12=sha256(path)[:12])
         ext = path.rsplit(".", 1)[-1].lower()
         covered = {(r["source_kind"], r["year"]) for r in read_csv(os.path.join(REF_DIR, "pdf_tables.csv"))} if os.path.exists(os.path.join(REF_DIR, "pdf_tables.csv")) else set()
+        if ext == "pdf" and cfg.get("skip_generic_pdf"):
+            continue  # tables come only from reference/pdf_tables.csv and market_items.csv
         if ext == "pdf" and (kind, m["year"]) in covered:
             continue  # read from reference/pdf_tables.csv instead (layout text)
         try:
@@ -158,7 +185,7 @@ def main():
         except Exception as e:  # report and carry on: one unreadable file must not stop the refresh
             inv.append(dict(source_file=src, year=year, quarter=m["quarter"], where="", title=f"ERROR {e}",
                             table_key="", layout="error", rows_read=0))
-    out += layout_tables(manifest, cfg, inv)
+    out += layout_tables(manifest, cfg, inv) + market_items(cfg)
     write_csv(os.path.join(PROCESSED, "life_long.csv.gz"), out, FIELDS)
     write_csv(os.path.join(VALIDATION, "table_inventory.csv"), inv,
               ["source_file", "year", "quarter", "where", "title", "table_key", "layout", "rows_read"])

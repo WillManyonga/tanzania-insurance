@@ -17,9 +17,9 @@ import sys
 
 import pandas as pd
 
-from .common import CONFIG, PROCESSED, REF, STANDARD_LINES, STANDARD_MEASURES, country, read_csv, read_frame
+from .common import CONFIG, DETAIL_LINES, PROCESSED, REF, STANDARD_LINES, STANDARD_MEASURES, country, read_csv, read_frame
 
-RISK = [k for k, (_, r) in STANDARD_LINES.items() if r]
+RISK = [k for k, (_, r) in STANDARD_LINES.items() if r and k not in DETAIL_LINES]
 OUT_COLS = ["country", "currency", "company_id", "stream_id", "display_name", "segment", "period_type", "year",
             "quarter", "period_end", "line", "measure", "value_local", "value_usd", "lcu_per_usd", "table_key",
             "source_file", "where", "source_ref"]
@@ -66,6 +66,8 @@ def ratio_frame(wide):
     # All-life claims ratio on the total line: includes maturities and surrenders where the source does.
     wide["claims_ratio"] = (wide["claims"] / denom).where(wide["line"].isin(["total", "all_classes"]))
     wide["loss_ratio_basis"] = basis.where(wide["risk_loss_ratio"].notna() | wide["claims_ratio"].notna(), "")
+    if "gross_claims" in wide:  # before reinsurance: the basis ARSEG prints its loss ratios on
+        wide["gross_loss_ratio"] = wide["gross_claims"] / wide["gross_premium"].where(wide["gross_premium"] > 0)
     wide["benefits_ratio"] = wide["benefits"] / wide["gross_premium"].where(wide["gross_premium"] > 0)
     return wide
 

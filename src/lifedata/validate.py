@@ -12,7 +12,7 @@ import sys
 
 import pandas as pd
 
-from .common import PROCESSED, RAW, VALIDATION, country, read_csv, read_frame, write_csv
+from .common import DETAIL_LINES, SEGMENT_OF_LINE, PROCESSED, RAW, VALIDATION, country, read_csv, read_frame, write_csv
 
 TOL = 0.005
 
@@ -40,16 +40,19 @@ def splits_check(std):
     out = []
     if std.empty:
         return out
-    g = std[(std["measure"] == "gross_premium") & (std["company_id"] != "_market")]
+    g = std[(std["measure"] == "gross_premium") & (std["company_id"] != "_market") & (std["table_key"] != "arseg_shares")]
     for (cid, pt, y, q), d in g.groupby(["company_id", "period_type", "year", "quarter"]):
-        tot = d.loc[d["line"] == "total", "value_local"]
-        parts = d.loc[d["line"] != "total", "value_local"]
-        if tot.empty or parts.empty:
-            continue
-        gap = parts.sum() - tot.iloc[0]
-        ok = abs(gap) <= max(1000.0, 0.01 * abs(tot.iloc[0]))
-        out.append(dict(check="splits", source_file=pt, where=f"{y}Q{q}", item=cid, expected=tot.iloc[0],
-                        got=parts.sum(), gap=gap, ok=int(ok)))
+        v = d.set_index("line")["value_local"]
+        seg = v.index.map(SEGMENT_OF_LINE)
+        inner = ~v.index.isin(["total", "nl_total", "all_classes"] + DETAIL_LINES)
+        for name, total, parts in (("life lines", "total", v[inner & (seg == "life")]), ("non-life lines", "nl_total", v[inner & (seg == "non_life")]),
+                                   ("life + non-life", "all_classes", v[v.index.isin(["total", "nl_total"])])):
+            if total not in v or parts.empty or (total == "all_classes" and len(parts) < 2):
+                continue
+            gap = parts.sum() - v[total]
+            ok = abs(gap) <= max(5e6, 0.01 * abs(v[total]))
+            out.append(dict(check="splits", source_file=pt, where=f"{y}Q{q}", item=f"{cid}: {name}", expected=v[total],
+                            got=parts.sum(), gap=gap, ok=int(ok)))
     return out
 
 
@@ -72,6 +75,18 @@ def cross_table_check(panel):
     return out
 
 
+def asan_vs_arseg(panel):
+    """ASAN members added up, as a share of ARSEG's printed market figure (validation/asan_vs_arseg.csv)."""
+    a = panel[(panel["table_key"] == "asan") & (panel["company_id"] != "_market") & (panel["period_type"] == "annual")]
+    if a.empty:
+        return
+    k = ["year", "line_std", "measure"]
+    m = panel[(panel["table_key"] == "arseg_lines") & (panel["company_id"] == "_market")].groupby(k)["value_local"].first().rename("arseg")
+    j = a.groupby(k)["value_local"].sum().rename("asan").to_frame().join(m, how="inner")
+    j["asan_pct_of_arseg"] = (j["asan"] / j["arseg"] * 100).round(1)
+    j.reset_index().to_csv(os.path.join(VALIDATION, "asan_vs_arseg.csv"), index=False)
+
+
 def main():
     cfg = country()
     lp = os.path.join(PROCESSED, "life_long.csv.gz")
@@ -83,6 +98,7 @@ def main():
     checks = totals_check(long) + splits_check(std) + cross_table_check(panel)
     write_csv(os.path.join(VALIDATION, "checks.csv"), checks,
               ["check", "source_file", "where", "item", "expected", "got", "gap", "ok"])
+    asan_vs_arseg(panel)
     unmapped = read_csv(os.path.join(VALIDATION, "unmapped_names.csv"))
     manifest = read_csv(os.path.join(RAW, "manifest.csv"))
     inv = read_csv(os.path.join(VALIDATION, "table_inventory.csv"))
@@ -105,7 +121,7 @@ def main():
         lines += [f"- {u['raw_name']} ({u['first_year']}-{u['last_year']})" for u in unmapped[:80]]
     if not cov.empty:
         lines += ["", "## Coverage (insurers with a value)", ""]
-        for pt, d in cov[cov["measure"].isin(["gross_premium", "net_premium", "claims"])].groupby("period_type"):
+        for pt, d in cov[cov["measure"].isin(["gross_premium", "net_premium", "claims", "gross_claims"])].groupby("period_type"):
             piv = d.pivot_table(index=["line", "measure"], columns="year", values="insurers", aggfunc="first")
             lines += [f"### {pt}", "", piv.fillna(0).astype(int).to_markdown(), ""]
     missing = [m for m in manifest if m["status"] != "ok"]

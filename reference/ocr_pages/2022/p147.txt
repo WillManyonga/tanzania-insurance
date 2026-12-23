@@ -1,0 +1,10 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                                 ICEA LION               IGT   JUBILEE ALLIANZ    JUBILEE HEALTH         MAXINSURE           MAYFAIR        METICULOUS
+Investment expenses                                                    158                 -                50                44                 -                 -                 -
+Total Investment Income                                              1,398               141             4,115             3,768               144             1,450               948
+Income transferred from Life Fund                                        -                 -                 -                 -                 -                 -                 -
+Other income                                                           118               156               278                35                23                 -                 -
+Net operating income                                                 (790)           (1,979)           (2,956)           (3,130)           (2,161)               870               630
+Non recurring income/(losses)                                            -                 -                 -                 -                 -                 -                 -
+Tax                                                                  (241)             (296)             (674)             (374)               552             (886)             (492)
+Net Income after tax                                                   484           (1,978)               762               299           (1,442)             1,435             1,086

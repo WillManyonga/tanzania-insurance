@@ -1,0 +1,9 @@
+[Read from the page image by two OCR engines and settled by arithmetic; see tools/ocr_resolve.py]
+                                                           Individual Life        Group Life        Other life        2022 Total        2021 Total
+Alliance Life                                                          969            32,792                 -            33,761            20,327
+Bumaco Life                                                             71               256                 -               327               154
+Jubilee Life                                                         6,969             7,316                 -            14,286            13,021
+Metropolitan Life                                                    7,875             3,667                 -            11,542            10,483
+NIC                                                                  7,273            11,855                 6            19,135            10,993
+Sanlam Life                                                         14,567           148,517                30           163,114           110,066
+Total                                                               37,724           204,403                36           242,163           165,045
