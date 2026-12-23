@@ -1,12 +1,50 @@
 raw_name,company_id,first_year,last_year,values
-INCR/DE CR (%),,2018,2018,23
-Alliance Life,alliance_life_tz,2016,2018,10
-ALLIANCE LIFE,alliance_life_tz,2018,2018,18
-Jubilee Life,jubilee_life_tz,2016,2018,10
-JUBILEE LIFE,jubilee_life_tz,2018,2018,16
-Metropolitan Life,metro_life_tz,2016,2018,10
-METROPOLITAN LIFE,metro_life_tz,2018,2018,15
-NIC,nic_tz,2016,2018,12
-NIC LIFE,nic_tz,2018,2018,16
-Sanlam Life,sanlam_life_tz,2016,2018,12
-SANLAM LIFE,sanlam_life_tz,2018,2018,19
+LIFE,,2023,2023,5
+2024 Total,,2025,2025,3
+2025 Total,,2025,2025,3
+Bond,,2025,2025,3
+Goods,,2025,2025,3
+Miscellaneous,,2025,2025,3
+NIC NEWTAN,,2025,2025,8
+Transit,,2025,2025,3
+Travel Theft,,2025,2025,3
+AAR TZ,aar_tz,2014,2018,123
+ALLIANCE GENERAL TZ,alliance_general_tz,2014,2025,170
+ALLIANCE LIFE TZ,alliance_life_tz,2014,2025,57
+ASSEMBLE TZ,assemble_tz,2023,2025,47
+BEEMA STAR TZ,beema_star_tz,2023,2025,47
+BRITAM TZ,britam_tz,2014,2025,170
+BUMACO LIFE TZ,bumaco_life_tz,2023,2025,21
+BUMACO TZ,bumaco_tz,2014,2025,170
+CRDB TZ,crdb_tz,2023,2025,38
+FIRST TZ,first_tz,2014,2025,161
+GA TZ,ga_tz,2014,2025,161
+HERITAGE TZ,heritage_tz,2014,2025,161
+ICEA LION TZ,icea_lion_tz,2014,2025,165
+IGT TZ,igt_tz,2014,2025,144
+JUBILEE ALLIANZ TZ,jubilee_allianz_tz,2014,2025,156
+JUBILEE HEALTH TZ,jubilee_health_tz,2023,2025,33
+JUBILEE LIFE TZ,jubilee_life_tz,2014,2025,58
+MAXINSURE TZ,maxinsure_tz,2014,2025,165
+MAYFAIR TZ,mayfair_tz,2015,2025,134
+METICULOUS TZ,meticulous_tz,2023,2025,42
+METROPOLITAN GENERAL TZ,metropolitan_general_tz,2014,2018,123
+METROPOLITAN LIFE TZ,metropolitan_life_tz,2014,2025,57
+MGEN TZ,mgen_tz,2014,2025,160
+MILEMBE TZ,milembe_tz,2014,2025,165
+MO TZ,mo_tz,2014,2025,165
+MUA TZ,mua_tz,2023,2025,33
+NEWTAN TZ,newtan_tz,2023,2025,27
+NIC GENERAL TZ,nic_general_tz,2014,2025,157
+NIC LIFE TZ,nic_life_tz,2014,2025,60
+PHOENIX TZ,phoenix_tz,2014,2018,123
+RELIANCE TZ,reliance_tz,2014,2025,156
+RESOLUTION TZ,resolution_tz,2014,2025,155
+SANLAM GENERAL TZ,sanlam_general_tz,2014,2025,156
+SANLAM LIFE TZ,sanlam_life_tz,2014,2025,60
+STAR GENERAL TZ,star_general_tz,2014,2018,123
+STRATEGIS TZ,strategis_tz,2014,2024,151
+SUMA JKT LIFE TZ,suma_jkt_life_tz,2025,2025,12
+TANZINDIA TZ,tanzindia_tz,2014,2024,151
+UAP TZ,uap_tz,2014,2023,130
+ZIC TZ,zic_tz,2014,2024,151

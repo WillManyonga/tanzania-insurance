@@ -28,6 +28,8 @@ def main():
     s = s.drop_duplicates(["seg", "stream_id", "period", "line", "measure"])
     segs = [g for g in SEG_ORDER if g in set(s.seg)]
     periods = sorted(s.period.unique())
+    if periods and all(p.isdigit() for p in periods):  # annual: show missing years as gaps, not as joined points
+        periods = [str(y) for y in range(int(periods[0]), int(periods[-1]) + 1)]
     lines = sorted(s.line.unique())
     meas = [m for m in STANDARD_MEASURES if m in set(s.measure)]
     comps = sorted(s.stream_id.unique(), key=lambda c: (c != "_market", c))

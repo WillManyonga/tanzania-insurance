@@ -1,84 +1,74 @@
-# Tanzania Life Insurance Data
+# tanzania-insurance
 
-Tanzania's life insurance business, from TIRA's Annual Insurance Market Performance Reports. Renamed, merged and exited companies are kept on one continuous line, with a dated, sourced
-note for every change.
+Tanzania's insurance market by insurer: **life and general (non-life) business**, rebuilt from TIRA's Annual Insurance Market Performance Reports. It covers 2014–2018 and 2023–2025, in TZS and US$.
 
-This repository follows the method of [kenya-life-insurance](https://github.com/WillManyonga/kenya-life-insurance):
-trace every figure to its file, page or sheet, and row; check insurers against the regulator's printed
-totals; tie every printed name to one stable id. The code is shared with the other country repositories
-(`uganda-life-insurance`, `tanzania-life-insurance`, `angola-life-insurance`, `botswana-life-insurance`), so the outputs have one
-schema (see `docs/schema.md`) and can be stacked into a pan-African dataset.
+This is the Tanzania instance of the pan-African insurance dataset. It uses the shared `lifedata` pipeline from the per-country life repositories, extended to non-life. Its outputs have the same schema as the Botswana and Angola repositories.
 
-## Status
+## What is in it
 
-**Built, waiting for its first data run.** The pipeline, reference tables and explorer are in place and
-tested on mock-ups of the regulator's layouts. The first run of the **Refresh data** workflow downloads
-the regulator's files and builds the tables; `validation/SUMMARY.md` then shows what was read, and
-`docs/updating.md` explains the fixes that the first run will ask for (names, table titles, units).
+| | 2014 | 2015–2018 | 2019–2022 | 2023 | 2024 | 2025 |
+|---|---|---|---|---|---|---|
+| General gross premium by insurer and class | market total | ✓ | – | ✓ | ✓ | ✓ |
+| General net premium by insurer and class | market total | ✓ | – | – | – | – |
+| General income statement by insurer | market total | ✓ (IFRS 4) | – | ✓ (IFRS 17) | ✓ | ✓ |
+| Life gross premium by insurer (individual, group, other) | market total | ✓ | – | ✓ | ✓ | ✓ |
+| Life income statement by insurer | market total | ✓ (IFRS 4) | – | ✓ (IFRS 17) | – | ✓ |
 
-Expected coverage: Partial. Market by class every year; insurer-level premium to 2018 and wherever later reports print a table. A Kenya-style risk ratio by insurer is possible only where an insurer's claims and net premium are both printed.
+The gaps:
+- **2019–2021:** TIRA's single report for these years prints its tables as images, so they can't be read as text.
+- **2022:** the report's link on TIRA's site is broken.
+- **2014:** comes from the prior-year columns of the 2015 report.
+- **2024 life income statement:** left out because its layout could not be read reliably.
 
-## What the regulator publishes
+## How the tables are read
 
-| What | Format | Period | What it gives |
-|---|---|---|---|
-| Annual Insurance Market Performance Report | PDF, one a year (2019–2021 in one volume) | 2015 to 2025 | Market life premium by class, claims by class, life insurers' income statement; to 2018 also appendix tables by insurer (3B: long-term gross premium by insurer; 4B: life insurers' income statements) |
+TIRA's tables are text in the PDF, but often on rotated pages, with insurers in rows in some years and across columns in others. `src/lifedata/pdf_layout.py` reads them from `pdftotext -layout` output:
+1. It finds the numeric columns on each page (by right or left edge).
+2. It attaches the header words above each column to that column.
+3. It reads every row against those columns.
 
-TIRA publishes no quarterly statistics files. In recent reports, figures by insurer appear mainly in a
-"market leaders" chart (gross premium, claims paid, claim ratio). The pipeline reads that only where it
-is printed as a table, so insurer-level coverage after 2018 depends on what each year's report prints.
-The 2025 report splits life premium into group credit life and other classes; earlier reports print
-Individual Life, Group Life and Other Life.
+`reference/pdf_tables.csv` lists every table read: the year, the pages, which side holds the insurers, the segment and the measure. It also lists the few fixes each page needs, such as an explicit column list or where a second table on the same page begins.
 
-## What you get
+Printed names are resolved by segment in `reference/insurer_names.csv`, because NIC, Alliance and Jubilee are different companies in life and general tables. Two naming decisions:
+- Jubilee (to 2018), Jubilee Allianz (2023–24) and Sanlam Allianz (2025, general) are one line.
+- NHIF, the public health fund printed in the 2025 general appendix, is left out.
 
-| File | What it holds |
+## Checks
+
+- **Printed totals:** for every table, the insurers are summed against TIRA's printed total (`validation/layout_totals_check.csv`). 193 of 195 agree within 1%; the exceptions are 2024 "other" classes (+12%) and 2024 individual life (−6%).
+- **Next year's report:** every insurer's own-year premium is compared with the prior-year column of the next report. 128 of 129 pairs agree within 2%.
+
+## Caveats
+
+- From 2023, insurers report under IFRS 17: incurred claims, insurance revenue and the insurance service result replace net claims, earned premium and the underwriting result, so ratios are not comparable across 2018/2023.
+- General business includes health insurers (AAR, Strategis, Jubilee Health) as TIRA's appendices print them. TIRA's 2025 main text treats health as its own segment, so its headline "general" total differs from the appendix.
+- Composite insurers (NIC) appear once in life and once in general.
+
+## Outputs
+
+As in the other country repositories, the file names keep the shared `life_` prefix; the `line` column says the segment (`total` = life, `nl_*` = general).
+
+| File | What |
 |---|---|
-| `data/processed/life_annual_by_company.csv` | Per insurer, year and line: gross and net premium, claims, risk loss ratio, market share and rank |
-| `data/processed/life_market_by_line.csv` | The market per year and line, summed over insurers or as printed |
-| `data/processed/life_quarterly_by_company.csv` | Year-to-date quarterly figures, where the regulator publishes them |
-| `data/processed/life_standard.csv.gz` | Every value on a standard line and measure, in TZS and US$, with its source |
-| `data/processed/life_consolidated.xlsx` | All of the above for Excel |
-| `data/processed/life_long.csv.gz` | Every extracted value exactly as printed, with file, page or sheet, and row |
-| `validation/SUMMARY.md` | What was downloaded, read and checked |
-| `site/index.html` | The explorer, published to GitHub Pages |
+| `data/processed/life_long.csv.gz` | Every value read, with page and table |
+| `data/processed/life_standard.csv.gz` | Standard lines and measures, TZS and US$ (World Bank rates) |
+| `data/processed/life_annual_by_company.csv`, `life_consolidated.xlsx` | Views by insurer and year |
+| `site/` | The explorer (index.html, app.js, data/explorer.json) |
+| `validation/` | Totals checks, unmapped names, table inventory |
 
-Money is in TZS (TIRA prints millions in its main tables; appendix units are set per table). US$ figures use World Bank annual average rates (`config/fx_usd.csv`).
-
-## Risk loss ratio
-
-As in the Kenya repository: **claims ÷ net written premium** on the protection lines (individual life,
-group life, credit life) and on their total. Where a source prints no net premium, gross premium is
-used and `loss_ratio_basis` says so. On total life the same calculation is reported as
-`claims_ratio`; it includes maturities and surrenders where the regulator's claims figure does.
-
-## The explorer
-
-Published at `https://willmanyonga.github.io/tanzania-life-insurance/` once Pages is switched on (Settings → Pages →
-Source: GitHub Actions). It shows:
-- headline tiles: life premium and growth, number of insurers, top-3 share, and the risk loss ratio;
-- gross premium by business line over time;
-- risk loss ratio by line, market against any insurer;
-- market share by insurer;
-- a sortable table that also serves as the text version of the charts.
-
-## Keeping it up to date
-
-`.github/workflows/refresh.yml` runs on the 7th and 22nd of every month. It discovers new files on the
-regulator's site, downloads them, rebuilds and checks everything, and commits the result. If a name or
-layout is not recognised it opens an issue. See `docs/updating.md`.
+## Rebuild
 
 ```bash
+sudo apt-get install poppler-utils   # pdftotext
 pip install -r requirements.txt
-./run_all.sh            # discover + download + build
-./run_all.sh --offline  # rebuild from files already in data/raw
-PYTHONPATH=src python -m pytest -q tests
+./run_all.sh            # download (config/sources.csv) and rebuild
+./run_all.sh --offline  # rebuild from data/raw
+pytest -q
 ```
 
-## Roadmap
+To add a year:
+1. Put the report in `config/sources.csv`.
+2. Find its appendix pages and add one row per table to `reference/pdf_tables.csv`.
+3. Run the pipeline, then check `validation/layout_totals_check.csv` and `validation/unmapped_names.csv`.
 
-1. **First run.** Check `validation/table_inventory.csv` for the appendix titles in each year's PDF, and
-   set each table's units in `reference/table_map.csv`. The `cross_table` check will flag a wrong unit.
-2. **Charts.** If the market-leaders and claims-by-class panels after 2018 are only charts, read their data
-   labels from the PDF text layer with a dedicated reader, rather than leaving the years blank.
-3. **Names.** Confirm Sanlam → SanlamAllianz and the Jubilee Life / Jubilee Allianz names.
+Source: Tanzania Insurance Regulatory Authority, https://www.tira.go.tz/publications/annual-market-report

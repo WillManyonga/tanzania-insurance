@@ -42,7 +42,9 @@ STANDARD_LINES = {
     "all_classes": ("All classes, life and non-life (composite markets)", 0),
     # non-life (general / short-term) business and reinsurers
     "nl_motor": ("Motor", 0), "nl_property": ("Fire and property", 0), "nl_engineering": ("Engineering", 0),
-    "nl_marine_aviation": ("Marine and aviation", 0), "nl_liability": ("Liability", 0),
+    "nl_marine_aviation": ("Marine and aviation", 0), "nl_marine": ("Marine", 0), "nl_aviation": ("Aviation", 0),
+    "nl_liability": ("Liability", 0), "nl_health": ("Health (general and health insurers)", 0),
+    "nl_accident": ("Personal accident", 0),
     "nl_accident_health": ("Personal accident and health", 0), "nl_agriculture": ("Agriculture", 0),
     "nl_bonds": ("Bonds, guarantees and credit", 0), "nl_oil_gas": ("Oil and gas", 0), "nl_other": ("Other non-life", 0),
     "nl_total": ("Total non-life (general)", 0),

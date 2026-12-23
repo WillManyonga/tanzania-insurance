@@ -1,8 +1,41 @@
 order,pattern,company_id,valid_from,valid_to,notes
-10,^SANLAM|^AFRICAN LIFE,sanlam_life_tz,,,
-20,^NIC( LIFE)?$|^NATIONAL INSURANCE CORP,nic_tz,,,
-30,^ALLIANCE LIFE|^ALLIANCE$,alliance_life_tz,,,Alliance Insurance Corporation (general) is a different company; bare ALLIANCE only in life-only tables
-40,^JUBILEE( ALLIANZ)? LIFE|^JUBILEE$,jubilee_life_tz,,,
-50,^BUMACO,bumaco_life_tz,,,
-60,^METRO( LIFE|POLITAN)|^METROPOLITAN,metro_life_tz,,,
-70,^METICULOUS,meticulous_tz,,,
+10,^SANLAM LIFE TZ$,sanlam_life_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+20,^NIC LIFE TZ$,nic_life_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+30,^ALLIANCE LIFE TZ$,alliance_life_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+40,^JUBILEE LIFE TZ$,jubilee_life_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+50,^METROPOLITAN LIFE TZ$,metropolitan_life_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+60,^BUMACO LIFE TZ$,bumaco_life_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+70,^SUMA JKT LIFE TZ$,suma_jkt_life_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+80,^JUBILEE ALLIANZ TZ$,jubilee_allianz_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+90,^SANLAM GENERAL TZ$,sanlam_general_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+100,^ALLIANCE GENERAL TZ$,alliance_general_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+110,^HERITAGE TZ$,heritage_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+120,^AAR TZ$,aar_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+130,^RELIANCE TZ$,reliance_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+140,^UAP TZ$,uap_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+150,^BRITAM TZ$,britam_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+160,^METROPOLITAN GENERAL TZ$,metropolitan_general_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+170,^PHOENIX TZ$,phoenix_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+180,^STRATEGIS TZ$,strategis_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+190,^NIC GENERAL TZ$,nic_general_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+200,^ZIC TZ$,zic_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+210,^FIRST TZ$,first_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+220,^TANZINDIA TZ$,tanzindia_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+230,^IGT TZ$,igt_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+240,^ICEA LION TZ$,icea_lion_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+250,^MGEN TZ$,mgen_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+260,^MAXINSURE TZ$,maxinsure_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+270,^BUMACO TZ$,bumaco_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+280,^MO TZ$,mo_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+290,^STAR GENERAL TZ$,star_general_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+300,^RESOLUTION TZ$,resolution_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+310,^GA TZ$,ga_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+320,^MILEMBE TZ$,milembe_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+330,^MAYFAIR TZ$,mayfair_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+340,^ASSEMBLE TZ$,assemble_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+350,^BEEMA STAR TZ$,beema_star_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+360,^CRDB TZ$,crdb_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+370,^METICULOUS TZ$,meticulous_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+380,^MUA TZ$,mua_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+390,^NEWTAN TZ$,newtan_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"
+400,^JUBILEE HEALTH TZ$,jubilee_health_tz,,,"Company ids written by lifedata.pdf_layout (names are resolved there, per segment, from insurer_names.csv)"

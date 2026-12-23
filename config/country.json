@@ -8,16 +8,34 @@
   "decimal_comma": false,
   "strict": false,
   "highlight_company": "sanlam_life_tz",
-  "annual_source_preference": ["annual", "ytd"],
+  "annual_source_preference": [
+    "annual",
+    "ytd"
+  ],
   "notes": [
-    "TIRA publishes one Annual Insurance Market Performance Report a year (PDF); there are no quarterly statistics files.",
-    "Reports to 2018 carry appendix tables by insurer; later reports give life business by class for the market and a 'market leaders' chart by insurer.",
-    "TIRA's main tables are in TZS million; the units of each appendix table are set in reference/table_map.csv and should be checked against the PDF."
+    "TIRA publishes one Annual Insurance Market Performance Report a year (PDF). Its appendix tables give gross premium by insurer and class, net premium by insurer (to 2018) and each insurer's income statement; they are read from the PDF text with lifedata/pdf_layout.py, page ranges set in reference/pdf_tables.csv.",
+    "2019-2022 are missing: the one report covering 2019-2021 prints its tables as images, and the 2022 report's link on TIRA's site is broken. 2014 comes from the prior-year columns of the 2015 report (totals only).",
+    "From 2023 insurers report under IFRS 17: income statements print insurance revenue, incurred claims and the insurance service result instead of earned premium and net claims, so ratios before and after are not comparable.",
+    "General business includes health insurers (AAR, Strategis, Jubilee Health) as TIRA's appendices print them. The National Health Insurance Fund, printed in the 2025 appendix, is left out. TIRA's 2025 main tables treat health as a separate segment, so its headline general totals differ from the appendix.",
+    "Composite names are resolved by segment (reference/insurer_names.csv): NIC and Alliance in a life table are the life companies, in a general table the general ones. Jubilee (to 2018), Jubilee Allianz (2023-2024) and Sanlam Allianz (2025) are one line.",
+    "Life gross premium by class splits individual, group and other life to 2024; 2025 also prints group credit within group life."
   ],
   "discover": [
-    {"listing_urls": ["https://www.tira.go.tz/publications/annual-market-report", "https://www.tira.go.tz/publications/annual-market-report?page=2"],
-     "href_pattern": "uploads/documents/.+\\.pdf", "must_match": "annual|market.?performance|AIMP|TiraAnnualReport",
-     "must_not_match": "MUHTASARI|ZANZIBAR|CIRCULAR|GUIDELINE",
-     "kind": "annual_report", "resolver": "direct", "year_from": 2015}
+    {
+      "listing_urls": [
+        "https://www.tira.go.tz/publications/annual-market-report",
+        "https://www.tira.go.tz/publications/annual-market-report?page=2"
+      ],
+      "href_pattern": "uploads/documents/.+\\.pdf",
+      "must_match": "annual|market.?performance|AIMP|TiraAnnualReport",
+      "must_not_match": "MUHTASARI|ZANZIBAR|CIRCULAR|GUIDELINE",
+      "kind": "annual_report",
+      "resolver": "direct",
+      "year_from": 2015
+    }
+  ],
+  "coverage": [
+    "By insurer: general gross premium by class 2015-2018 and 2023-2025 (2014 and 2022 market totals from prior-year columns); general net premium 2015-2018; life gross premium 2015-2018 and 2023-2025; income statements 2015-2018 and 2023-2025 (life 2024 left out: its layout could not be read reliably).",
+    "Checks: every table's insurers are summed against TIRA's printed total (validation/layout_totals_check.csv: 193 of 195 within 1%; the two exceptions are the 2024 other classes and 2024 individual life), and every insurer's figure is compared with the prior-year column of the next report (128 of 129 within 2%)."
   ]
 }

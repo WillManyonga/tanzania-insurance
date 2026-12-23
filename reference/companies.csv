@@ -1,8 +1,41 @@
-company_id,display_name,stream_id,segment,status,notes
-sanlam_life_tz,SanlamAllianz Life Tanzania (formerly Sanlam Life Insurance Tanzania; earlier African Life Assurance),sanlam_life_tz,insurer,active,Market leader in life; SanlamAllianz Tanzania launched October 2025
-nic_tz,National Insurance Corporation of Tanzania (life business),nic_tz,insurer,active,Composite state insurer; only its life business is read
-alliance_life_tz,Alliance Life Assurance,alliance_life_tz,insurer,active,
-jubilee_life_tz,Jubilee Life Insurance Corporation of Tanzania,jubilee_life_tz,insurer,active,Jubilee Allianz group in Tanzania; check name changes on first run
-bumaco_life_tz,Bumaco Life Insurance Company,bumaco_life_tz,insurer,active,
-metro_life_tz,Metro Life Assurance Tanzania (Metropolitan),metro_life_tz,insurer,active,
-meticulous_tz,Meticulous Tanzania Insurance,meticulous_tz,insurer,active,Registered as a life insurer in the 2024 report
+company_id,display_name,stream_id,segment,group,status,notes
+sanlam_life_tz,SanlamAllianz Life Tanzania (Sanlam Life Insurance Tanzania),sanlam_life_tz,life,SanlamAllianz,,Market leader in life; SanlamAllianz brand from October 2025
+nic_life_tz,NIC Insurance (life business),nic_life_tz,life,NIC,,State-owned composite; life business
+alliance_life_tz,Alliance Life Assurance,alliance_life_tz,life,Alliance,,
+jubilee_life_tz,Jubilee Life Insurance Corporation of Tanzania,jubilee_life_tz,life,Jubilee Holdings,,
+metropolitan_life_tz,Metropolitan Life Assurance Tanzania (Metro Life),metropolitan_life_tz,life,Momentum Metropolitan,,
+bumaco_life_tz,Bumaco Life Assurance,bumaco_life_tz,life,Bumaco,,
+suma_jkt_life_tz,Suma JKT Life Assurance,suma_jkt_life_tz,life,SUMA JKT,,Reports from 2025
+jubilee_allianz_tz,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),jubilee_allianz_tz,non_life,SanlamAllianz,,"Printed as Jubilee to 2018, Jubilee Allianz 2023-2024 and Sanlam Allianz in 2025"
+sanlam_general_tz,Sanlam General Insurance Tanzania,sanlam_general_tz,non_life,SanlamAllianz,,Printed separately from Sanlam Allianz in 2025
+alliance_general_tz,Alliance Insurance Corporation,alliance_general_tz,non_life,Alliance,,
+heritage_tz,Heritage Insurance Company Tanzania,heritage_tz,non_life,,,
+aar_tz,AAR Insurance Tanzania,aar_tz,non_life,AAR,,Health insurer; last printed 2018
+reliance_tz,Reliance Insurance Company Tanzania,reliance_tz,non_life,,,
+uap_tz,UAP Insurance Tanzania (Old Mutual),uap_tz,non_life,Old Mutual,,
+britam_tz,Britam Insurance Tanzania,britam_tz,non_life,Britam,,
+metropolitan_general_tz,Metropolitan Insurance Tanzania (general),metropolitan_general_tz,non_life,,,
+phoenix_tz,Phoenix of Tanzania Assurance,phoenix_tz,non_life,,,
+strategis_tz,Strategis Insurance Tanzania,strategis_tz,non_life,,,Largely health business
+nic_general_tz,NIC Insurance (general business),nic_general_tz,non_life,NIC,,State-owned composite; general business
+zic_tz,Zanzibar Insurance Corporation,zic_tz,non_life,,,
+first_tz,First Assurance Tanzania,first_tz,non_life,,,
+tanzindia_tz,Tanzindia Assurance,tanzindia_tz,non_life,,,
+igt_tz,Insurance Group of Tanzania (IGT),igt_tz,non_life,,,
+icea_lion_tz,ICEA Lion General Insurance Tanzania,icea_lion_tz,non_life,ICEA Lion,,
+mgen_tz,MGen Tanzania Insurance,mgen_tz,non_life,,,
+maxinsure_tz,Maxinsure Tanzania,maxinsure_tz,non_life,,,
+bumaco_tz,Bumaco Insurance,bumaco_tz,non_life,Bumaco,,
+mo_tz,MO Assurance,mo_tz,non_life,,,
+star_general_tz,Star General Insurance Tanzania,star_general_tz,non_life,,,
+resolution_tz,Resolution Insurance,resolution_tz,non_life,,,
+ga_tz,GA Insurance Tanzania,ga_tz,non_life,,,
+milembe_tz,Milembe Insurance,milembe_tz,non_life,,,
+mayfair_tz,Mayfair Insurance Tanzania,mayfair_tz,non_life,,,
+assemble_tz,Assemble Insurance Tanzania,assemble_tz,non_life,,,
+beema_star_tz,Beema Star Insurance,beema_star_tz,non_life,,,
+crdb_tz,CRDB Insurance Company,crdb_tz,non_life,CRDB,,
+meticulous_tz,Meticulous General Insurance,meticulous_tz,non_life,,,
+mua_tz,MUA Insurance Tanzania,mua_tz,non_life,MUA,,
+newtan_tz,Newtan Insurance,newtan_tz,non_life,,,
+jubilee_health_tz,Jubilee Health Insurance Tanzania,jubilee_health_tz,non_life,Jubilee Holdings,,Health insurer; printed with general insurers

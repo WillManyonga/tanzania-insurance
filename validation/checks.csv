@@ -1,0 +1,49 @@
+check,source_file,where,item,expected,got,gap,ok
+splits,annual,2015Q4,alliance_life_tz,10169000000.0,10170000000.0,1000000.0,1
+splits,annual,2016Q4,alliance_life_tz,9143000000.0,130000000.0,-9013000000.0,0
+splits,annual,2017Q4,alliance_life_tz,9715000000.0,9715000000.0,0.0,1
+splits,annual,2018Q4,alliance_life_tz,12176000000.0,399000000.0,-11777000000.0,0
+splits,annual,2024Q4,alliance_life_tz,35726000000.0,32927000000.0,-2799000000.0,0
+splits,annual,2025Q4,alliance_life_tz,38557000000.0,65566000000.0,27009000000.0,0
+splits,annual,2024Q4,bumaco_life_tz,759000000.0,655000000.0,-104000000.0,0
+splits,annual,2025Q4,bumaco_life_tz,1353000000.0,2449000000.0,1096000000.0,0
+splits,annual,2015Q4,jubilee_life_tz,3466000000.0,3466000000.0,0.0,1
+splits,annual,2016Q4,jubilee_life_tz,5088000000.0,762000000.0,-4326000000.0,0
+splits,annual,2017Q4,jubilee_life_tz,6194000000.0,6194000000.0,0.0,1
+splits,annual,2018Q4,jubilee_life_tz,7434000000.0,1664000000.0,-5770000000.0,0
+splits,annual,2024Q4,jubilee_life_tz,37149000000.0,37149000000.0,0.0,1
+splits,annual,2025Q4,jubilee_life_tz,57581000000.0,87710000000.0,30129000000.0,0
+splits,annual,2015Q4,metropolitan_life_tz,577000000.0,577000000.0,0.0,1
+splits,annual,2016Q4,metropolitan_life_tz,984000000.0,280000000.0,-704000000.0,0
+splits,annual,2017Q4,metropolitan_life_tz,1017000000.0,1017000000.0,0.0,1
+splits,annual,2018Q4,metropolitan_life_tz,2584000000.0,1645000000.0,-939000000.0,0
+splits,annual,2024Q4,metropolitan_life_tz,18010000000.0,18010000000.0,0.0,1
+splits,annual,2025Q4,metropolitan_life_tz,25892000000.0,50437000000.0,24545000000.0,0
+splits,annual,2015Q4,nic_life_tz,14301000000.0,14301000000.0,0.0,1
+splits,annual,2016Q4,nic_life_tz,12991000000.0,9989000000.0,-3002000000.0,0
+splits,annual,2017Q4,nic_life_tz,15505000000.0,15505000000.0,0.0,1
+splits,annual,2018Q4,nic_life_tz,11276000000.0,8777000000.0,-2499000000.0,0
+splits,annual,2024Q4,nic_life_tz,14780000000.0,14780000000.0,0.0,1
+splits,annual,2025Q4,nic_life_tz,24969000000.0,31249000000.0,6280000000.0,0
+splits,annual,2015Q4,sanlam_life_tz,40179000000.0,40179000000.0,0.0,1
+splits,annual,2016Q4,sanlam_life_tz,46043000000.0,6242000000.0,-39801000000.0,0
+splits,annual,2017Q4,sanlam_life_tz,48413000000.0,48412000000.0,-1000000.0,1
+splits,annual,2018Q4,sanlam_life_tz,70802000000.0,8718000000.0,-62084000000.0,0
+splits,annual,2024Q4,sanlam_life_tz,202569000000.0,202569000000.0,0.0,1
+splits,annual,2025Q4,sanlam_life_tz,210172000000.0,385646000000.0,175474000000.0,0
+splits,annual,2025Q4,suma_jkt_life_tz,275000000.0,425000000.0,150000000.0,0
+cross_table,tz_gen_gwp vs tz_gen_is,2014Q4 annual,nl_total gross_premium,493981000000.0,481877000000.0,12104000000.0,0
+cross_table,tz_gen_is vs tz_gen_nwp,2014Q4 annual,nl_total net_premium,264738000000.0,264738000000.0,0.0,1
+cross_table,tz_life_gwp vs tz_life_is,2014Q4 annual,total gross_premium,60420000000.0,60420000000.0,0.0,1
+cross_table,tz_gen_gwp vs tz_gen_is,2015Q4 annual,nl_total gross_premium,550168000000.0,535860000000.0,14308000000.0,0
+cross_table,tz_gen_is vs tz_gen_nwp,2015Q4 annual,nl_total net_premium,312073000000.0,312073000000.0,0.0,1
+cross_table,tz_life_gwp vs tz_life_is,2015Q4 annual,total gross_premium,68691000000.0,68691000000.0,0.0,1
+cross_table,tz_gen_gwp vs tz_gen_is,2016Q4 annual,nl_total gross_premium,585798000000.0,570515000000.0,15283000000.0,0
+cross_table,tz_gen_is vs tz_gen_nwp,2016Q4 annual,nl_total net_premium,316163000000.0,316163000000.0,0.0,1
+cross_table,tz_life_gwp vs tz_life_is,2016Q4 annual,total gross_premium,74249000000.0,74249000000.0,0.0,1
+cross_table,tz_gen_gwp vs tz_gen_is,2017Q4 annual,nl_total gross_premium,556298000000.0,541155000000.0,15143000000.0,0
+cross_table,tz_gen_is vs tz_gen_nwp,2017Q4 annual,nl_total net_premium,311105000000.0,311105000000.0,0.0,1
+cross_table,tz_life_gwp vs tz_life_is,2017Q4 annual,total gross_premium,80843000000.0,80843000000.0,0.0,1
+cross_table,tz_gen_gwp vs tz_gen_is,2018Q4 annual,nl_total gross_premium,587631000000.0,563518000000.0,24113000000.0,0
+cross_table,tz_gen_is vs tz_gen_nwp,2018Q4 annual,nl_total net_premium,318057000000.0,318057000000.0,0.0,1
+cross_table,tz_life_gwp vs tz_life_is,2018Q4 annual,total gross_premium,104272000000.0,104272000000.0,0.0,1

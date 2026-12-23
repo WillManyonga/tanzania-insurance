@@ -11,8 +11,9 @@ import re
 import sys
 import warnings
 
-from .common import PROCESSED, RAW, ROOT, VALIDATION, country, load_refs, norm, read_csv, sha256, write_csv
+from .common import REF as REF_DIR, PROCESSED, RAW, ROOT, VALIDATION, country, load_refs, norm, read_csv, sha256, write_csv
 from .grids import parse_grid
+from . import pdf_layout
 
 warnings.filterwarnings("ignore")
 TITLE_HINT = re.compile(r"^(TABLE|APPENDIX|ANNEX|QUADRO|TABELA|ANEXO|CHART|FIGURE|SCHEDULE)\b|PERFORMANCE|PREMIUM|CLAIMS|"
@@ -98,6 +99,37 @@ def pdf_grids(path):
                 yield f"p{p}.t{k + 1}", title or inner, rows
 
 
+def layout_tables(manifest, cfg, inv):
+    """Tables listed in reference/pdf_tables.csv, read from pdftotext -layout text (see pdf_layout.py)."""
+    specs = read_csv(os.path.join(REF_DIR, "pdf_tables.csv")) if os.path.exists(os.path.join(REF_DIR, "pdf_tables.csv")) else []
+    if not specs:
+        return []
+    names = pdf_layout.Names()
+    files = {(m["kind"], int(m["year"])): os.path.join(RAW, m["path"]) for m in manifest if not m["quarter"]}
+    out = []
+    for spec in specs:
+        path = files.get((spec["source_kind"], int(spec["year"])))
+        if not path or not os.path.exists(path):
+            inv.append(dict(source_file="", year=spec["year"], quarter="", where=spec["pages"], title=spec["notes"],
+                            table_key=spec["table_key"], layout="source_missing", rows_read=0))
+            continue
+        src = os.path.relpath(path, ROOT).replace(os.sep, "/")
+        n = 0
+        for r in pdf_layout.read_table(path, spec, names):
+            ly = int(r["label_year"])
+            out.append(dict(country=cfg["iso3"], year=int(spec["year"]), quarter=4, period_type="annual",
+                            source_kind=spec["source_kind"], source_file=src, source_sha256_12="", where=r["where"],
+                            table_key=spec["table_key"], table_kind="flow", table_title=spec["notes"],
+                            raw_name=("_MARKET" if r["cid"] == "_MARKET" else (r["cid"].upper().replace("_", " ") if r["cid"] else r["raw"])),
+                            is_total=int(r["cid"] == "_MARKET"), label_raw=r["label"], line_std=r["line"], measure=r["measure"],
+                            label_year=ly, comparative=int(ly != int(spec["year"])), unit_multiplier=1, value=r["value"],
+                            source_ref=f"{spec['table_key']} {r['where']}"))
+            n += 1
+        inv.append(dict(source_file=src, year=spec["year"], quarter="", where=spec["pages"], title=spec["notes"],
+                        table_key=spec["table_key"], layout=f"pdf_layout:{spec['orient']}", rows_read=n))
+    return out
+
+
 def main():
     cfg = country()
     refs = load_refs()
@@ -114,6 +146,9 @@ def main():
         ctx = dict(country=cfg["iso3"], year=year, quarter=q, period_type=ptype, source_kind=kind,
                    source_file=src, source_sha256_12=sha256(path)[:12])
         ext = path.rsplit(".", 1)[-1].lower()
+        covered = {(r["source_kind"], r["year"]) for r in read_csv(os.path.join(REF_DIR, "pdf_tables.csv"))} if os.path.exists(os.path.join(REF_DIR, "pdf_tables.csv")) else set()
+        if ext == "pdf" and (kind, m["year"]) in covered:
+            continue  # read from reference/pdf_tables.csv instead (layout text)
         try:
             grids = pdf_grids(path) if ext == "pdf" else workbook_grids(path)
             for where, title, rows in grids:
@@ -123,6 +158,7 @@ def main():
         except Exception as e:  # report and carry on: one unreadable file must not stop the refresh
             inv.append(dict(source_file=src, year=year, quarter=m["quarter"], where="", title=f"ERROR {e}",
                             table_key="", layout="error", rows_read=0))
+    out += layout_tables(manifest, cfg, inv)
     write_csv(os.path.join(PROCESSED, "life_long.csv.gz"), out, FIELDS)
     write_csv(os.path.join(VALIDATION, "table_inventory.csv"), inv,
               ["source_file", "year", "quarter", "where", "title", "table_key", "layout", "rows_read"])

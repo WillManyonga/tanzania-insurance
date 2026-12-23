@@ -8,6 +8,7 @@ if [[ "${1:-}" != "--offline" ]]; then
   python -m lifedata.fx
 fi
 python -m lifedata.extract
+python -m lifedata.layout_check
 python -m lifedata.panel
 python -m lifedata.views
 python -m lifedata.validate
