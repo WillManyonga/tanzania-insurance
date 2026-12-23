@@ -1,0 +1,18 @@
+order,table_key,label_pattern,line_std,measure,notes
+5,*,MARKET SHARE|^SHARE|% CHANGE|GROWTH|^CHANGE,skip,,Percentages printed beside money columns
+10,*,^INDIVIDUAL LIFE|^ORDINARY LIFE|^LIFE ASSURANCE$,individual_life,,
+11,*,^GROUP LIFE( BUSINESS)?$|^GROUP-LIFE,group_life,,
+12,*,^GROUP CREDIT|^CREDIT LIFE,credit_life,,
+13,*,^ANNUIT,annuities,,
+14,*,^PENSIONS?|^DEPOSIT ADMIN,pensions,,
+15,*,^OTHER LIFE,other_life,,
+16,*,^(GRAND )?TOTAL( LIFE)?( GP?W)?$|^TOTAL LONG TERM,total,,
+20,tz_life_income_statement,^GROSS PREMIUMS?( WRITTEN)?,total,gross_premium,
+21,tz_life_income_statement,^NET PREMIUMS?( WRITTEN| EARNED)?,total,net_premium,
+22,tz_life_income_statement,^(CLAIMS|DEATH CLAIMS|CLAIMS AND POLICYHOLDERS? BENEFITS|INCURRED CLAIMS),total,claims,"All life claims and benefits as printed"
+23,tz_life_income_statement,^REINSURANCE( PREMIUM)? CEDED|^PREMIUMS? CEDED,total,ceded_premium,
+24,tz_life_income_statement,COMMISSION,total,commission,
+25,tz_life_income_statement,MANAGEMENT EXPENSES,total,management_expenses,
+30,tz_life_leaders,^GPW|^GWP|GROSS PREMIUM,total,gross_premium,
+31,tz_life_leaders,CLAIMS PAID,total,claims,
+32,tz_life_leaders,CLAIM RATIO,total,loss_ratio_pct,

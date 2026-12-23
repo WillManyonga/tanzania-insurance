@@ -1,0 +1,66 @@
+name: Refresh data
+
+# Runs twice a month: finds and downloads any new regulator file, rebuilds every table, validates,
+# and commits the result. Also runs when the code or reference tables change, and by hand from the
+# Actions tab.
+on:
+  schedule:
+    - cron: "23 4 7,22 * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["reference/**", "config/**", "src/**", ".github/workflows/refresh.yml"]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Download, extract, validate, build
+        id: build
+        run: ./run_all.sh
+
+      - name: Tests
+        run: PYTHONPATH=src python -m pytest -q tests
+
+      - name: Commit refreshed data
+        if: always() && steps.build.outcome != 'cancelled'
+        run: |
+          git config user.name "life-data-refresh-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/raw data/processed validation site/data config/sources.csv config/fx_usd.csv
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Data refresh $(date -u +%Y-%m-%d)"
+            git pull --rebase origin main
+            git push
+          fi
+
+      - name: Open an issue when the build needs attention
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "The refresh stopped. Most often the regulator printed a company name the crosswalk does not know"
+            echo "(add a line to reference/name_patterns.csv) or changed a table layout (see validation/table_inventory.csv)."
+            echo
+            head -80 validation/SUMMARY.md 2>/dev/null || true
+          } > issue.md
+          gh issue create --title "Data refresh needs attention ($(date -u +%Y-%m-%d))" --body-file issue.md

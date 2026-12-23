@@ -1,0 +1,23 @@
+{
+  "name": "Tanzania",
+  "iso3": "TZA",
+  "regulator": "Tanzania Insurance Regulatory Authority (TIRA)",
+  "regulator_url": "https://www.tira.go.tz",
+  "currency": "TZS",
+  "unit_multiplier": 1000000,
+  "decimal_comma": false,
+  "strict": false,
+  "highlight_company": "sanlam_life_tz",
+  "annual_source_preference": ["annual", "ytd"],
+  "notes": [
+    "TIRA publishes one Annual Insurance Market Performance Report a year (PDF); there are no quarterly statistics files.",
+    "Reports to 2018 carry appendix tables by insurer; later reports give life business by class for the market and a 'market leaders' chart by insurer.",
+    "TIRA's main tables are in TZS million; the units of each appendix table are set in reference/table_map.csv and should be checked against the PDF."
+  ],
+  "discover": [
+    {"listing_urls": ["https://www.tira.go.tz/publications/annual-market-report", "https://www.tira.go.tz/publications/annual-market-report?page=2"],
+     "href_pattern": "uploads/documents/.+\\.pdf", "must_match": "annual|market.?performance|AIMP|TiraAnnualReport",
+     "must_not_match": "MUHTASARI|ZANZIBAR|CIRCULAR|GUIDELINE",
+     "kind": "annual_report", "resolver": "direct", "year_from": 2015}
+  ]
+}

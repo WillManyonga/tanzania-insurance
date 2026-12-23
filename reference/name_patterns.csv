@@ -1,0 +1,8 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^SANLAM|^AFRICAN LIFE,sanlam_life_tz,,,
+20,^NIC( LIFE)?$|^NATIONAL INSURANCE CORP,nic_tz,,,
+30,^ALLIANCE LIFE|^ALLIANCE$,alliance_life_tz,,,Alliance Insurance Corporation (general) is a different company; bare ALLIANCE only in life-only tables
+40,^JUBILEE( ALLIANZ)? LIFE|^JUBILEE$,jubilee_life_tz,,,
+50,^BUMACO,bumaco_life_tz,,,
+60,^METRO( LIFE|POLITAN)|^METROPOLITAN,metro_life_tz,,,
+70,^METICULOUS,meticulous_tz,,,

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Insurance Market Explorer</title>
+<meta name="claude:search" content="An interactive explorer of one African country's insurance market, rebuilt from the regulator's published statistics: life, non-life and reinsurance business. Pick a segment, year and insurer to see premium, growth, business lines, market share, loss, expense and combined ratios, and the income statement. Charts and tables in a tabbed dashboard, like an industry statistics browser.">
+<style>
+.viz-root{color-scheme:light;--surface-1:#fcfcfb;--surface-2:#f3f2ef;--border:#e2e1dc;--text-primary:#0b0b0b;--text-secondary:#52514e;--text-muted:#8a8984;--series-1:#2a78d6;--series-2:#eb6834;--series-3:#1baf7a;--series-4:#eda100;--series-5:#e87ba4;--series-6:#008300;--series-7:#6250d6;--series-8:#e34948;--other:#b8b7b1;--grid:#ecebe7;--good-ink:#006300;--bad-ink:#b42d2c}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#1a1a19;--surface-2:#232322;--border:#34332f;--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#8f8e86;--series-1:#3987e5;--series-2:#d95926;--series-3:#199e70;--series-4:#c98500;--series-5:#d55181;--series-6:#0ca30c;--series-7:#9085e9;--series-8:#e66767;--other:#5d5c57;--grid:#2c2c2a;--good-ink:#0ca30c;--bad-ink:#e66767}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#1a1a19;--surface-2:#232322;--border:#34332f;--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#8f8e86;--series-1:#3987e5;--series-2:#d95926;--series-3:#199e70;--series-4:#c98500;--series-5:#d55181;--series-6:#0ca30c;--series-7:#9085e9;--series-8:#e66767;--other:#5d5c57;--grid:#2c2c2a;--good-ink:#0ca30c;--bad-ink:#e66767}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.viz-root{background:var(--surface-1);color:var(--text-primary);min-height:100vh;padding:24px clamp(12px,3vw,40px)}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:15px;margin:0 0 2px}.sub{color:var(--text-secondary);margin:0 0 16px;max-width:1100px}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:0 0 18px;padding:12px;border:1px solid var(--border);border-radius:8px;background:var(--surface-2)}
+label{display:flex;flex-direction:column;font-size:12px;color:var(--text-secondary);gap:3px}
+select,button,input{font:inherit;padding:5px 8px;border:1px solid var(--border);border-radius:6px;background:var(--surface-1);color:var(--text-primary)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-bottom:18px}
+.tile{border:1px solid var(--border);border-radius:8px;padding:10px 12px}.tile b{display:block;font-size:22px;font-variant-numeric:tabular-nums}.tile span{color:var(--text-secondary);font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.card{border:1px solid var(--border);border-radius:8px;padding:14px;min-width:0}.note{color:var(--text-muted);font-size:12px;margin:6px 0 0}
+svg{width:100%;height:auto;display:block}svg text{fill:var(--text-secondary);font-size:11px}
+.tip{position:fixed;pointer-events:none;background:var(--surface-1);border:1px solid var(--border);border-radius:6px;padding:6px 8px;font-size:12px;box-shadow:0 2px 8px #0002;display:none;z-index:9;max-width:320px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:12px}th,td{padding:4px 6px;border-bottom:1px solid var(--border);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}th:first-child,td:first-child{text-align:left;white-space:normal;min-width:190px}
+th{color:var(--text-secondary);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--text-secondary);margin:4px 0}.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+nav.tabs{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 16px;border-bottom:1px solid var(--border)}
+nav.tabs button{border:none;border-bottom:2px solid transparent;border-radius:0;background:none;padding:8px 12px;color:var(--text-secondary);cursor:pointer}
+nav.tabs button[aria-selected=true]{color:var(--text-primary);border-bottom-color:var(--series-1);font-weight:600}
+section[hidden],nav.tabs button[hidden],label[hidden]{display:none}.wide{grid-column:1/-1}
+.hl td{font-weight:600;background:var(--surface-2)}.good{color:var(--good-ink)}.bad{color:var(--bad-ink)}
+ul.notes{margin:6px 0 0;padding-left:18px;color:var(--text-secondary);font-size:12px}
+details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="viz-root">
+<h1 id="title">Insurance Market Explorer</h1>
+<p class="sub" id="sub">Loading…</p>
+
+<nav class="tabs" role="tablist" id="tabs">
+  <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+  <button role="tab" data-tab="lines" aria-selected="false">Business lines</button>
+  <button role="tab" data-tab="share" aria-selected="false">Market share</button>
+  <button role="tab" data-tab="profile" aria-selected="false">Insurer profile</button>
+  <button role="tab" data-tab="income" aria-selected="false">Income statement</button>
+  <button role="tab" data-tab="notes" aria-selected="false">Data notes</button>
+</nav>
+
+<div class="bar">
+  <label>Segment<select id="seg"></select></label>
+  <label>Year<select id="per"></select></label>
+  <label>Compare with<select id="cmp"></select></label>
+  <label id="insL">Highlight insurer<select id="ins"></select></label>
+  <label>Ratio<select id="rat">
+    <option value="lr">Loss ratio: net claims ÷ net earned premium</option>
+    <option value="rlr">Risk loss ratio: net claims ÷ net written premium</option>
+    <option value="xr">Expense ratio: commission + expenses ÷ net earned premium</option>
+    <option value="cr">Combined ratio: claims + commission + expenses ÷ net earned premium</option>
+    <option value="pm">Profit margin: profit before tax ÷ gross premium</option>
+  </select></label>
+</div>
+
+<section id="tab-overview">
+<div class="tiles" id="tiles"></div>
+<div class="grid">
+  <div class="card"><h2 id="mTitle">Gross premium by year</h2><svg id="mChart" viewBox="0 0 640 300" role="img" aria-label="Gross premium by year"></svg><p class="note" id="mNote"></p></div>
+  <div class="card"><h2 id="rTitle">Ratios by year</h2><div class="legend" id="rLegend"></div><svg id="rChart" viewBox="0 0 640 300" role="img" aria-label="Ratios by year"></svg><details><summary>Table view</summary><div class="tw" id="rTable"></div></details></div>
+  <div class="card wide" id="topCard"><h2 id="topTitle">Top insurers by gross premium</h2><div class="legend" id="topLegend"></div><svg id="topChart" viewBox="0 0 960 400" role="img" aria-label="Gross premium of the largest insurers"></svg><details><summary>Table view</summary><div class="tw" id="topTable"></div></details></div>
+</div>
+</section>
+
+<section id="tab-lines" hidden><div class="grid">
+  <div class="card wide"><h2>Gross premium by business line</h2><div class="legend" id="lLegend"></div><svg id="lChart" viewBox="0 0 960 340" role="img" aria-label="Premium by business line and year"></svg><p class="note" id="lNote"></p></div>
+  <div class="card wide"><h2><span class="rname"></span> by business line and year</h2><div class="tw" id="lHeat"></div></div>
+  <div class="card wide" id="lMixCard"><h2>Each insurer's premium mix, <span class="pname"></span></h2><div class="tw" id="lMix"></div></div>
+</div></section>
+
+<section id="tab-share" hidden><div class="grid">
+  <div class="card wide"><h2>Market share of gross premium</h2><div class="legend" id="sLegend"></div><svg id="sChart" viewBox="0 0 960 360" role="img" aria-label="Market share by year"></svg><p class="note">The eight largest insurers in the chosen year; the rest fold into Other.</p></div>
+  <div class="card wide"><h2>Share and rank by year</h2><div class="tw" id="sTable"></div></div>
+</div></section>
+
+<section id="tab-profile" hidden>
+<div class="bar"><label style="min-width:280px">Insurer<select id="pco"></select></label></div>
+<div class="tiles" id="pTiles"></div>
+<div class="grid">
+  <div class="card"><h2>Gross premium by year</h2><svg id="pChart" viewBox="0 0 640 260" role="img" aria-label="Insurer's gross premium by year"></svg></div>
+  <div class="card"><h2>Ratios against the market</h2><div class="tw" id="pRat"></div></div>
+  <div class="card"><h2>Business lines, <span class="pname"></span></h2><div class="tw" id="pLines"></div></div>
+  <div class="card"><h2>About</h2><div id="pAbout"></div></div>
+</div>
+</section>
+
+<section id="tab-income" hidden><div class="card"><h2 id="iTitle">Income statement</h2><p class="note" id="iNote"></p><div class="tw" id="iTable"></div></div></section>
+
+<section id="tab-notes" hidden><div class="grid">
+  <div class="card"><h2>Coverage and sources</h2><div id="nCov"></div></div>
+  <div class="card"><h2>Definitions</h2><ul class="notes">
+    <li>Loss ratio = net claims ÷ net earned premium; where no earned premium is printed, net written premium is used.</li>
+    <li>Risk loss ratio = net claims ÷ net written premium, as in the Kenya repository. On total life it includes maturities and surrenders wherever the regulator's claims figure does.</li>
+    <li>Expense ratio = (net acquisition costs, or commission where that is all that is printed, + management expenses) ÷ net earned premium.</li>
+    <li>Combined ratio = loss ratio + expense ratio. Profit margin = profit before tax ÷ gross premium.</li>
+    <li>Market figures are the regulator's printed totals where it prints them, otherwise the sum of insurers.</li>
+  </ul></div>
+</div></section>
+<div class="tip" id="tip"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

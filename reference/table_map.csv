@@ -1,0 +1,7 @@
+order,title_pattern,source_kind,table_key,kind,layout,measure,line,unit_multiplier,notes
+1,GENERAL INSURANCE|NON[ -]?LIFE|SHORT[ -]?TERM|BROKERS?|AGENTS?|REINSUR|HEALTH INSURANCE BUSINESS|TAKAFUL|MICRO|REGION|ZON(E|AL)|EMPLOYEES|OWNERSHIP|REGISTERED,*,skip,skip,,,,,Not long-term business by insurer
+10,LONG[ -]TERM.*GROSS PREMIUMS? WRITTEN|LIFE.*GROSS PREMIUMS? WRITTEN BY|APPENDIX 3B,*,tz_life_gwp_by_insurer,flow,auto,gross_premium,,1000,Appendix 3B to 2018; units to confirm (thousand assumed)
+20,LIFE INSURANCE COMPANIES.? INCOME STATEMENT|APPENDIX 4B,*,tz_life_income_statement,flow,auto,,total,1000,Appendix 4B; line items down the rows; units to confirm
+30,LIFE INSURANCE PRODUCT PORTFOLIO MIX|LIFE.*PORTFOLIO MIX|LIFE INSURANCE.*BY CLASS,*,tz_life_mix,flow,market_lines_by_year,gross_premium,,,Market GWP by class (TZS million)
+40,CLAIMS REPORTED VS CLAIMS PAID.*LIFE|LIFE.*CLAIMS.*PER CLASS,*,tz_life_claims_by_class,flow,market_lines_by_year,claims,,,"Usually a chart, read only if printed as a table"
+50,MARKET LEADERS.*LIFE,*,tz_life_leaders,flow,auto,gross_premium,total,,"Usually a chart; read only if printed as a table"
