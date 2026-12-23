@@ -139,6 +139,15 @@ tz_gen_gwp,2022,nl_oil_gas,gross_premium,27,5708000000.0,5708000000.0,0.0,ok
 tz_gen_gwp,2022,nl_other,gross_premium,27,52944000000.0,52943000000.0,0.0,ok
 tz_gen_gwp,2022,nl_property,gross_premium,27,177739000000.0,177740000000.0,-0.0,ok
 tz_gen_gwp,2022,nl_total,gross_premium,27,895125000000.0,895122000000.0,0.0,ok
+tz_gen_gwp,2023,nl_accident,gross_premium,27,22583000000.0,22586000000.0,-0.01,ok
+tz_gen_gwp,2023,nl_aviation,gross_premium,27,50320000000.0,50320000000.0,0.0,ok
+tz_gen_gwp,2023,nl_engineering,gross_premium,27,40350000000.0,40338000000.0,0.03,ok
+tz_gen_gwp,2023,nl_health,gross_premium,28,161022000000.0,161023000000.0,-0.0,ok
+tz_gen_gwp,2023,nl_marine,gross_premium,27,40112000000.0,40112000000.0,0.0,ok
+tz_gen_gwp,2023,nl_motor,gross_premium,27,337959000000.0,336793000000.0,0.35,ok
+tz_gen_gwp,2023,nl_other,gross_premium,27,113987000000.0,113981000000.0,0.01,ok
+tz_gen_gwp,2023,nl_property,gross_premium,28,183922000000.0,183264000000.0,0.36,ok
+tz_gen_gwp,2023,nl_total,gross_premium,28,950256000000.0,950257000000.0,-0.0,ok
 tz_gen_gwp,2024,nl_accident,gross_premium,28,19174000000.0,19173000000.0,0.01,ok
 tz_gen_gwp,2024,nl_agriculture,gross_premium,28,7834000000.0,7834000000.0,0.0,ok
 tz_gen_gwp,2024,nl_aviation,gross_premium,28,59473000000.0,59473000000.0,0.0,ok
@@ -409,9 +418,9 @@ tz_life_gwp,2007,annuities,gross_premium,5,1751200000.0,1751000000.0,0.01,ok
 tz_life_gwp,2007,other_life,gross_premium,5,10682300000.0,10682000000.0,0.0,ok
 tz_life_gwp,2007,pensions,gross_premium,5,5715500000.0,5716000000.0,-0.01,ok
 tz_life_gwp,2007,total,gross_premium,5,18149000000.0,18149000000.0,0.0,ok
-tz_life_gwp,2008,group_life,gross_premium,5,1170700000.0,1171000000.0,-0.03,ok
-tz_life_gwp,2008,individual_life,gross_premium,5,7198400000.0,7198000000.0,0.01,ok
+tz_life_gwp,2008,annuities,gross_premium,5,1170700000.0,1171000000.0,-0.03,ok
 tz_life_gwp,2008,other_life,gross_premium,5,18018800000.0,18019000000.0,-0.0,ok
+tz_life_gwp,2008,pensions,gross_premium,5,7198400000.0,7198000000.0,0.01,ok
 tz_life_gwp,2008,total,gross_premium,5,26387900000.0,26388000000.0,-0.0,ok
 tz_life_gwp,2009,group_life,gross_premium,5,9110700000.0,9111000000.0,-0.0,ok
 tz_life_gwp,2009,individual_life,gross_premium,5,9254900000.0,9255000000.0,-0.0,ok
@@ -457,6 +466,9 @@ tz_life_gwp,2022,group_life,gross_premium,6,204403000000.0,204403000000.0,0.0,ok
 tz_life_gwp,2022,individual_life,gross_premium,6,37724000000.0,37724000000.0,0.0,ok
 tz_life_gwp,2022,other_life,gross_premium,6,36000000.0,36000000.0,0.0,ok
 tz_life_gwp,2022,total,gross_premium,6,242165000000.0,242163000000.0,0.0,ok
+tz_life_gwp,2023,group_life,gross_premium,6,218661000000.0,218661000000.0,0.0,ok
+tz_life_gwp,2023,individual_life,gross_premium,6,44031000000.0,44031000000.0,0.0,ok
+tz_life_gwp,2023,total,gross_premium,6,262693000000.0,262693000000.0,0.0,ok
 tz_life_gwp,2024,group_life,gross_premium,6,263932000000.0,263932000000.0,0.0,ok
 tz_life_gwp,2024,individual_life,gross_premium,6,45061000000.0,45061000000.0,0.0,ok
 tz_life_gwp,2024,total,gross_premium,6,308993000000.0,308993000000.0,0.0,ok

@@ -36,17 +36,18 @@ April–June 2021 is in `data/processed/quarter_2021_apr_jun.csv` (market by cla
 
 ## Checks
 
-- **Printed totals** (`validation/layout_totals_check.csv`): 571 of 581 agree within 1%. In the ten misses the report's own total differs from its insurers: net income 2009 and 2010, the underwriting result 2021 and 2022, and six lines of the 2025 general statement (which has no column for Jubilee Health).
-- **Classes against each insurer's total** (`validation/checks.csv`): 492 of 492 agree.
-- **Right insurer** (`validation/names_check.csv`): each income statement is compared in size with the same insurer's premium table. 384 of 389 match; the other five are Star General and Maxinsure, small insurers with much inward reinsurance.
-- **Next year's report:** 487 of 504 premium figures agree within 2% with the prior-year column of the next report. Fourteen misses are in the 2005 and 2008 reports, which print the prior-year column against the wrong insurers. The other three are restatements. Each year's own figure is always the one used.
+- **Printed totals** (`validation/layout_totals_check.csv`): 583 of 593 agree within 1%. In the ten misses the report's own total differs from its insurers: net income 2009 and 2010, the underwriting result 2021 and 2022, and six lines of the 2025 general statement (which has no column for Jubilee Health).
+- **Classes against each insurer's total** (`validation/checks.csv`): 526 of 526 agree.
+- **Right insurer** (`validation/names_check.csv`): each income statement is compared in size with the same insurer's premium table. 413 of 418 match; the other five are Star General and Maxinsure, small insurers with much inward reinsurance.
+- **Next year's report:** 551 of 569 premium figures agree within 2% with the prior-year column of the next report. Fourteen misses are in the 2005 and 2008 reports, which print the prior-year column against the wrong insurers. The other four are restatements (the largest: NIC general 2023, 74,606m restated to 99,016m). Each year's own figure is always the one used.
 
 The general premium in the premium tables includes inward reinsurance and the income statement's first line does not, so the two differ by 2–6%.
 
 ## Corrected on 23 December 2026
 
 Earlier versions of this repository had these errors:
-- 2016 and 2018: group life was missing from life premium by class.
+- 2016, 2018 and 2023: life premium by class was incomplete (group life missing in 2016 and 2018, all classes in 2023).
+- 2023: general premium by insurer and class was missing; only the market figures were there.
 - 2024: theft, travel, goods in transit and miscellaneous were only partly included in "Other non-life".
 - 2025: most insurers had no split for the main general classes, and Strategis, Tanzindia and ZIC were missing from general premium, so the market total was too low.
 - 2025: the general income statement (claims, revenue, profit) was attached to the wrong insurers for most companies.

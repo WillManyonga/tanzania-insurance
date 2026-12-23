@@ -33,3 +33,21 @@ def test_no_year_missing():
 def test_income_statements_sit_under_the_right_name():
     n = pd.read_csv(os.path.join(ROOT, "validation", "names_check.csv"))
     assert (n.status == "ok").mean() > 0.97
+
+
+def test_life_classes_as_printed():
+    d = std()
+    lines = d[(d.year == 2008) & (d.company_id == "_market") & (d.measure == "gross_premium")].line
+    assert "pensions" in set(lines) and "group_life" not in set(lines)
+
+
+def test_insurer_class_split_present_in_every_printed_year():
+    d = std()
+    d = d[(d.measure == "gross_premium") & (d.company_id != "_market") & (d.value_local != 0)]
+    years = set(range(2004, 2014)) | set(range(2015, 2019)) | set(range(2021, 2026))
+    for total, lines in (("total", ["individual_life", "group_life", "other_life", "pensions", "annuities"]),
+                         ("nl_total", [x for x in d.line.unique() if x.startswith("nl_") and x != "nl_total"])):
+        for y in years:
+            x = d[d.year == y]
+            ratio = x[x.line.isin(lines)].value_local.sum() / x[x.line == total].value_local.sum()
+            assert ratio == pytest.approx(1, abs=0.005), (y, total, ratio)

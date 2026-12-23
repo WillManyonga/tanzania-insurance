@@ -16,7 +16,7 @@ year,source_kind,pages,table_key,orient,segment,measure,unit_multiplier,cols,dro
 2007,annual_report,89,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Table 5B (image),,,,,ocr
 2007,annual_report,90,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 6A(i) (image),,,NAME OF INSURER,claims|commission|management_expenses|ceded_premium,ocr
 2008,annual_report,99,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,Fire|Engineering|Motor|Marine|Miscel|Aviation|2008 Total|2007 Total|%,,Table 5A,Market share,,,,
-2008,annual_report,101,tz_life_gwp,insurer_rows,life,gross_premium,1000000,Individual Life|Group Life|Other Life|2008 Total|2007 Total|%,,Table 5B,Market share,,,,
+2008,annual_report,101,tz_life_gwp,insurer_rows,life,gross_premium,1000000,Pension Fund|Retirement|Other Life|2008 Total|2007 Total|%,,Table 5B,Market share,,,,
 2008,annual_report,103,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 6A(i): revenue account,,,,claims|commission|management_expenses|ceded_premium,ocr
 2008,annual_report,102,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 6A(i): revenue account,,,NAME OF INSURER,claims|commission|management_expenses|ceded_premium,
 2008,annual_report,105,tz_life_is,insurer_measures,life,,1000000,investment_income|claims|management_expenses|commission,,Life income and expenditure statement,,,,,ocr
@@ -74,10 +74,10 @@ year,source_kind,pages,table_key,orient,segment,measure,unit_multiplier,cols,dro
 2022,annual_report,152,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Table 4B (scrambled text),,,,,ocr
 2022,annual_report,137-139,tz_life_is,insurer_cols,life,,1000000,,,Table 3B (scrambled text),,,,,ocr
 2022,annual_report,144-151,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 4A (scrambled text),,,,,ocr
-2023,annual_report,157,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,,,Table 3A (IFRS 17 year),Market share,,,,
-2023,annual_report,159,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Table 3B,Market share,,,,
+2023,annual_report,157,tz_gen_gwp,insurer_rows,non_life,gross_premium,1000000,Fire|Engineering|Motor|Accident|Marine|Aviation|Health|Other Gen.|2023 Total|2022 Total,,Table 3A (IFRS 17 year),Market share,,,,
+2023,annual_report,159,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Table 3B,,,,,ocr
 2023,annual_report,160-167,tz_gen_is,insurer_cols,non_life,,1000000,,,Table 4A (IFRS 17),,,,,
-2023,annual_report,168-170,tz_life_is,insurer_cols,life,,1000000,,,Table 4B (IFRS 17),,,,,
+2023,annual_report,168-170,tz_life_is,insurer_cols,life,,1000000,SANLAM LIFE|ALLIANCE LIFE|BUMACO LIFE|METRO LIFE|JUBILEE LIFE|NIC LIFE|TOTAL,,Table 4B (IFRS 17),,,,,
 2024,annual_report,176-179,tz_gen_gwp,class_rows,non_life,gross_premium,1000000,,,Appendix 3A: classes down; insurers across,,GRAND TOTAL,,,
 2024,annual_report,180-183,tz_gen_is,insurer_cols,non_life,,1000000,,,Appendix 3B (IFRS 17),,,,,
 2024,annual_report,188,tz_life_gwp,insurer_rows,life,gross_premium,1000000,,,Appendix 3 life GWP (title misprints 2018),,,,,ocr

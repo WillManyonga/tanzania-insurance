@@ -15,6 +15,7 @@ splits,annual,2017Q4,alliance_general_tz: non-life lines,57185000000.0,571860000
 splits,annual,2018Q4,alliance_general_tz: non-life lines,63032000000.0,63032000000.0,0.0,1
 splits,annual,2021Q4,alliance_general_tz: non-life lines,76233000000.0,76233000000.0,0.0,1
 splits,annual,2022Q4,alliance_general_tz: non-life lines,90309000000.0,90309000000.0,0.0,1
+splits,annual,2023Q4,alliance_general_tz: non-life lines,110279000000.0,110278000000.0,-1000000.0,1
 splits,annual,2024Q4,alliance_general_tz: non-life lines,131154000000.0,131153000000.0,-1000000.0,1
 splits,annual,2025Q4,alliance_general_tz: non-life lines,153167000000.0,153165000000.0,-2000000.0,1
 splits,annual,2004Q4,alliance_life_tz: life lines,614363836.0,614363836.0,0.0,1
@@ -33,6 +34,7 @@ splits,annual,2017Q4,alliance_life_tz: life lines,9715000000.0,9715000000.0,0.0,
 splits,annual,2018Q4,alliance_life_tz: life lines,12176000000.0,12176000000.0,0.0,1
 splits,annual,2021Q4,alliance_life_tz: life lines,20327000000.0,20327000000.0,0.0,1
 splits,annual,2022Q4,alliance_life_tz: life lines,33761000000.0,33761000000.0,0.0,1
+splits,annual,2023Q4,alliance_life_tz: life lines,37615000000.0,37615000000.0,0.0,1
 splits,annual,2024Q4,alliance_life_tz: life lines,35726000000.0,35725000000.0,-1000000.0,1
 splits,annual,2025Q4,alliance_life_tz: life lines,38557000000.0,38557000000.0,0.0,1
 splits,annual,2007Q4,assemble_tz: non-life lines,1122300000.0,1122300000.0,0.0,1
@@ -48,10 +50,12 @@ splits,annual,2017Q4,assemble_tz: non-life lines,46149000000.0,46149000000.0,0.0
 splits,annual,2018Q4,assemble_tz: non-life lines,43522000000.0,43522000000.0,0.0,1
 splits,annual,2021Q4,assemble_tz: non-life lines,31243000000.0,31243000000.0,0.0,1
 splits,annual,2022Q4,assemble_tz: non-life lines,30106000000.0,30106000000.0,0.0,1
+splits,annual,2023Q4,assemble_tz: non-life lines,37651000000.0,37650000000.0,-1000000.0,1
 splits,annual,2024Q4,assemble_tz: non-life lines,42636000000.0,42636000000.0,0.0,1
 splits,annual,2025Q4,assemble_tz: non-life lines,39218000000.0,39218000000.0,0.0,1
 splits,annual,2021Q4,beema_star_tz: non-life lines,0.0,0.0,0.0,1
 splits,annual,2022Q4,beema_star_tz: non-life lines,0.0,0.0,0.0,1
+splits,annual,2023Q4,beema_star_tz: non-life lines,34000000.0,34000000.0,0.0,1
 splits,annual,2024Q4,beema_star_tz: non-life lines,81000000.0,81000000.0,0.0,1
 splits,annual,2025Q4,beema_star_tz: non-life lines,91000000.0,91000000.0,0.0,1
 splits,annual,2004Q4,britam_tz: non-life lines,4273727623.0,4273727623.0,0.0,1
@@ -70,10 +74,12 @@ splits,annual,2017Q4,britam_tz: non-life lines,22548000000.0,22548000000.0,0.0,1
 splits,annual,2018Q4,britam_tz: non-life lines,24105000000.0,24105000000.0,0.0,1
 splits,annual,2021Q4,britam_tz: non-life lines,36172000000.0,36171000000.0,-1000000.0,1
 splits,annual,2022Q4,britam_tz: non-life lines,32854000000.0,32854000000.0,0.0,1
+splits,annual,2023Q4,britam_tz: non-life lines,38012000000.0,38012000000.0,0.0,1
 splits,annual,2024Q4,britam_tz: non-life lines,38249000000.0,38250000000.0,1000000.0,1
 splits,annual,2025Q4,britam_tz: non-life lines,39212000000.0,39211000000.0,-1000000.0,1
 splits,annual,2021Q4,bumaco_life_tz: life lines,154000000.0,155000000.0,1000000.0,1
 splits,annual,2022Q4,bumaco_life_tz: life lines,327000000.0,327000000.0,0.0,1
+splits,annual,2023Q4,bumaco_life_tz: life lines,537000000.0,537000000.0,0.0,1
 splits,annual,2024Q4,bumaco_life_tz: life lines,759000000.0,760000000.0,1000000.0,1
 splits,annual,2025Q4,bumaco_life_tz: life lines,1353000000.0,1353000000.0,0.0,1
 splits,annual,2009Q4,bumaco_tz: non-life lines,346000000.0,346000000.0,0.0,1
@@ -87,8 +93,10 @@ splits,annual,2017Q4,bumaco_tz: non-life lines,11359000000.0,11359000000.0,0.0,1
 splits,annual,2018Q4,bumaco_tz: non-life lines,14024000000.0,14025000000.0,1000000.0,1
 splits,annual,2021Q4,bumaco_tz: non-life lines,14450000000.0,14451000000.0,1000000.0,1
 splits,annual,2022Q4,bumaco_tz: non-life lines,16348000000.0,16348000000.0,0.0,1
+splits,annual,2023Q4,bumaco_tz: non-life lines,17845000000.0,17846000000.0,1000000.0,1
 splits,annual,2024Q4,bumaco_tz: non-life lines,19288000000.0,19288000000.0,0.0,1
 splits,annual,2025Q4,bumaco_tz: non-life lines,22030000000.0,22030000000.0,0.0,1
+splits,annual,2023Q4,crdb_tz: non-life lines,1840000000.0,1841000000.0,1000000.0,1
 splits,annual,2024Q4,crdb_tz: non-life lines,26899000000.0,26899000000.0,0.0,1
 splits,annual,2025Q4,crdb_tz: non-life lines,55671000000.0,55672000000.0,1000000.0,1
 splits,annual,2010Q4,first_tz: non-life lines,1195000000.0,1195000000.0,0.0,1
@@ -101,6 +109,7 @@ splits,annual,2017Q4,first_tz: non-life lines,4356000000.0,4355000000.0,-1000000
 splits,annual,2018Q4,first_tz: non-life lines,5080000000.0,5081000000.0,1000000.0,1
 splits,annual,2021Q4,first_tz: non-life lines,12760000000.0,12758000000.0,-2000000.0,1
 splits,annual,2022Q4,first_tz: non-life lines,15150000000.0,15149000000.0,-1000000.0,1
+splits,annual,2023Q4,first_tz: non-life lines,15031000000.0,15030000000.0,-1000000.0,1
 splits,annual,2024Q4,first_tz: non-life lines,17020000000.0,17020000000.0,0.0,1
 splits,annual,2025Q4,first_tz: non-life lines,16217000000.0,16215000000.0,-2000000.0,1
 splits,annual,2015Q4,ga_tz: non-life lines,2845000000.0,2845000000.0,0.0,1
@@ -109,6 +118,7 @@ splits,annual,2017Q4,ga_tz: non-life lines,6036000000.0,6037000000.0,1000000.0,1
 splits,annual,2018Q4,ga_tz: non-life lines,5296000000.0,5295000000.0,-1000000.0,1
 splits,annual,2021Q4,ga_tz: non-life lines,8240000000.0,8240000000.0,0.0,1
 splits,annual,2022Q4,ga_tz: non-life lines,11093000000.0,11094000000.0,1000000.0,1
+splits,annual,2023Q4,ga_tz: non-life lines,12258000000.0,12259000000.0,1000000.0,1
 splits,annual,2024Q4,ga_tz: non-life lines,14276000000.0,14276000000.0,0.0,1
 splits,annual,2025Q4,ga_tz: non-life lines,17296000000.0,17294000000.0,-2000000.0,1
 splits,annual,2004Q4,heritage_tz: non-life lines,13515378308.0,13515378308.0,0.0,1
@@ -127,6 +137,7 @@ splits,annual,2017Q4,heritage_tz: non-life lines,35780000000.0,35781000000.0,100
 splits,annual,2018Q4,heritage_tz: non-life lines,43041000000.0,43041000000.0,0.0,1
 splits,annual,2021Q4,heritage_tz: non-life lines,56971000000.0,56972000000.0,1000000.0,1
 splits,annual,2022Q4,heritage_tz: non-life lines,55288000000.0,55288000000.0,0.0,1
+splits,annual,2023Q4,heritage_tz: non-life lines,62405000000.0,62404000000.0,-1000000.0,1
 splits,annual,2024Q4,heritage_tz: non-life lines,70698000000.0,70699000000.0,1000000.0,1
 splits,annual,2025Q4,heritage_tz: non-life lines,71072000000.0,71072000000.0,0.0,1
 splits,annual,2004Q4,icea_lion_tz: non-life lines,4700516196.0,4700516196.0,0.0,1
@@ -145,6 +156,7 @@ splits,annual,2017Q4,icea_lion_tz: non-life lines,7521000000.0,7520000000.0,-100
 splits,annual,2018Q4,icea_lion_tz: non-life lines,7408000000.0,7408000000.0,0.0,1
 splits,annual,2021Q4,icea_lion_tz: non-life lines,17255000000.0,17256000000.0,1000000.0,1
 splits,annual,2022Q4,icea_lion_tz: non-life lines,18699000000.0,18699000000.0,0.0,1
+splits,annual,2023Q4,icea_lion_tz: non-life lines,25933000000.0,25933000000.0,0.0,1
 splits,annual,2024Q4,icea_lion_tz: non-life lines,31256000000.0,31256000000.0,0.0,1
 splits,annual,2025Q4,icea_lion_tz: non-life lines,34068000000.0,34067000000.0,-1000000.0,1
 splits,annual,2010Q4,igt_tz: non-life lines,347000000.0,347000000.0,0.0,1
@@ -157,6 +169,7 @@ splits,annual,2017Q4,igt_tz: non-life lines,12439000000.0,12439000000.0,0.0,1
 splits,annual,2018Q4,igt_tz: non-life lines,10280000000.0,10280000000.0,0.0,1
 splits,annual,2021Q4,igt_tz: non-life lines,6884000000.0,6884000000.0,0.0,1
 splits,annual,2022Q4,igt_tz: non-life lines,2433000000.0,2433000000.0,0.0,1
+splits,annual,2023Q4,igt_tz: non-life lines,2660000000.0,2660000000.0,0.0,1
 splits,annual,2024Q4,igt_tz: non-life lines,0.0,0.0,0.0,1
 splits,annual,2025Q4,igt_tz: non-life lines,0.0,0.0,0.0,1
 splits,annual,2004Q4,jubilee_allianz_tz: non-life lines,7955305855.0,7955305855.0,0.0,1
@@ -175,9 +188,11 @@ splits,annual,2017Q4,jubilee_allianz_tz: non-life lines,80869000000.0,8086900000
 splits,annual,2018Q4,jubilee_allianz_tz: non-life lines,90680000000.0,90681000000.0,1000000.0,1
 splits,annual,2021Q4,jubilee_allianz_tz: non-life lines,93495000000.0,93495000000.0,0.0,1
 splits,annual,2022Q4,jubilee_allianz_tz: non-life lines,71542000000.0,71541000000.0,-1000000.0,1
+splits,annual,2023Q4,jubilee_allianz_tz: non-life lines,83994000000.0,83994000000.0,0.0,1
 splits,annual,2024Q4,jubilee_allianz_tz: non-life lines,84311000000.0,84311000000.0,0.0,1
 splits,annual,2025Q4,jubilee_allianz_tz: non-life lines,110048000000.0,110048000000.0,0.0,1
 splits,annual,2022Q4,jubilee_health_tz: non-life lines,31702000000.0,31702000000.0,0.0,1
+splits,annual,2023Q4,jubilee_health_tz: non-life lines,32189000000.0,32189000000.0,0.0,1
 splits,annual,2024Q4,jubilee_health_tz: non-life lines,41366000000.0,41366000000.0,0.0,1
 splits,annual,2025Q4,jubilee_health_tz: non-life lines,48175000000.0,48175000000.0,0.0,1
 splits,annual,2004Q4,jubilee_life_tz: life lines,122913590.0,122913590.0,0.0,1
@@ -196,6 +211,7 @@ splits,annual,2017Q4,jubilee_life_tz: life lines,6194000000.0,6194000000.0,0.0,1
 splits,annual,2018Q4,jubilee_life_tz: life lines,7434000000.0,7434000000.0,0.0,1
 splits,annual,2021Q4,jubilee_life_tz: life lines,13021000000.0,13021000000.0,0.0,1
 splits,annual,2022Q4,jubilee_life_tz: life lines,14286000000.0,14285000000.0,-1000000.0,1
+splits,annual,2023Q4,jubilee_life_tz: life lines,22827000000.0,22827000000.0,0.0,1
 splits,annual,2024Q4,jubilee_life_tz: life lines,37149000000.0,37149000000.0,0.0,1
 splits,annual,2025Q4,jubilee_life_tz: life lines,57581000000.0,57581000000.0,0.0,1
 splits,annual,2010Q4,maxinsure_tz: non-life lines,784000000.0,785000000.0,1000000.0,1
@@ -208,6 +224,7 @@ splits,annual,2017Q4,maxinsure_tz: non-life lines,12089000000.0,12091000000.0,20
 splits,annual,2018Q4,maxinsure_tz: non-life lines,10605000000.0,10604000000.0,-1000000.0,1
 splits,annual,2021Q4,maxinsure_tz: non-life lines,3263000000.0,3263000000.0,0.0,1
 splits,annual,2022Q4,maxinsure_tz: non-life lines,7190000000.0,7190000000.0,0.0,1
+splits,annual,2023Q4,maxinsure_tz: non-life lines,10241000000.0,10241000000.0,0.0,1
 splits,annual,2024Q4,maxinsure_tz: non-life lines,9442000000.0,9441000000.0,-1000000.0,1
 splits,annual,2025Q4,maxinsure_tz: non-life lines,9560000000.0,9559000000.0,-1000000.0,1
 splits,annual,2016Q4,mayfair_tz: non-life lines,8722000000.0,8723000000.0,1000000.0,1
@@ -215,6 +232,7 @@ splits,annual,2017Q4,mayfair_tz: non-life lines,14303000000.0,14303000000.0,0.0,
 splits,annual,2018Q4,mayfair_tz: non-life lines,19434000000.0,19434000000.0,0.0,1
 splits,annual,2021Q4,mayfair_tz: non-life lines,27081000000.0,27081000000.0,0.0,1
 splits,annual,2022Q4,mayfair_tz: non-life lines,33468000000.0,33467000000.0,-1000000.0,1
+splits,annual,2023Q4,mayfair_tz: non-life lines,42829000000.0,42829000000.0,0.0,1
 splits,annual,2024Q4,mayfair_tz: non-life lines,47610000000.0,47609000000.0,-1000000.0,1
 splits,annual,2025Q4,mayfair_tz: non-life lines,45707000000.0,45707000000.0,0.0,1
 splits,annual,2009Q4,meticulous_tz: non-life lines,8012000000.0,8012000000.0,0.0,1
@@ -228,6 +246,7 @@ splits,annual,2017Q4,meticulous_tz: non-life lines,7817000000.0,7817000000.0,0.0
 splits,annual,2018Q4,meticulous_tz: non-life lines,13263000000.0,13264000000.0,1000000.0,1
 splits,annual,2021Q4,meticulous_tz: non-life lines,28922000000.0,28922000000.0,0.0,1
 splits,annual,2022Q4,meticulous_tz: non-life lines,25525000000.0,25525000000.0,0.0,1
+splits,annual,2023Q4,meticulous_tz: non-life lines,28506000000.0,28506000000.0,0.0,1
 splits,annual,2024Q4,meticulous_tz: non-life lines,25953000000.0,25954000000.0,1000000.0,1
 splits,annual,2025Q4,meticulous_tz: non-life lines,30023000000.0,30022000000.0,-1000000.0,1
 splits,annual,2013Q4,metropolitan_life_tz: life lines,241000000.0,241000000.0,0.0,1
@@ -237,6 +256,7 @@ splits,annual,2017Q4,metropolitan_life_tz: life lines,1017000000.0,1017000000.0,
 splits,annual,2018Q4,metropolitan_life_tz: life lines,2584000000.0,2584000000.0,0.0,1
 splits,annual,2021Q4,metropolitan_life_tz: life lines,10483000000.0,10484000000.0,1000000.0,1
 splits,annual,2022Q4,metropolitan_life_tz: life lines,11542000000.0,11542000000.0,0.0,1
+splits,annual,2023Q4,metropolitan_life_tz: life lines,12758000000.0,12757000000.0,-1000000.0,1
 splits,annual,2024Q4,metropolitan_life_tz: life lines,18010000000.0,18010000000.0,0.0,1
 splits,annual,2025Q4,metropolitan_life_tz: life lines,25892000000.0,25892000000.0,0.0,1
 splits,annual,2006Q4,mgen_tz: non-life lines,9608000.0,9608000.0,0.0,1
@@ -253,6 +273,7 @@ splits,annual,2017Q4,mgen_tz: non-life lines,9063000000.0,9063000000.0,0.0,1
 splits,annual,2018Q4,mgen_tz: non-life lines,5863000000.0,5863000000.0,0.0,1
 splits,annual,2021Q4,mgen_tz: non-life lines,4137000000.0,4138000000.0,1000000.0,1
 splits,annual,2022Q4,mgen_tz: non-life lines,5406000000.0,5406000000.0,0.0,1
+splits,annual,2023Q4,mgen_tz: non-life lines,6434000000.0,6435000000.0,1000000.0,1
 splits,annual,2024Q4,mgen_tz: non-life lines,6434000000.0,6434000000.0,0.0,1
 splits,annual,2025Q4,mgen_tz: non-life lines,4372000000.0,4372000000.0,0.0,1
 splits,annual,2009Q4,milembe_tz: non-life lines,115000000.0,115000000.0,0.0,1
@@ -266,6 +287,7 @@ splits,annual,2017Q4,milembe_tz: non-life lines,2388000000.0,2388000000.0,0.0,1
 splits,annual,2018Q4,milembe_tz: non-life lines,2277000000.0,2278000000.0,1000000.0,1
 splits,annual,2021Q4,milembe_tz: non-life lines,4053000000.0,4053000000.0,0.0,1
 splits,annual,2022Q4,milembe_tz: non-life lines,5425000000.0,5424000000.0,-1000000.0,1
+splits,annual,2023Q4,milembe_tz: non-life lines,6942000000.0,6942000000.0,0.0,1
 splits,annual,2024Q4,milembe_tz: non-life lines,7931000000.0,7931000000.0,0.0,1
 splits,annual,2025Q4,milembe_tz: non-life lines,9023000000.0,9022000000.0,-1000000.0,1
 splits,annual,2007Q4,mo_tz: non-life lines,817700000.0,817700000.0,0.0,1
@@ -281,6 +303,7 @@ splits,annual,2017Q4,mo_tz: non-life lines,5962000000.0,5962000000.0,0.0,1
 splits,annual,2018Q4,mo_tz: non-life lines,7978000000.0,7978000000.0,0.0,1
 splits,annual,2021Q4,mo_tz: non-life lines,20633000000.0,20633000000.0,0.0,1
 splits,annual,2022Q4,mo_tz: non-life lines,24241000000.0,24242000000.0,1000000.0,1
+splits,annual,2023Q4,mo_tz: non-life lines,29372000000.0,29371000000.0,-1000000.0,1
 splits,annual,2024Q4,mo_tz: non-life lines,32745000000.0,32745000000.0,0.0,1
 splits,annual,2025Q4,mo_tz: non-life lines,35388000000.0,35390000000.0,2000000.0,1
 splits,annual,2004Q4,mua_tz: non-life lines,10676391959.0,10676391959.0,0.0,1
@@ -299,6 +322,7 @@ splits,annual,2017Q4,mua_tz: non-life lines,21508000000.0,21507000000.0,-1000000
 splits,annual,2018Q4,mua_tz: non-life lines,25739000000.0,25739000000.0,0.0,1
 splits,annual,2021Q4,mua_tz: non-life lines,36194000000.0,36195000000.0,1000000.0,1
 splits,annual,2022Q4,mua_tz: non-life lines,42057000000.0,42057000000.0,0.0,1
+splits,annual,2023Q4,mua_tz: non-life lines,41081000000.0,41081000000.0,0.0,1
 splits,annual,2024Q4,mua_tz: non-life lines,49021000000.0,49020000000.0,-1000000.0,1
 splits,annual,2025Q4,mua_tz: non-life lines,53294000000.0,53295000000.0,1000000.0,1
 splits,annual,2012Q4,mwananchi_tz: non-life lines,1306000000.0,1306000000.0,0.0,1
@@ -313,6 +337,7 @@ splits,annual,2017Q4,newtan_tz: non-life lines,27930000000.0,27929000000.0,-1000
 splits,annual,2018Q4,newtan_tz: non-life lines,21741000000.0,21743000000.0,2000000.0,1
 splits,annual,2021Q4,newtan_tz: non-life lines,16016000000.0,16016000000.0,0.0,1
 splits,annual,2022Q4,newtan_tz: non-life lines,16530000000.0,16530000000.0,0.0,1
+splits,annual,2023Q4,newtan_tz: non-life lines,18740000000.0,18740000000.0,0.0,1
 splits,annual,2024Q4,newtan_tz: non-life lines,20595000000.0,20596000000.0,1000000.0,1
 splits,annual,2025Q4,newtan_tz: non-life lines,27720000000.0,27721000000.0,1000000.0,1
 splits,annual,2004Q4,nic_general_tz: non-life lines,11995713646.0,11995713646.0,0.0,1
@@ -331,6 +356,7 @@ splits,annual,2017Q4,nic_general_tz: non-life lines,43513000000.0,43513000000.0,
 splits,annual,2018Q4,nic_general_tz: non-life lines,45125000000.0,45127000000.0,2000000.0,1
 splits,annual,2021Q4,nic_general_tz: non-life lines,70203000000.0,70204000000.0,1000000.0,1
 splits,annual,2022Q4,nic_general_tz: non-life lines,139980000000.0,139978000000.0,-2000000.0,1
+splits,annual,2023Q4,nic_general_tz: non-life lines,74606000000.0,74606000000.0,0.0,1
 splits,annual,2024Q4,nic_general_tz: non-life lines,120663000000.0,120663000000.0,0.0,1
 splits,annual,2025Q4,nic_general_tz: non-life lines,117142000000.0,117142000000.0,0.0,1
 splits,annual,2004Q4,nic_life_tz: life lines,6443221752.0,6443221752.0,0.0,1
@@ -349,6 +375,7 @@ splits,annual,2017Q4,nic_life_tz: life lines,15505000000.0,15505000000.0,0.0,1
 splits,annual,2018Q4,nic_life_tz: life lines,11276000000.0,11276000000.0,0.0,1
 splits,annual,2021Q4,nic_life_tz: life lines,10993000000.0,10994000000.0,1000000.0,1
 splits,annual,2022Q4,nic_life_tz: life lines,19135000000.0,19134000000.0,-1000000.0,1
+splits,annual,2023Q4,nic_life_tz: life lines,11773000000.0,11773000000.0,0.0,1
 splits,annual,2024Q4,nic_life_tz: life lines,14780000000.0,14780000000.0,0.0,1
 splits,annual,2025Q4,nic_life_tz: life lines,24969000000.0,24969000000.0,0.0,1
 splits,annual,2006Q4,prosperity_tz: non-life lines,617099000.0,617099000.0,0.0,1
@@ -372,6 +399,7 @@ splits,annual,2017Q4,reliance_tz: non-life lines,18920000000.0,18920000000.0,0.0
 splits,annual,2018Q4,reliance_tz: non-life lines,19914000000.0,19914000000.0,0.0,1
 splits,annual,2021Q4,reliance_tz: non-life lines,34588000000.0,34588000000.0,0.0,1
 splits,annual,2022Q4,reliance_tz: non-life lines,40664000000.0,40664000000.0,0.0,1
+splits,annual,2023Q4,reliance_tz: non-life lines,44774000000.0,44774000000.0,0.0,1
 splits,annual,2024Q4,reliance_tz: non-life lines,50677000000.0,50676000000.0,-1000000.0,1
 splits,annual,2025Q4,reliance_tz: non-life lines,55486000000.0,55486000000.0,0.0,1
 splits,annual,2012Q4,resolution_tz: non-life lines,203000000.0,203000000.0,0.0,1
@@ -382,6 +410,7 @@ splits,annual,2017Q4,resolution_tz: non-life lines,13079000000.0,13079300000.0,3
 splits,annual,2018Q4,resolution_tz: non-life lines,13411000000.0,13412000000.0,1000000.0,1
 splits,annual,2021Q4,resolution_tz: non-life lines,3796000000.0,3796000000.0,0.0,1
 splits,annual,2022Q4,resolution_tz: non-life lines,0.0,0.0,0.0,1
+splits,annual,2023Q4,resolution_tz: non-life lines,821000000.0,820000000.0,-1000000.0,1
 splits,annual,2024Q4,resolution_tz: non-life lines,6882000000.0,6883000000.0,1000000.0,1
 splits,annual,2025Q4,resolution_tz: non-life lines,7084000000.0,7084000000.0,0.0,1
 splits,annual,2004Q4,sanlam_general_tz: non-life lines,1317986779.0,1317986779.0,0.0,1
@@ -400,6 +429,7 @@ splits,annual,2017Q4,sanlam_general_tz: non-life lines,20213000000.0,20214000000
 splits,annual,2018Q4,sanlam_general_tz: non-life lines,17910000000.0,17911000000.0,1000000.0,1
 splits,annual,2021Q4,sanlam_general_tz: non-life lines,27506000000.0,27507000000.0,1000000.0,1
 splits,annual,2022Q4,sanlam_general_tz: non-life lines,34297000000.0,34297000000.0,0.0,1
+splits,annual,2023Q4,sanlam_general_tz: non-life lines,38697000000.0,38697000000.0,0.0,1
 splits,annual,2024Q4,sanlam_general_tz: non-life lines,42180000000.0,42181000000.0,1000000.0,1
 splits,annual,2025Q4,sanlam_general_tz: non-life lines,42180000000.0,42181000000.0,1000000.0,1
 splits,annual,2005Q4,sanlam_life_tz: life lines,44257431.0,44257431.0,0.0,1
@@ -417,6 +447,7 @@ splits,annual,2017Q4,sanlam_life_tz: life lines,48413000000.0,48412000000.0,-100
 splits,annual,2018Q4,sanlam_life_tz: life lines,70802000000.0,70802000000.0,0.0,1
 splits,annual,2021Q4,sanlam_life_tz: life lines,110066000000.0,110065000000.0,-1000000.0,1
 splits,annual,2022Q4,sanlam_life_tz: life lines,163114000000.0,163114000000.0,0.0,1
+splits,annual,2023Q4,sanlam_life_tz: life lines,177183000000.0,177183000000.0,0.0,1
 splits,annual,2024Q4,sanlam_life_tz: life lines,202569000000.0,202569000000.0,0.0,1
 splits,annual,2025Q4,sanlam_life_tz: life lines,210172000000.0,210172000000.0,0.0,1
 splits,annual,2010Q4,star_general_tz: non-life lines,1187000000.0,1186000000.0,-1000000.0,1
@@ -443,6 +474,7 @@ splits,annual,2017Q4,strategis_tz: non-life lines,38992000000.0,38992000000.0,0.
 splits,annual,2018Q4,strategis_tz: non-life lines,42554000000.0,42553000000.0,-1000000.0,1
 splits,annual,2021Q4,strategis_tz: non-life lines,82967000000.0,82967000000.0,0.0,1
 splits,annual,2022Q4,strategis_tz: non-life lines,93325000000.0,93325000000.0,0.0,1
+splits,annual,2023Q4,strategis_tz: non-life lines,109211000000.0,109211000000.0,0.0,1
 splits,annual,2024Q4,strategis_tz: non-life lines,127046000000.0,127046000000.0,0.0,1
 splits,annual,2025Q4,strategis_tz: non-life lines,152207000000.0,152205000000.0,-2000000.0,1
 splits,annual,2025Q4,suma_jkt_life_tz: life lines,275000000.0,276000000.0,1000000.0,1
@@ -462,6 +494,7 @@ splits,annual,2017Q4,tanzindia_tz: non-life lines,14307000000.0,14305000000.0,-2
 splits,annual,2018Q4,tanzindia_tz: non-life lines,12651000000.0,12651000000.0,0.0,1
 splits,annual,2021Q4,tanzindia_tz: non-life lines,13060000000.0,13059000000.0,-1000000.0,1
 splits,annual,2022Q4,tanzindia_tz: non-life lines,16583000000.0,16584000000.0,1000000.0,1
+splits,annual,2023Q4,tanzindia_tz: non-life lines,19262000000.0,19263000000.0,1000000.0,1
 splits,annual,2024Q4,tanzindia_tz: non-life lines,21152000000.0,21151000000.0,-1000000.0,1
 splits,annual,2025Q4,tanzindia_tz: non-life lines,21476000000.0,21476000000.0,0.0,1
 splits,annual,2004Q4,zic_life_tz: life lines,111622550.0,111622550.0,0.0,1
@@ -489,6 +522,7 @@ splits,annual,2017Q4,zic_tz: non-life lines,19778000000.0,19778000000.0,0.0,1
 splits,annual,2018Q4,zic_tz: non-life lines,21187000000.0,21188000000.0,1000000.0,1
 splits,annual,2021Q4,zic_tz: non-life lines,20325000000.0,20325000000.0,0.0,1
 splits,annual,2022Q4,zic_tz: non-life lines,34910000000.0,34909000000.0,-1000000.0,1
+splits,annual,2023Q4,zic_tz: non-life lines,38609000000.0,38609000000.0,0.0,1
 splits,annual,2024Q4,zic_tz: non-life lines,59097000000.0,59097000000.0,0.0,1
 splits,annual,2025Q4,zic_tz: non-life lines,149686000000.0,149687000000.0,1000000.0,1
 cross_table,tz_gen_gwp vs tz_gen_is,2003Q4 annual,nl_total gross_premium,61598169612.0,61598169612.0,0.0,1

@@ -1,0 +1,10 @@
+[Taken from the printed text of Table 3B: its header repeats the words that end other tables]
+Life gross premium by class
+                                             Individual Life          Group Life          2023 Total          2022 Total
+Alliance Life                                          1,578              36,037              37,615              33,761
+Bumaco Life                                               93                 444                 537                 327
+Jubilee Life                                          11,552              11,275              22,827              14,286
+Metropolitan Life                                      7,879               4,878              12,758              11,542
+NIC Life                                               6,189               5,584              11,773              19,135
+Sanlam Life                                           16,740             160,443             177,183             163,114
+Total                                                 44,031             218,661             262,693             242,165

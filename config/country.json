@@ -42,7 +42,7 @@
   ],
   "coverage": [
     "By insurer: general and life gross premium by class 2004-2013, 2015-2018 and 2021-2025; totals for 2003, 2019 and 2020; general net premium 2011-2013 and 2015-2022; income statements 2004-2013, 2015-2018 and 2021-2025.",
-    "Checks: 571 of 581 table totals agree with TIRA's printed totals within 1%; every insurer's classes add up to its printed total (492 of 492); 384 of 389 income statements match the same insurer's premium in size; 487 of 504 premium figures agree within 2% with the prior-year column of the next report. The exceptions are explained in the README."
+    "Checks: 583 of 593 table totals agree with TIRA's printed totals within 1%; every insurer's classes add up to its printed total (526 of 526); 413 of 418 income statements match the same insurer's premium in size; 551 of 569 premium figures agree within 2% with the prior-year column of the next report. The exceptions are explained in the README."
   ],
   "skip_generic_pdf": true,
   "source_label": "TIRA's published annual market reports"

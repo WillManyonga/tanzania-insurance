@@ -74,8 +74,8 @@ data/raw/annual_report/2022/TZA_2022_annual_report.pdf,2022,,140-141,Table 3C (s
 data/raw/annual_report/2022/TZA_2022_annual_report.pdf,2022,,152,Table 4B (scrambled text),tz_life_gwp,pdf_layout:insurer_rows,35
 data/raw/annual_report/2022/TZA_2022_annual_report.pdf,2022,,137-139,Table 3B (scrambled text),tz_life_is,pdf_layout:insurer_cols,56
 data/raw/annual_report/2022/TZA_2022_annual_report.pdf,2022,,144-151,Table 4A (scrambled text),tz_gen_is,pdf_layout:insurer_cols,270
-data/raw/annual_report/2023/TZA_2023_annual_report.pdf,2023,,157,Table 3A (IFRS 17 year),tz_gen_gwp,pdf_layout:insurer_rows,0
-data/raw/annual_report/2023/TZA_2023_annual_report.pdf,2023,,159,Table 3B,tz_life_gwp,pdf_layout:insurer_rows,0
+data/raw/annual_report/2023/TZA_2023_annual_report.pdf,2023,,157,Table 3A (IFRS 17 year),tz_gen_gwp,pdf_layout:insurer_rows,283
+data/raw/annual_report/2023/TZA_2023_annual_report.pdf,2023,,159,Table 3B,tz_life_gwp,pdf_layout:insurer_rows,28
 data/raw/annual_report/2023/TZA_2023_annual_report.pdf,2023,,160-167,Table 4A (IFRS 17),tz_gen_is,pdf_layout:insurer_cols,196
 data/raw/annual_report/2023/TZA_2023_annual_report.pdf,2023,,168-170,Table 4B (IFRS 17),tz_life_is,pdf_layout:insurer_cols,49
 data/raw/annual_report/2024/TZA_2024_annual_report.pdf,2024,,176-179,Appendix 3A: classes down; insurers across,tz_gen_gwp,pdf_layout:class_rows,418
