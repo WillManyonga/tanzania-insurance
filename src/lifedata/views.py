@@ -156,14 +156,14 @@ def main():
                                         "Local currency units (already multiplied out); US$ at annual average rates",
                                         "claims / net written premium on individual, group and credit life",
                                         "; ".join(f"{k} = {v[0]}" for k, v in STANDARD_LINES.items())]})
-        notes.to_excel(xw, "README", index=False)
-        comp.to_excel(xw, "annual_by_company", index=False)
-        mkt.to_excel(xw, "market_by_line", index=False)
+        notes.to_excel(xw, sheet_name="README", index=False)
+        comp.to_excel(xw, sheet_name="annual_by_company", index=False)
+        mkt.to_excel(xw, sheet_name="market_by_line", index=False)
         if not qw.empty:
-            qw.to_excel(xw, "quarterly_by_company", index=False)
+            qw.to_excel(xw, sheet_name="quarterly_by_company", index=False)
         names = pd.read_csv(os.path.join(REF, "companies.csv"))
-        names.to_excel(xw, "companies", index=False)
-        pd.read_csv(os.path.join(REF, "corporate_events.csv")).to_excel(xw, "corporate_events", index=False)
+        names.to_excel(xw, sheet_name="companies", index=False)
+        pd.read_csv(os.path.join(REF, "corporate_events.csv")).to_excel(xw, sheet_name="corporate_events", index=False)
     print(f"standard rows {len(std)}; company-years {comp[['company_id', 'year']].drop_duplicates().shape[0] if not comp.empty else 0}")
     return 0
 

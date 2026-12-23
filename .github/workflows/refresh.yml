@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   refresh:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # pinned: another pdftotext version lays tables out differently
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
@@ -40,7 +40,7 @@ jobs:
         run: PYTHONPATH=src python -m pytest -q tests
 
       - name: Commit refreshed data
-        if: always() && steps.build.outcome != 'cancelled'
+        if: success()  # never commit a half-finished build
         run: |
           git config user.name "life-data-refresh-bot"
           git config user.email "actions@users.noreply.github.com"
