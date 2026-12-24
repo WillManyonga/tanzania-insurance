@@ -15,3 +15,4 @@ python -m lifedata.validate
 python -m lifedata.dashboard
 python -m lifedata.explorer
 python tools/country_profile.py
+python tools/register.py

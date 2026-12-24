@@ -1,0 +1,22 @@
+iso3,segment,pattern,entity
+TZA,,^heritage|^the heritage,Heritage Insurance Company Tanzania
+TZA,,^phoenix|^pheonix|^mua,MUA Insurance Tanzania (formerly Phoenix)
+TZA,,national insurance corp,NIC Insurance (general business)
+TZA,life,^african life,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life)
+TZA,,^prosperity,Prosperity Life (health and general)
+TZA,,century|^newtan|^uap,Newtan Insurance (formerly UAP and Century)
+TZA,,^strategis,Strategis Insurance Tanzania
+TZA,,^(real|royal|britam),Britam Insurance Tanzania (formerly Real and Royal)
+TZA,non_life,^(niko|imperial|sanlam (allianz )?general),Sanlam General Insurance Tanzania (formerly Niko and Imperial)
+TZA,,^(golden crescent|mo assurance),MO Assurance (formerly Golden Crescent)
+TZA,non_life,^(momentum|metropolitan|meticulous),Meticulous General Insurance (formerly Metropolitan and Momentum)
+TZA,,^(aar|assemble),Assemble Insurance Tanzania (formerly AAR)
+TZA,,^(lion of|icea),ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania)
+TZA,,jubilee health,Jubilee Health Insurance Tanzania
+TZA,,^(the )?jubilee (insurance|allianz),Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025)
+TZA,,^zic takaful,ZIC Takaful
+TZA,reinsurers,tanzania (national )?reinsurance,Tanzania Reinsurance
+TZA,bancassurance,^akiba,Akiba Commercial Bank
+TZA,bancassurance,^access,Access Bank
+TZA,bancassurance,azania,Azania Bank
+TZA,bancassurance,bank of africa,Bank of Africa

@@ -31,7 +31,7 @@ section[hidden],nav.tabs button[hidden],label[hidden]{display:none}.wide{grid-co
 .hl td{font-weight:600;background:var(--surface-2)}.good{color:var(--good-ink)}.bad{color:var(--bad-ink)}
 ul.notes{margin:6px 0 0;padding-left:18px;color:var(--text-secondary);font-size:12px}
 details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin-top:8px}
-.bar.pf label:not(:has(#ctry)),.bar.pf:not(:has(#ctry)),.bar.pf + #pflag{display:none}#tab-country a{color:var(--series-1)}
+.bar.pf label:not(:has(#ctry)),.bar.pf:not(:has(#ctry)),.bar.pf + #pflag{display:none}#tab-country a,#tab-register a{color:var(--series-1)}#tab-register .txt td,#tab-register .txt th{text-align:left}#tab-register .dots td:not(:first-child),#tab-register .dots th:not(:first-child){text-align:center}#tab-register .rgscroll{max-height:560px;overflow:auto}#tab-register .rgscroll thead th{position:sticky;top:0;background:var(--surface-1)}#tab-register .wrap td{white-space:normal;vertical-align:top}#tab-register .wrap td:first-child{white-space:nowrap}#tab-register .mut{color:var(--text-muted)}
 </style>
 </head>
 <body>
@@ -42,6 +42,7 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin
 <nav class="tabs" role="tablist" id="tabs">
   <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
   <button role="tab" data-tab="country" aria-selected="false">Country profile</button>
+  <button role="tab" data-tab="register" aria-selected="false">Registered companies</button>
   <button role="tab" data-tab="lines" aria-selected="false">Business lines</button>
   <button role="tab" data-tab="share" aria-selected="false">Market share</button>
   <button role="tab" data-tab="profile" aria-selected="false">Insurer profile</button>
@@ -65,6 +66,8 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin
 </div>
 
 <section id="tab-country" hidden></section>
+
+<section id="tab-register" hidden></section>
 
 <section id="tab-overview">
 <div class="tiles" id="tiles"></div>
@@ -113,6 +116,7 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin
 <div class="tip" id="tip"></div>
 </div>
 <script src="profile.js"></script>
+<script src="register.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

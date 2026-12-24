@@ -170,7 +170,7 @@ function notes() {
   $("nCov").innerHTML = `<ul class="notes"><li>Source: <a href="${esc(D.regulator_url)}">${esc(D.regulator)}</a>. Years ${AN()[0]} to ${AN().at(-1)}. Segments: ${D.segments.map(s => D.segment_labels[s]).join(", ")}.</li>` +
     [...D.coverage, ...D.notes].map(n => `<li>${esc(n)}</li>`).join("") + `<li>Data built ${D.built}. Source files, extraction and checks are in the country's GitHub repository.</li></ul>`;
 }
-const DRAW = { overview, country, lines, share, profile, income, notes };
+const DRAW = { overview, country, register, lines, share, profile, income, notes };
 
 // ---------- controls ----------
 function setup() {
@@ -187,7 +187,7 @@ function setup() {
   document.querySelectorAll(".pname").forEach(e => e.textContent = plabel(per())); document.querySelectorAll(".rname").forEach(e => e.textContent = RN[$("rat").value]);
 }
 function go(t) { tab = t; document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === t)); document.querySelectorAll("section[id^=tab-]").forEach(s => s.hidden = s.id !== "tab-" + t) }
-function render() { setup(); document.querySelector("#tabs + .bar").classList.toggle("pf", tab === "country"); DRAW[tab]() }
+function render() { setup(); document.querySelector("#tabs + .bar").classList.toggle("pf", ["country", "register"].includes(tab)); DRAW[tab]() }
 fetch("data/explorer.json").then(r => r.json()).then(d => {
   D = d; ROOT = document.querySelector(".viz-root");
   for (const [g, c, p, l, m, v] of d.rows) V.set(key(d.segments[g], d.companies[c], d.periods[p], d.lines[l], d.measures[m]), v);
