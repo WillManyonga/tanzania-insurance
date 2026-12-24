@@ -1,6 +1,6 @@
 # Tanzania: insurance market profile, 2025
 
-Built from TIRA's published annual market reports. Every other year, with the same tables, is on the explorer's **Country profile** page: 
+Built from TIRA's published annual market reports. Every other year, with the same tables, is on the explorer's **Country profile** page: https://claude.ai/artifact/8K9jGNQdx4yUvCgVbtmJiW
 
 ## Main indicators
 

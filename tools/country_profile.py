@@ -311,7 +311,7 @@ def main():
     link = ""
     for l in open(os.path.join(ROOT, "README.md"), encoding="utf-8"):
         if "claude.ai/" in l and not link:
-            link = "https://claude.ai/" + l.split("claude.ai/")[1].split()[0].rstrip(").,>*")
+            link = "https://claude.ai/" + l.split("claude.ai/")[1].split()[0].split(")")[0].rstrip(".,>*")
     rows, index = [], []
     for code, cfg, d, fx, lab in load():
         P = build(code, cfg, d, fx, lab)
