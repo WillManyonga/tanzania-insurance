@@ -44,7 +44,7 @@ jobs:
         run: |
           git config user.name "life-data-refresh-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/raw data/processed validation site/data config/sources.csv config/fx_usd.csv
+          git add COUNTRY_PROFILE.md data/raw data/processed validation site/data config/sources.csv config/fx_usd.csv
           if git diff --cached --quiet; then
             echo "No changes"
           else

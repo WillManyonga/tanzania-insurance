@@ -1,0 +1,930 @@
+country,year,segment,row_type,name,basis,currency,local_m,usd_m,lcu_per_usd,market_share
+Tanzania,2003,Non-life,total,Total,gross_premium,TZS,61598.1696,59.3192,1038.41900659603,
+Tanzania,2003,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,12750.2137,12.2785,1038.41900659603,0.20699
+Tanzania,2003,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,11286.2258,10.8687,1038.41900659603,0.183223
+Tanzania,2003,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,8741.9353,8.4185,1038.41900659603,0.141919
+Tanzania,2003,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,7044.4956,6.7839,1038.41900659603,0.114362
+Tanzania,2003,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,5814.6479,5.5995,1038.41900659603,0.094396
+Tanzania,2003,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,4856.0314,4.6764,1038.41900659603,0.078834
+Tanzania,2003,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,3899.3041,3.755,1038.41900659603,0.063302
+Tanzania,2003,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,3708.478,3.5713,1038.41900659603,0.060204
+Tanzania,2003,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,1878.4267,1.8089,1038.41900659603,0.030495
+Tanzania,2003,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,1182.2588,1.1385,1038.41900659603,0.019193
+Tanzania,2003,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,390.9026,0.3764,1038.41900659603,0.006346
+Tanzania,2003,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,45.2498,0.0436,1038.41900659603,0.000735
+Tanzania,2003,Life,total,Total,gross_premium,TZS,7841.9458,7.5518,1038.41900659603,
+Tanzania,2003,Life,insurer,NIC Insurance (life business),gross_premium,TZS,7221.0115,6.9539,1038.41900659603,0.920819
+Tanzania,2003,Life,insurer,Alliance Life Assurance,gross_premium,TZS,481.6436,0.4638,1038.41900659603,0.061419
+Tanzania,2003,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,80.9655,0.078,1038.41900659603,0.010325
+Tanzania,2003,Life,insurer,Zanzibar Insurance Corporation (life business),gross_premium,TZS,58.3252,0.0562,1038.41900659603,0.007438
+Tanzania,2004,Non-life,class,Motor,gross_premium,TZS,26855.1817,24.6528,1089.33477148982,
+Tanzania,2004,Non-life,class,Other non-life,gross_premium,TZS,20444.1611,18.7676,1089.33477148982,
+Tanzania,2004,Non-life,class,Fire and property,gross_premium,TZS,13110.2163,12.0351,1089.33477148982,
+Tanzania,2004,Non-life,class,Aviation,gross_premium,TZS,5513.1993,5.0611,1089.33477148982,
+Tanzania,2004,Non-life,class,Engineering,gross_premium,TZS,4650.6959,4.2693,1089.33477148982,
+Tanzania,2004,Non-life,class,Marine,gross_premium,TZS,3907.5138,3.5871,1089.33477148982,
+Tanzania,2004,Non-life,total,Total,gross_premium,TZS,74480.968,68.3729,1089.33477148982,
+Tanzania,2004,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,13515.3783,12.407,1089.33477148982,0.181461
+Tanzania,2004,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,11995.7136,11.012,1089.33477148982,0.161057
+Tanzania,2004,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,10676.392,9.8008,1089.33477148982,0.143344
+Tanzania,2004,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,8064.8459,7.4035,1089.33477148982,0.108281
+Tanzania,2004,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,7955.3059,7.3029,1089.33477148982,0.10681
+Tanzania,2004,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,4700.5162,4.315,1089.33477148982,0.06311
+Tanzania,2004,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,4669.9605,4.287,1089.33477148982,0.0627
+Tanzania,2004,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,4273.7276,3.9232,1089.33477148982,0.05738
+Tanzania,2004,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,2918.0448,2.6787,1089.33477148982,0.039178
+Tanzania,2004,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,2906.3013,2.668,1089.33477148982,0.039021
+Tanzania,2004,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,1486.7952,1.3649,1089.33477148982,0.019962
+Tanzania,2004,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,1317.9868,1.2099,1089.33477148982,0.017696
+Tanzania,2004,Life,class,Other life,gross_premium,TZS,6167.3109,5.6615,1089.33477148982,
+Tanzania,2004,Life,class,Pensions and deposit administration,gross_premium,TZS,1013.1882,0.9301,1089.33477148982,
+Tanzania,2004,Life,class,Annuities,gross_premium,TZS,111.6226,0.1025,1089.33477148982,
+Tanzania,2004,Life,total,Total,gross_premium,TZS,7292.1217,6.6941,1089.33477148982,
+Tanzania,2004,Life,insurer,NIC Insurance (life business),gross_premium,TZS,6443.2218,5.9148,1089.33477148982,0.883587
+Tanzania,2004,Life,insurer,Alliance Life Assurance,gross_premium,TZS,614.3638,0.564,1089.33477148982,0.08425
+Tanzania,2004,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,122.9136,0.1128,1089.33477148982,0.016856
+Tanzania,2004,Life,insurer,Zanzibar Insurance Corporation (life business),gross_premium,TZS,111.6226,0.1025,1089.33477148982,0.015307
+Tanzania,2005,Non-life,class,Motor,gross_premium,TZS,33166.4692,29.3786,1128.93417916192,
+Tanzania,2005,Non-life,class,Other non-life,gross_premium,TZS,25099.2114,22.2327,1128.93417916192,
+Tanzania,2005,Non-life,class,Fire and property,gross_premium,TZS,17733.9578,15.7086,1128.93417916192,
+Tanzania,2005,Non-life,class,Engineering,gross_premium,TZS,5909.29,5.2344,1128.93417916192,
+Tanzania,2005,Non-life,class,Marine,gross_premium,TZS,4557.1168,4.0367,1128.93417916192,
+Tanzania,2005,Non-life,class,Aviation,gross_premium,TZS,4504.1953,3.9898,1128.93417916192,
+Tanzania,2005,Non-life,total,Total,gross_premium,TZS,90970.2405,80.5806,1128.93417916192,
+Tanzania,2005,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,16636.3783,14.7364,1128.93417916192,0.182877
+Tanzania,2005,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,12014.4962,10.6423,1128.93417916192,0.132071
+Tanzania,2005,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,11839.188,10.487,1128.93417916192,0.130144
+Tanzania,2005,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,10864.0322,9.6233,1128.93417916192,0.119424
+Tanzania,2005,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,9976.0165,8.8367,1128.93417916192,0.109662
+Tanzania,2005,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,5853.0373,5.1846,1128.93417916192,0.06434
+Tanzania,2005,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,5372.56,4.759,1128.93417916192,0.059058
+Tanzania,2005,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,5361.1436,4.7489,1128.93417916192,0.058933
+Tanzania,2005,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,5023.888,4.4501,1128.93417916192,0.055226
+Tanzania,2005,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,3664.4496,3.2459,1128.93417916192,0.040282
+Tanzania,2005,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,2737.0889,2.4245,1128.93417916192,0.030088
+Tanzania,2005,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,1627.962,1.442,1128.93417916192,0.017896
+Tanzania,2005,Life,class,Other life,gross_premium,TZS,7247.5967,6.4199,1128.93417916192,
+Tanzania,2005,Life,class,Pensions and deposit administration,gross_premium,TZS,1736.0027,1.5377,1128.93417916192,
+Tanzania,2005,Life,class,Annuities,gross_premium,TZS,179.4996,0.159,1128.93417916192,
+Tanzania,2005,Life,total,Total,gross_premium,TZS,9163.099,8.1166,1128.93417916192,
+Tanzania,2005,Life,insurer,NIC Insurance (life business),gross_premium,TZS,7854.4759,6.9574,1128.93417916192,0.857186
+Tanzania,2005,Life,insurer,Alliance Life Assurance,gross_premium,TZS,760.4573,0.6736,1128.93417916192,0.082991
+Tanzania,2005,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,324.4088,0.2874,1128.93417916192,0.035404
+Tanzania,2005,Life,insurer,Zanzibar Insurance Corporation (life business),gross_premium,TZS,179.4996,0.159,1128.93417916192,0.019589
+Tanzania,2005,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,44.2574,0.0392,1128.93417916192,0.00483
+Tanzania,2006,Non-life,class,Motor,gross_premium,TZS,39348.093,31.4307,1251.89997292515,
+Tanzania,2006,Non-life,class,Other non-life,gross_premium,TZS,24930.118,19.9138,1251.89997292515,
+Tanzania,2006,Non-life,class,Fire and property,gross_premium,TZS,23417.328,18.7054,1251.89997292515,
+Tanzania,2006,Non-life,class,Aviation,gross_premium,TZS,6574.807,5.2519,1251.89997292515,
+Tanzania,2006,Non-life,class,Marine,gross_premium,TZS,6121.772,4.89,1251.89997292515,
+Tanzania,2006,Non-life,class,Engineering,gross_premium,TZS,4875.54,3.8945,1251.89997292515,
+Tanzania,2006,Non-life,total,Total,gross_premium,TZS,105267.659,84.0863,1251.89997292515,
+Tanzania,2006,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,22670.534,18.1089,1251.89997292515,0.215361
+Tanzania,2006,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,13031.982,10.4098,1251.89997292515,0.123799
+Tanzania,2006,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,12422.197,9.9227,1251.89997292515,0.118006
+Tanzania,2006,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,11016.907,8.8001,1251.89997292515,0.104656
+Tanzania,2006,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,10363.276,8.278,1251.89997292515,0.098447
+Tanzania,2006,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,6519.107,5.2074,1251.89997292515,0.061929
+Tanzania,2006,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,5894.575,4.7085,1251.89997292515,0.055996
+Tanzania,2006,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,5249.108,4.1929,1251.89997292515,0.049864
+Tanzania,2006,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,5098.279,4.0724,1251.89997292515,0.048432
+Tanzania,2006,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,4893.312,3.9087,1251.89997292515,0.046484
+Tanzania,2006,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,3902.169,3.117,1251.89997292515,0.037069
+Tanzania,2006,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,3579.506,2.8593,1251.89997292515,0.034004
+Tanzania,2006,Non-life,insurer,Prosperity Life (health and general),gross_premium,TZS,617.099,0.4929,1251.89997292515,0.005862
+Tanzania,2006,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,9.608,0.0077,1251.89997292515,9.1e-05
+Tanzania,2006,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,0.0,0.0,1251.89997292515,0.0
+Tanzania,2006,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,0.0,0.0,1251.89997292515,0.0
+Tanzania,2006,Life,class,Other life,gross_premium,TZS,9035.845,7.2177,1251.89997292515,
+Tanzania,2006,Life,class,Annuities,gross_premium,TZS,751.571,0.6003,1251.89997292515,
+Tanzania,2006,Life,class,Pensions and deposit administration,gross_premium,TZS,226.608,0.181,1251.89997292515,
+Tanzania,2006,Life,total,Total,gross_premium,TZS,10014.024,7.9991,1251.89997292515,
+Tanzania,2006,Life,insurer,NIC Insurance (life business),gross_premium,TZS,7313.257,5.8417,1251.89997292515,0.730302
+Tanzania,2006,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,1169.101,0.9339,1251.89997292515,0.116746
+Tanzania,2006,Life,insurer,Alliance Life Assurance,gross_premium,TZS,1022.798,0.817,1251.89997292515,0.102137
+Tanzania,2006,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,349.175,0.2789,1251.89997292515,0.034869
+Tanzania,2006,Life,insurer,Zanzibar Insurance Corporation (life business),gross_premium,TZS,159.693,0.1276,1251.89997292515,0.015947
+Tanzania,2007,Non-life,class,Motor,gross_premium,TZS,48375.0,38.8543,1245.03546404782,
+Tanzania,2007,Non-life,class,Other non-life,gross_premium,TZS,36148.9,29.0344,1245.03546404782,
+Tanzania,2007,Non-life,class,Fire and property,gross_premium,TZS,29183.3,23.4397,1245.03546404782,
+Tanzania,2007,Non-life,class,Marine,gross_premium,TZS,7869.4,6.3206,1245.03546404782,
+Tanzania,2007,Non-life,class,Engineering,gross_premium,TZS,7455.9,5.9885,1245.03546404782,
+Tanzania,2007,Non-life,class,Aviation,gross_premium,TZS,6858.1,5.5084,1245.03546404782,
+Tanzania,2007,Non-life,total,Total,gross_premium,TZS,135890.7,109.146,1245.03546404782,
+Tanzania,2007,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,28131.9,22.5953,1245.03546404782,0.207019
+Tanzania,2007,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,15654.7,12.5737,1245.03546404782,0.115201
+Tanzania,2007,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,13833.4,11.1108,1245.03546404782,0.101798
+Tanzania,2007,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,12610.8,10.1289,1245.03546404782,0.092801
+Tanzania,2007,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,11900.3,9.5582,1245.03546404782,0.087573
+Tanzania,2007,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,7781.2,6.2498,1245.03546404782,0.057261
+Tanzania,2007,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,7575.5,6.0846,1245.03546404782,0.055747
+Tanzania,2007,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,7162.7,5.753,1245.03546404782,0.052709
+Tanzania,2007,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,6999.3,5.6218,1245.03546404782,0.051507
+Tanzania,2007,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,6863.2,5.5125,1245.03546404782,0.050505
+Tanzania,2007,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,6566.6,5.2742,1245.03546404782,0.048323
+Tanzania,2007,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,5329.0,4.2802,1245.03546404782,0.039215
+Tanzania,2007,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,2162.9,1.7372,1245.03546404782,0.015916
+Tanzania,2007,Non-life,insurer,Prosperity Life (health and general),gross_premium,TZS,1379.2,1.1078,1245.03546404782,0.010149
+Tanzania,2007,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,1122.3,0.9014,1245.03546404782,0.008259
+Tanzania,2007,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,817.7,0.6568,1245.03546404782,0.006017
+Tanzania,2007,Life,class,Other life,gross_premium,TZS,10682.0,8.5797,1245.03546404782,
+Tanzania,2007,Life,class,Pensions and deposit administration,gross_premium,TZS,5716.0,4.591,1245.03546404782,
+Tanzania,2007,Life,class,Annuities,gross_premium,TZS,1751.0,1.4064,1245.03546404782,
+Tanzania,2007,Life,total,Total,gross_premium,TZS,18149.0,14.5771,1245.03546404782,
+Tanzania,2007,Life,insurer,NIC Insurance (life business),gross_premium,TZS,11831.0,9.5025,1245.03546404782,0.651882
+Tanzania,2007,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,3729.6,2.9956,1245.03546404782,0.205499
+Tanzania,2007,Life,insurer,Alliance Life Assurance,gross_premium,TZS,1900.6,1.5265,1245.03546404782,0.104722
+Tanzania,2007,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,443.1,0.3559,1245.03546404782,0.024415
+Tanzania,2007,Life,insurer,Zanzibar Insurance Corporation (life business),gross_premium,TZS,244.7,0.1965,1245.03546404782,0.013483
+Tanzania,2008,Non-life,class,Motor,gross_premium,TZS,60176.7,50.3019,1196.31070921046,
+Tanzania,2008,Non-life,class,Other non-life,gross_premium,TZS,49142.8,41.0786,1196.31070921046,
+Tanzania,2008,Non-life,class,Fire and property,gross_premium,TZS,30473.6,25.473,1196.31070921046,
+Tanzania,2008,Non-life,class,Engineering,gross_premium,TZS,8844.2,7.3929,1196.31070921046,
+Tanzania,2008,Non-life,class,Aviation,gross_premium,TZS,7969.0,6.6613,1196.31070921046,
+Tanzania,2008,Non-life,class,Marine,gross_premium,TZS,7891.2,6.5963,1196.31070921046,
+Tanzania,2008,Non-life,total,Total,gross_premium,TZS,164497.4,137.5039,1196.31070921046,
+Tanzania,2008,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,28969.1,24.2154,1196.31070921046,0.176107
+Tanzania,2008,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,20281.2,16.9531,1196.31070921046,0.123292
+Tanzania,2008,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,16515.0,13.8049,1196.31070921046,0.100397
+Tanzania,2008,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,13741.3,11.4864,1196.31070921046,0.083535
+Tanzania,2008,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,11758.8,9.8292,1196.31070921046,0.071483
+Tanzania,2008,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,9717.3,8.1227,1196.31070921046,0.059073
+Tanzania,2008,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,8982.3,7.5083,1196.31070921046,0.054605
+Tanzania,2008,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,8346.2,6.9766,1196.31070921046,0.050738
+Tanzania,2008,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,8324.1,6.9581,1196.31070921046,0.050603
+Tanzania,2008,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,8002.3,6.6891,1196.31070921046,0.048647
+Tanzania,2008,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,7212.1,6.0286,1196.31070921046,0.043843
+Tanzania,2008,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,7162.6,5.9872,1196.31070921046,0.043542
+Tanzania,2008,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,6961.5,5.8191,1196.31070921046,0.04232
+Tanzania,2008,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,4804.6,4.0162,1196.31070921046,0.029208
+Tanzania,2008,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,2527.1,2.1124,1196.31070921046,0.015363
+Tanzania,2008,Non-life,insurer,Prosperity Life (health and general),gross_premium,TZS,1191.7,0.9961,1196.31070921046,0.007244
+Tanzania,2008,Life,class,Other life,gross_premium,TZS,18019.0,15.0621,1196.31070921046,
+Tanzania,2008,Life,class,Pensions and deposit administration,gross_premium,TZS,7198.0,6.0168,1196.31070921046,
+Tanzania,2008,Life,class,Annuities,gross_premium,TZS,1171.0,0.9788,1196.31070921046,
+Tanzania,2008,Life,total,Total,gross_premium,TZS,26388.0,22.0578,1196.31070921046,
+Tanzania,2008,Life,insurer,NIC Insurance (life business),gross_premium,TZS,13496.5,11.2818,1196.31070921046,0.511464
+Tanzania,2008,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,7960.6,6.6543,1196.31070921046,0.301675
+Tanzania,2008,Life,insurer,Alliance Life Assurance,gross_premium,TZS,4067.4,3.4,1196.31070921046,0.154138
+Tanzania,2008,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,666.2,0.5569,1196.31070921046,0.025246
+Tanzania,2008,Life,insurer,Zanzibar Insurance Corporation (life business),gross_premium,TZS,197.2,0.1648,1196.31070921046,0.007473
+Tanzania,2009,Non-life,class,Motor,gross_premium,TZS,75635.0,57.2857,1320.31206074041,
+Tanzania,2009,Non-life,class,Fire and property,gross_premium,TZS,41851.0,31.6978,1320.31206074041,
+Tanzania,2009,Non-life,class,Personal accident,gross_premium,TZS,30326.0,22.9688,1320.31206074041,
+Tanzania,2009,Non-life,class,Health (general and health insurers),gross_premium,TZS,28626.0,21.6812,1320.31206074041,
+Tanzania,2009,Non-life,class,Engineering,gross_premium,TZS,11221.0,8.4987,1320.31206074041,
+Tanzania,2009,Non-life,class,Marine,gross_premium,TZS,9036.0,6.8438,1320.31206074041,
+Tanzania,2009,Non-life,class,Other non-life,gross_premium,TZS,6530.0,4.9458,1320.31206074041,
+Tanzania,2009,Non-life,class,Aviation,gross_premium,TZS,6335.0,4.7981,1320.31206074041,
+Tanzania,2009,Non-life,total,Total,gross_premium,TZS,209559.0,158.7193,1320.31206074041,
+Tanzania,2009,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,34108.0,25.8333,1320.31206074041,0.162761
+Tanzania,2009,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,23577.0,17.8571,1320.31206074041,0.112508
+Tanzania,2009,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,20002.0,15.1494,1320.31206074041,0.095448
+Tanzania,2009,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,15102.0,11.4382,1320.31206074041,0.072066
+Tanzania,2009,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,14698.0,11.1322,1320.31206074041,0.070138
+Tanzania,2009,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,12003.0,9.091,1320.31206074041,0.057277
+Tanzania,2009,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,11700.0,8.8615,1320.31206074041,0.055832
+Tanzania,2009,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,10439.0,7.9065,1320.31206074041,0.049814
+Tanzania,2009,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,9945.0,7.5323,1320.31206074041,0.047457
+Tanzania,2009,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,9315.0,7.0552,1320.31206074041,0.04445
+Tanzania,2009,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,8667.0,6.5644,1320.31206074041,0.041358
+Tanzania,2009,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,8195.0,6.2069,1320.31206074041,0.039106
+Tanzania,2009,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,8012.0,6.0683,1320.31206074041,0.038233
+Tanzania,2009,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,7222.0,5.4699,1320.31206074041,0.034463
+Tanzania,2009,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,6201.0,4.6966,1320.31206074041,0.029591
+Tanzania,2009,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,4488.0,3.3992,1320.31206074041,0.021416
+Tanzania,2009,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,4124.0,3.1235,1320.31206074041,0.019679
+Tanzania,2009,Non-life,insurer,Prosperity Life (health and general),gross_premium,TZS,1301.0,0.9854,1320.31206074041,0.006208
+Tanzania,2009,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,346.0,0.2621,1320.31206074041,0.001651
+Tanzania,2009,Non-life,insurer,Milembe Insurance,gross_premium,TZS,115.0,0.0871,1320.31206074041,0.000549
+Tanzania,2009,Life,class,Individual life,gross_premium,TZS,9255.0,7.0097,1320.31206074041,
+Tanzania,2009,Life,class,Group life,gross_premium,TZS,9111.0,6.9006,1320.31206074041,
+Tanzania,2009,Life,class,Other life,gross_premium,TZS,3312.0,2.5085,1320.31206074041,
+Tanzania,2009,Life,total,Total,gross_premium,TZS,21678.0,16.4188,1320.31206074041,
+Tanzania,2009,Life,insurer,NIC Insurance (life business),gross_premium,TZS,9376.1,7.1014,1320.31206074041,0.432517
+Tanzania,2009,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,8140.4,6.1655,1320.31206074041,0.375514
+Tanzania,2009,Life,insurer,Alliance Life Assurance,gross_premium,TZS,3272.5,2.4786,1320.31206074041,0.150959
+Tanzania,2009,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,715.7,0.5421,1320.31206074041,0.033015
+Tanzania,2009,Life,insurer,Zanzibar Insurance Corporation (life business),gross_premium,TZS,173.3,0.1313,1320.31206074041,0.007994
+Tanzania,2010,Non-life,class,Motor,gross_premium,TZS,80710.0,57.8307,1395.625,
+Tanzania,2010,Non-life,class,Fire and property,gross_premium,TZS,51777.0,37.0995,1395.625,
+Tanzania,2010,Non-life,class,Health (general and health insurers),gross_premium,TZS,45057.0,32.2845,1395.625,
+Tanzania,2010,Non-life,class,Personal accident,gross_premium,TZS,33101.0,23.7177,1395.625,
+Tanzania,2010,Non-life,class,Engineering,gross_premium,TZS,17718.0,12.6954,1395.625,
+Tanzania,2010,Non-life,class,Marine,gross_premium,TZS,11990.0,8.5911,1395.625,
+Tanzania,2010,Non-life,class,Aviation,gross_premium,TZS,8164.0,5.8497,1395.625,
+Tanzania,2010,Non-life,class,Other non-life,gross_premium,TZS,7230.0,5.1805,1395.625,
+Tanzania,2010,Non-life,total,Total,gross_premium,TZS,255746.0,183.2484,1395.625,
+Tanzania,2010,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,33507.0,24.0086,1395.625,0.131017
+Tanzania,2010,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,26714.0,19.1412,1395.625,0.104455
+Tanzania,2010,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,23830.0,17.0748,1395.625,0.093178
+Tanzania,2010,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,23387.0,16.7574,1395.625,0.091446
+Tanzania,2010,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,17017.0,12.1931,1395.625,0.066539
+Tanzania,2010,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,14607.0,10.4663,1395.625,0.057115
+Tanzania,2010,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,14225.0,10.1926,1395.625,0.055622
+Tanzania,2010,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,13391.0,9.595,1395.625,0.052361
+Tanzania,2010,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,12793.0,9.1665,1395.625,0.050022
+Tanzania,2010,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,12350.0,8.8491,1395.625,0.04829
+Tanzania,2010,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,10403.0,7.454,1395.625,0.040677
+Tanzania,2010,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,10150.0,7.2727,1395.625,0.039688
+Tanzania,2010,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,9598.0,6.8772,1395.625,0.037529
+Tanzania,2010,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,9300.0,6.6637,1395.625,0.036364
+Tanzania,2010,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,8007.0,5.7372,1395.625,0.031308
+Tanzania,2010,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,7063.0,5.0608,1395.625,0.027617
+Tanzania,2010,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,3532.0,2.5308,1395.625,0.013811
+Tanzania,2010,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,1565.0,1.1214,1395.625,0.006119
+Tanzania,2010,Non-life,insurer,First Assurance Tanzania,gross_premium,TZS,1195.0,0.8562,1395.625,0.004673
+Tanzania,2010,Non-life,insurer,Star General Insurance Tanzania,gross_premium,TZS,1187.0,0.8505,1395.625,0.004641
+Tanzania,2010,Non-life,insurer,Milembe Insurance,gross_premium,TZS,793.0,0.5682,1395.625,0.003101
+Tanzania,2010,Non-life,insurer,Maxinsure Tanzania,gross_premium,TZS,784.0,0.5618,1395.625,0.003066
+Tanzania,2010,Non-life,insurer,Insurance Group of Tanzania (IGT),gross_premium,TZS,347.0,0.2486,1395.625,0.001357
+Tanzania,2010,Non-life,insurer,Prosperity Life (health and general),gross_premium,TZS,0.0,0.0,1395.625,0.0
+Tanzania,2010,Life,class,Group life,gross_premium,TZS,17451.2,12.5042,1395.625,
+Tanzania,2010,Life,class,Individual life,gross_premium,TZS,10128.1,7.257,1395.625,
+Tanzania,2010,Life,class,Other life,gross_premium,TZS,3627.8,2.5994,1395.625,
+Tanzania,2010,Life,total,Total,gross_premium,TZS,31207.1,22.3607,1395.625,
+Tanzania,2010,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,14585.6,10.4509,1395.625,0.467381
+Tanzania,2010,Life,insurer,NIC Insurance (life business),gross_premium,TZS,11390.3,8.1614,1395.625,0.364991
+Tanzania,2010,Life,insurer,Alliance Life Assurance,gross_premium,TZS,4131.8,2.9605,1395.625,0.132399
+Tanzania,2010,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,965.2,0.6916,1395.625,0.030929
+Tanzania,2010,Life,insurer,Zanzibar Insurance Corporation (life business),gross_premium,TZS,134.3,0.0962,1395.625,0.004304
+Tanzania,2011,Non-life,class,Motor,gross_premium,TZS,96409.0,61.9025,1557.4333,
+Tanzania,2011,Non-life,class,Fire and property,gross_premium,TZS,56652.0,36.3752,1557.4333,
+Tanzania,2011,Non-life,class,Health (general and health insurers),gross_premium,TZS,55556.0,35.6715,1557.4333,
+Tanzania,2011,Non-life,class,Personal accident,gross_premium,TZS,44471.0,28.554,1557.4333,
+Tanzania,2011,Non-life,class,Engineering,gross_premium,TZS,16594.0,10.6547,1557.4333,
+Tanzania,2011,Non-life,class,Marine,gross_premium,TZS,14954.0,9.6017,1557.4333,
+Tanzania,2011,Non-life,class,Other non-life,gross_premium,TZS,13230.0,8.4947,1557.4333,
+Tanzania,2011,Non-life,class,Aviation,gross_premium,TZS,10573.0,6.7887,1557.4333,
+Tanzania,2011,Non-life,total,Total,gross_premium,TZS,308437.0,198.0419,1557.4333,
+Tanzania,2011,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,39892.0,25.6139,1557.4333,0.129336
+Tanzania,2011,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,37318.0,23.9612,1557.4333,0.120991
+Tanzania,2011,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,28184.0,18.0964,1557.4333,0.091377
+Tanzania,2011,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,25510.0,16.3795,1557.4333,0.082707
+Tanzania,2011,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,18475.0,11.8625,1557.4333,0.059899
+Tanzania,2011,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,16803.0,10.7889,1557.4333,0.054478
+Tanzania,2011,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,15167.0,9.7385,1557.4333,0.049174
+Tanzania,2011,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,14870.0,9.5478,1557.4333,0.048211
+Tanzania,2011,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,14592.0,9.3693,1557.4333,0.047309
+Tanzania,2011,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,12664.0,8.1313,1557.4333,0.041059
+Tanzania,2011,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,12381.0,7.9496,1557.4333,0.040141
+Tanzania,2011,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,11169.0,7.1714,1557.4333,0.036212
+Tanzania,2011,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,10864.0,6.9756,1557.4333,0.035223
+Tanzania,2011,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,9197.0,5.9052,1557.4333,0.029818
+Tanzania,2011,Non-life,insurer,Maxinsure Tanzania,gross_premium,TZS,9091.0,5.8372,1557.4333,0.029474
+Tanzania,2011,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,9026.0,5.7954,1557.4333,0.029264
+Tanzania,2011,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,7600.0,4.8798,1557.4333,0.02464
+Tanzania,2011,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,4063.0,2.6088,1557.4333,0.013173
+Tanzania,2011,Non-life,insurer,First Assurance Tanzania,gross_premium,TZS,3785.0,2.4303,1557.4333,0.012272
+Tanzania,2011,Non-life,insurer,Insurance Group of Tanzania (IGT),gross_premium,TZS,3275.0,2.1028,1557.4333,0.010618
+Tanzania,2011,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,1788.0,1.148,1557.4333,0.005797
+Tanzania,2011,Non-life,insurer,Star General Insurance Tanzania,gross_premium,TZS,1528.0,0.9811,1557.4333,0.004954
+Tanzania,2011,Non-life,insurer,Milembe Insurance,gross_premium,TZS,1195.0,0.7673,1557.4333,0.003874
+Tanzania,2011,Non-life,insurer,Mwananchi Insurance,gross_premium,TZS,0.0,0.0,1557.4333,0.0
+Tanzania,2011,Non-life,insurer,Resolution Insurance,gross_premium,TZS,0.0,0.0,1557.4333,0.0
+Tanzania,2011,Life,class,Group life,gross_premium,TZS,23490.2,15.0826,1557.4333,
+Tanzania,2011,Life,class,Individual life,gross_premium,TZS,11144.6,7.1557,1557.4333,
+Tanzania,2011,Life,class,Other life,gross_premium,TZS,1630.3,1.0468,1557.4333,
+Tanzania,2011,Life,total,Total,gross_premium,TZS,36265.1,23.2852,1557.4333,
+Tanzania,2011,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,17139.6,11.005,1557.4333,0.47262
+Tanzania,2011,Life,insurer,NIC Insurance (life business),gross_premium,TZS,11326.9,7.2728,1557.4333,0.312336
+Tanzania,2011,Life,insurer,Alliance Life Assurance,gross_premium,TZS,5317.5,3.4143,1557.4333,0.146629
+Tanzania,2011,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,2401.0,1.5416,1557.4333,0.066207
+Tanzania,2011,Life,insurer,Zanzibar Insurance Corporation (life business),gross_premium,TZS,80.1,0.0514,1557.4333,0.002209
+Tanzania,2012,Non-life,class,Motor,gross_premium,TZS,116820.0,74.3272,1571.6983,
+Tanzania,2012,Non-life,class,Fire and property,gross_premium,TZS,71724.0,45.6347,1571.6983,
+Tanzania,2012,Non-life,class,Health (general and health insurers),gross_premium,TZS,62890.0,40.014,1571.6983,
+Tanzania,2012,Non-life,class,Personal accident,gross_premium,TZS,42346.0,26.9428,1571.6983,
+Tanzania,2012,Non-life,class,Engineering,gross_premium,TZS,24071.0,15.3153,1571.6983,
+Tanzania,2012,Non-life,class,Marine,gross_premium,TZS,22699.0,14.4423,1571.6983,
+Tanzania,2012,Non-life,class,Other non-life,gross_premium,TZS,12363.0,7.866,1571.6983,
+Tanzania,2012,Non-life,class,Aviation,gross_premium,TZS,9975.0,6.3466,1571.6983,
+Tanzania,2012,Non-life,total,Total,gross_premium,TZS,362888.0,230.8891,1571.6983,
+Tanzania,2012,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,52140.0,33.1743,1571.6983,0.143681
+Tanzania,2012,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,38989.0,24.8069,1571.6983,0.107441
+Tanzania,2012,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,32446.0,20.6439,1571.6983,0.089411
+Tanzania,2012,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,31637.0,20.1292,1571.6983,0.087181
+Tanzania,2012,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,21673.0,13.7895,1571.6983,0.059724
+Tanzania,2012,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,20775.0,13.2182,1571.6983,0.057249
+Tanzania,2012,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,18161.0,11.555,1571.6983,0.050046
+Tanzania,2012,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,16410.0,10.4409,1571.6983,0.045221
+Tanzania,2012,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,16146.0,10.273,1571.6983,0.044493
+Tanzania,2012,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,15320.0,9.7474,1571.6983,0.042217
+Tanzania,2012,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,13365.0,8.5035,1571.6983,0.03683
+Tanzania,2012,Non-life,insurer,Maxinsure Tanzania,gross_premium,TZS,12264.0,7.803,1571.6983,0.033796
+Tanzania,2012,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,10050.0,6.3944,1571.6983,0.027694
+Tanzania,2012,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,10010.0,6.3689,1571.6983,0.027584
+Tanzania,2012,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,9746.0,6.2009,1571.6983,0.026857
+Tanzania,2012,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,9540.0,6.0699,1571.6983,0.026289
+Tanzania,2012,Non-life,insurer,First Assurance Tanzania,gross_premium,TZS,7466.0,4.7503,1571.6983,0.020574
+Tanzania,2012,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,6654.0,4.2336,1571.6983,0.018336
+Tanzania,2012,Non-life,insurer,Insurance Group of Tanzania (IGT),gross_premium,TZS,6412.0,4.0797,1571.6983,0.017669
+Tanzania,2012,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,6257.0,3.981,1571.6983,0.017242
+Tanzania,2012,Non-life,insurer,Star General Insurance Tanzania,gross_premium,TZS,2338.0,1.4876,1571.6983,0.006443
+Tanzania,2012,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,2133.0,1.3571,1571.6983,0.005878
+Tanzania,2012,Non-life,insurer,Milembe Insurance,gross_premium,TZS,1447.0,0.9207,1571.6983,0.003987
+Tanzania,2012,Non-life,insurer,Mwananchi Insurance,gross_premium,TZS,1306.0,0.8309,1571.6983,0.003599
+Tanzania,2012,Non-life,insurer,Resolution Insurance,gross_premium,TZS,203.0,0.1292,1571.6983,0.000559
+Tanzania,2012,Life,class,Group life,gross_premium,TZS,27714.9,17.6337,1571.6983,
+Tanzania,2012,Life,class,Individual life,gross_premium,TZS,14237.4,9.0586,1571.6983,
+Tanzania,2012,Life,class,Other life,gross_premium,TZS,1709.6,1.0877,1571.6983,
+Tanzania,2012,Life,total,Total,gross_premium,TZS,43661.9,27.7801,1571.6983,
+Tanzania,2012,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,22077.9,14.0472,1571.6983,0.505656
+Tanzania,2012,Life,insurer,NIC Insurance (life business),gross_premium,TZS,12510.6,7.9599,1571.6983,0.286534
+Tanzania,2012,Life,insurer,Alliance Life Assurance,gross_premium,TZS,6185.4,3.9355,1571.6983,0.141666
+Tanzania,2012,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,2888.1,1.8376,1571.6983,0.066147
+Tanzania,2012,Life,insurer,Zanzibar Insurance Corporation (life business),gross_premium,TZS,0.0,0.0,1571.6983,0.0
+Tanzania,2013,Non-life,class,Motor,gross_premium,TZS,137426.0,86.0227,1597.5558,
+Tanzania,2013,Non-life,class,Fire and property,gross_premium,TZS,82836.0,51.8517,1597.5558,
+Tanzania,2013,Non-life,class,Health (general and health insurers),gross_premium,TZS,78702.0,49.264,1597.5558,
+Tanzania,2013,Non-life,class,Personal accident,gross_premium,TZS,50727.0,31.7529,1597.5558,
+Tanzania,2013,Non-life,class,Engineering,gross_premium,TZS,24594.0,15.3948,1597.5558,
+Tanzania,2013,Non-life,class,Marine,gross_premium,TZS,22149.0,13.8643,1597.5558,
+Tanzania,2013,Non-life,class,Other non-life,gross_premium,TZS,12843.0,8.0392,1597.5558,
+Tanzania,2013,Non-life,class,Aviation,gross_premium,TZS,8397.0,5.2562,1597.5558,
+Tanzania,2013,Non-life,total,Total,gross_premium,TZS,417675.0,261.4463,1597.5558,
+Tanzania,2013,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,65095.0,40.7466,1597.5558,0.155851
+Tanzania,2013,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,45916.0,28.7414,1597.5558,0.109932
+Tanzania,2013,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,37613.0,23.5441,1597.5558,0.090053
+Tanzania,2013,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,37438.0,23.4345,1597.5558,0.089634
+Tanzania,2013,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,27620.0,17.2889,1597.5558,0.066128
+Tanzania,2013,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,21755.0,13.6177,1597.5558,0.052086
+Tanzania,2013,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,18671.0,11.6872,1597.5558,0.044702
+Tanzania,2013,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,17432.0,10.9117,1597.5558,0.041736
+Tanzania,2013,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,17110.0,10.7101,1597.5558,0.040965
+Tanzania,2013,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,14819.0,9.276,1597.5558,0.03548
+Tanzania,2013,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,13615.0,8.5224,1597.5558,0.032597
+Tanzania,2013,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,13493.0,8.446,1597.5558,0.032305
+Tanzania,2013,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,12268.0,7.6792,1597.5558,0.029372
+Tanzania,2013,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,12037.0,7.5346,1597.5558,0.028819
+Tanzania,2013,Non-life,insurer,Maxinsure Tanzania,gross_premium,TZS,10750.0,6.729,1597.5558,0.025738
+Tanzania,2013,Non-life,insurer,First Assurance Tanzania,gross_premium,TZS,10719.0,6.7096,1597.5558,0.025663
+Tanzania,2013,Non-life,insurer,Insurance Group of Tanzania (IGT),gross_premium,TZS,10001.0,6.2602,1597.5558,0.023944
+Tanzania,2013,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,9423.0,5.8984,1597.5558,0.022561
+Tanzania,2013,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,7407.0,4.6365,1597.5558,0.017734
+Tanzania,2013,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,5573.0,3.4885,1597.5558,0.013343
+Tanzania,2013,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,3238.0,2.0268,1597.5558,0.007752
+Tanzania,2013,Non-life,insurer,Resolution Insurance,gross_premium,TZS,2145.0,1.3427,1597.5558,0.005136
+Tanzania,2013,Non-life,insurer,Milembe Insurance,gross_premium,TZS,1942.0,1.2156,1597.5558,0.00465
+Tanzania,2013,Non-life,insurer,Star General Insurance Tanzania,gross_premium,TZS,1596.0,0.999,1597.5558,0.003821
+Tanzania,2013,Life,class,Group life,gross_premium,TZS,40656.0,25.4489,1597.5558,
+Tanzania,2013,Life,class,Individual life,gross_premium,TZS,15526.0,9.7186,1597.5558,
+Tanzania,2013,Life,class,Other life,gross_premium,TZS,229.0,0.1433,1597.5558,
+Tanzania,2013,Life,total,Total,gross_premium,TZS,56410.0,35.3102,1597.5558,
+Tanzania,2013,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,29962.0,18.7549,1597.5558,0.531147
+Tanzania,2013,Life,insurer,NIC Insurance (life business),gross_premium,TZS,14491.0,9.0707,1597.5558,0.256887
+Tanzania,2013,Life,insurer,Alliance Life Assurance,gross_premium,TZS,9641.0,6.0348,1597.5558,0.170909
+Tanzania,2013,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,2075.0,1.2989,1597.5558,0.036784
+Tanzania,2013,Life,insurer,Metro Life Assurance Tanzania (formerly Metropolitan Life),gross_premium,TZS,241.0,0.1509,1597.5558,0.004272
+Tanzania,2013,Life,insurer,Zanzibar Insurance Corporation (life business),gross_premium,TZS,0.0,0.0,1597.5558,0.0
+Tanzania,2014,Non-life,total,Total,gross_premium,TZS,493981.0,298.7974,1653.2308,
+Tanzania,2014,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,79679.0,48.1959,1653.2308,0.1613
+Tanzania,2014,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,51483.0,31.1408,1653.2308,0.104221
+Tanzania,2014,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,41420.0,25.054,1653.2308,0.083849
+Tanzania,2014,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,38991.0,23.5847,1653.2308,0.078932
+Tanzania,2014,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,32434.0,19.6186,1653.2308,0.065658
+Tanzania,2014,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,28282.0,17.1071,1653.2308,0.057253
+Tanzania,2014,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,22751.0,13.7615,1653.2308,0.046056
+Tanzania,2014,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,20958.0,12.677,1653.2308,0.042427
+Tanzania,2014,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,20285.0,12.2699,1653.2308,0.041064
+Tanzania,2014,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,17951.0,10.8581,1653.2308,0.036339
+Tanzania,2014,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,16653.0,10.073,1653.2308,0.033712
+Tanzania,2014,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,16066.0,9.7179,1653.2308,0.032524
+Tanzania,2014,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,15824.0,9.5716,1653.2308,0.032034
+Tanzania,2014,Non-life,insurer,First Assurance Tanzania,gross_premium,TZS,15231.0,9.2129,1653.2308,0.030833
+Tanzania,2014,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,13638.0,8.2493,1653.2308,0.027608
+Tanzania,2014,Non-life,insurer,Insurance Group of Tanzania (IGT),gross_premium,TZS,13630.0,8.2445,1653.2308,0.027592
+Tanzania,2014,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,10094.0,6.1056,1653.2308,0.020434
+Tanzania,2014,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,9621.0,5.8195,1653.2308,0.019476
+Tanzania,2014,Non-life,insurer,Maxinsure Tanzania,gross_premium,TZS,9267.0,5.6054,1653.2308,0.01876
+Tanzania,2014,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,5636.0,3.4091,1653.2308,0.011409
+Tanzania,2014,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,5433.0,3.2863,1653.2308,0.010998
+Tanzania,2014,Non-life,insurer,Star General Insurance Tanzania,gross_premium,TZS,3250.0,1.9658,1653.2308,0.006579
+Tanzania,2014,Non-life,insurer,Resolution Insurance,gross_premium,TZS,3208.0,1.9404,1653.2308,0.006494
+Tanzania,2014,Non-life,insurer,Milembe Insurance,gross_premium,TZS,1281.0,0.7748,1653.2308,0.002593
+Tanzania,2014,Non-life,insurer,GA Insurance Tanzania,gross_premium,TZS,913.0,0.5523,1653.2308,0.001848
+Tanzania,2014,Life,total,Total,gross_premium,TZS,60420.0,36.5466,1653.2308,
+Tanzania,2014,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,33045.0,19.9881,1653.2308,0.546922
+Tanzania,2014,Life,insurer,NIC Insurance (life business),gross_premium,TZS,14540.0,8.7949,1653.2308,0.240649
+Tanzania,2014,Life,insurer,Alliance Life Assurance,gross_premium,TZS,9721.0,5.88,1653.2308,0.16089
+Tanzania,2014,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,2704.0,1.6356,1653.2308,0.044753
+Tanzania,2014,Life,insurer,Metro Life Assurance Tanzania (formerly Metropolitan Life),gross_premium,TZS,409.0,0.2474,1653.2308,0.006769
+Tanzania,2015,Non-life,class,Motor,gross_premium,TZS,206358.0,103.6251,1991.3908,
+Tanzania,2015,Non-life,class,Fire and property,gross_premium,TZS,105542.0,52.9991,1991.3908,
+Tanzania,2015,Non-life,class,Health (general and health insurers),gross_premium,TZS,103216.0,51.8311,1991.3908,
+Tanzania,2015,Non-life,class,Personal accident,gross_premium,TZS,60100.0,30.1799,1991.3908,
+Tanzania,2015,Non-life,class,Other non-life,gross_premium,TZS,20208.0,10.1477,1991.3908,
+Tanzania,2015,Non-life,class,Marine,gross_premium,TZS,19800.0,9.9428,1991.3908,
+Tanzania,2015,Non-life,class,Engineering,gross_premium,TZS,18902.0,9.4919,1991.3908,
+Tanzania,2015,Non-life,class,Aviation,gross_premium,TZS,11691.0,5.8708,1991.3908,
+Tanzania,2015,Non-life,class,Oil and gas,gross_premium,TZS,4349.0,2.1839,1991.3908,
+Tanzania,2015,Non-life,total,Total,gross_premium,TZS,550168.0,276.2732,1991.3908,
+Tanzania,2015,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,81856.0,41.1049,1991.3908,0.148784
+Tanzania,2015,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,59797.0,30.0278,1991.3908,0.108689
+Tanzania,2015,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,47685.0,23.9456,1991.3908,0.086674
+Tanzania,2015,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,44810.0,22.5019,1991.3908,0.081448
+Tanzania,2015,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,34109.0,17.1282,1991.3908,0.061997
+Tanzania,2015,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,29484.0,14.8057,1991.3908,0.053591
+Tanzania,2015,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,24724.0,12.4154,1991.3908,0.044939
+Tanzania,2015,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,24684.0,12.3954,1991.3908,0.044866
+Tanzania,2015,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,24617.0,12.3617,1991.3908,0.044745
+Tanzania,2015,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,19569.0,9.8268,1991.3908,0.035569
+Tanzania,2015,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,19051.0,9.5667,1991.3908,0.034628
+Tanzania,2015,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,18426.0,9.2528,1991.3908,0.033492
+Tanzania,2015,Non-life,insurer,First Assurance Tanzania,gross_premium,TZS,17710.0,8.8933,1991.3908,0.03219
+Tanzania,2015,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,15298.0,7.6821,1991.3908,0.027806
+Tanzania,2015,Non-life,insurer,Insurance Group of Tanzania (IGT),gross_premium,TZS,14618.0,7.3406,1991.3908,0.02657
+Tanzania,2015,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,13598.0,6.8284,1991.3908,0.024716
+Tanzania,2015,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,13569.0,6.8138,1991.3908,0.024663
+Tanzania,2015,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,10437.0,5.2411,1991.3908,0.018971
+Tanzania,2015,Non-life,insurer,Maxinsure Tanzania,gross_premium,TZS,9414.0,4.7273,1991.3908,0.017111
+Tanzania,2015,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,7251.0,3.6412,1991.3908,0.01318
+Tanzania,2015,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,5669.0,2.8468,1991.3908,0.010304
+Tanzania,2015,Non-life,insurer,Star General Insurance Tanzania,gross_premium,TZS,4801.0,2.4109,1991.3908,0.008726
+Tanzania,2015,Non-life,insurer,Resolution Insurance,gross_premium,TZS,4135.0,2.0764,1991.3908,0.007516
+Tanzania,2015,Non-life,insurer,GA Insurance Tanzania,gross_premium,TZS,2845.0,1.4286,1991.3908,0.005171
+Tanzania,2015,Non-life,insurer,Milembe Insurance,gross_premium,TZS,2011.0,1.0098,1991.3908,0.003655
+Tanzania,2015,Non-life,insurer,Mayfair Insurance Tanzania,gross_premium,TZS,0.0,0.0,1991.3908,0.0
+Tanzania,2015,Life,class,Group life,gross_premium,TZS,51373.0,25.7975,1991.3908,
+Tanzania,2015,Life,class,Individual life,gross_premium,TZS,16930.0,8.5016,1991.3908,
+Tanzania,2015,Life,class,Other life,gross_premium,TZS,388.0,0.1948,1991.3908,
+Tanzania,2015,Life,total,Total,gross_premium,TZS,68691.0,34.494,1991.3908,
+Tanzania,2015,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,40179.0,20.1764,1991.3908,0.584924
+Tanzania,2015,Life,insurer,NIC Insurance (life business),gross_premium,TZS,14301.0,7.1814,1991.3908,0.208193
+Tanzania,2015,Life,insurer,Alliance Life Assurance,gross_premium,TZS,10169.0,5.1065,1991.3908,0.14804
+Tanzania,2015,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,3466.0,1.7405,1991.3908,0.050458
+Tanzania,2015,Life,insurer,Metro Life Assurance Tanzania (formerly Metropolitan Life),gross_premium,TZS,577.0,0.2897,1991.3908,0.0084
+Tanzania,2016,Non-life,class,Motor,gross_premium,TZS,200885.0,92.2724,2177.0867,
+Tanzania,2016,Non-life,class,Health (general and health insurers),gross_premium,TZS,119396.0,54.8421,2177.0867,
+Tanzania,2016,Non-life,class,Fire and property,gross_premium,TZS,110885.0,50.9327,2177.0867,
+Tanzania,2016,Non-life,class,Personal accident,gross_premium,TZS,54893.0,25.214,2177.0867,
+Tanzania,2016,Non-life,class,Engineering,gross_premium,TZS,34422.0,15.811,2177.0867,
+Tanzania,2016,Non-life,class,Marine,gross_premium,TZS,21939.0,10.0772,2177.0867,
+Tanzania,2016,Non-life,class,Other non-life,gross_premium,TZS,19571.0,8.9895,2177.0867,
+Tanzania,2016,Non-life,class,Aviation,gross_premium,TZS,15426.0,7.0856,2177.0867,
+Tanzania,2016,Non-life,class,Oil and gas,gross_premium,TZS,8381.0,3.8496,2177.0867,
+Tanzania,2016,Non-life,total,Total,gross_premium,TZS,585798.0,269.0743,2177.0867,
+Tanzania,2016,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,89660.0,41.1835,2177.0867,0.153056
+Tanzania,2016,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,61613.0,28.3007,2177.0867,0.105178
+Tanzania,2016,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,48648.0,22.3455,2177.0867,0.083046
+Tanzania,2016,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,48205.0,22.142,2177.0867,0.082289
+Tanzania,2016,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,31359.0,14.4041,2177.0867,0.053532
+Tanzania,2016,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,30037.0,13.7969,2177.0867,0.051275
+Tanzania,2016,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,27818.0,12.7776,2177.0867,0.047487
+Tanzania,2016,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,25379.0,11.6573,2177.0867,0.043324
+Tanzania,2016,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,24215.0,11.1227,2177.0867,0.041337
+Tanzania,2016,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,22035.0,10.1213,2177.0867,0.037615
+Tanzania,2016,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,20401.0,9.3708,2177.0867,0.034826
+Tanzania,2016,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,18711.0,8.5945,2177.0867,0.031941
+Tanzania,2016,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,17618.0,8.0925,2177.0867,0.030075
+Tanzania,2016,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,16742.0,7.6901,2177.0867,0.02858
+Tanzania,2016,Non-life,insurer,Insurance Group of Tanzania (IGT),gross_premium,TZS,13222.0,6.0733,2177.0867,0.022571
+Tanzania,2016,Non-life,insurer,Maxinsure Tanzania,gross_premium,TZS,12476.0,5.7306,2177.0867,0.021297
+Tanzania,2016,Non-life,insurer,First Assurance Tanzania,gross_premium,TZS,10952.0,5.0306,2177.0867,0.018696
+Tanzania,2016,Non-life,insurer,Resolution Insurance,gross_premium,TZS,10614.0,4.8753,2177.0867,0.018119
+Tanzania,2016,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,10261.0,4.7132,2177.0867,0.017516
+Tanzania,2016,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,9805.0,4.5037,2177.0867,0.016738
+Tanzania,2016,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,8939.0,4.1059,2177.0867,0.01526
+Tanzania,2016,Non-life,insurer,Mayfair Insurance Tanzania,gross_premium,TZS,8722.0,4.0063,2177.0867,0.014889
+Tanzania,2016,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,7550.0,3.4679,2177.0867,0.012888
+Tanzania,2016,Non-life,insurer,GA Insurance Tanzania,gross_premium,TZS,4724.0,2.1699,2177.0867,0.008064
+Tanzania,2016,Non-life,insurer,Star General Insurance Tanzania,gross_premium,TZS,4158.0,1.9099,2177.0867,0.007098
+Tanzania,2016,Non-life,insurer,Milembe Insurance,gross_premium,TZS,1933.0,0.8879,2177.0867,0.0033
+Tanzania,2016,Life,class,Group life,gross_premium,TZS,56655.0,26.0233,2177.0867,
+Tanzania,2016,Life,class,Individual life,gross_premium,TZS,17118.0,7.8628,2177.0867,
+Tanzania,2016,Life,class,Other life,gross_premium,TZS,477.0,0.2191,2177.0867,
+Tanzania,2016,Life,total,Total,gross_premium,TZS,74249.0,34.1048,2177.0867,
+Tanzania,2016,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,46043.0,21.1489,2177.0867,0.620116
+Tanzania,2016,Life,insurer,NIC Insurance (life business),gross_premium,TZS,12991.0,5.9671,2177.0867,0.174965
+Tanzania,2016,Life,insurer,Alliance Life Assurance,gross_premium,TZS,9143.0,4.1996,2177.0867,0.12314
+Tanzania,2016,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,5088.0,2.3371,2177.0867,0.068526
+Tanzania,2016,Life,insurer,Metro Life Assurance Tanzania (formerly Metropolitan Life),gross_premium,TZS,984.0,0.452,2177.0867,0.013253
+Tanzania,2017,Non-life,class,Motor,gross_premium,TZS,189898.0,85.1997,2228.8567,
+Tanzania,2017,Non-life,class,Health (general and health insurers),gross_premium,TZS,130307.0,58.4636,2228.8567,
+Tanzania,2017,Non-life,class,Fire and property,gross_premium,TZS,106565.0,47.8115,2228.8567,
+Tanzania,2017,Non-life,class,Personal accident,gross_premium,TZS,42847.0,19.2238,2228.8567,
+Tanzania,2017,Non-life,class,Other non-life,gross_premium,TZS,25506.0,11.4435,2228.8567,
+Tanzania,2017,Non-life,class,Engineering,gross_premium,TZS,24985.0,11.2098,2228.8567,
+Tanzania,2017,Non-life,class,Marine,gross_premium,TZS,22570.0,10.1263,2228.8567,
+Tanzania,2017,Non-life,class,Aviation,gross_premium,TZS,9395.0,4.2152,2228.8567,
+Tanzania,2017,Non-life,class,Oil and gas,gross_premium,TZS,4224.0,1.8951,2228.8567,
+Tanzania,2017,Non-life,total,Total,gross_premium,TZS,556298.0,249.5889,2228.8567,
+Tanzania,2017,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,80869.0,36.2827,2228.8567,0.14537
+Tanzania,2017,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,57185.0,25.6567,2228.8567,0.102796
+Tanzania,2017,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,46149.0,20.7052,2228.8567,0.082957
+Tanzania,2017,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,43513.0,19.5226,2228.8567,0.078219
+Tanzania,2017,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,38992.0,17.4942,2228.8567,0.070092
+Tanzania,2017,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,35780.0,16.0531,2228.8567,0.064318
+Tanzania,2017,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,27930.0,12.5311,2228.8567,0.050207
+Tanzania,2017,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,22548.0,10.1164,2228.8567,0.040532
+Tanzania,2017,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,21508.0,9.6498,2228.8567,0.038663
+Tanzania,2017,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,20213.0,9.0688,2228.8567,0.036335
+Tanzania,2017,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,19778.0,8.8736,2228.8567,0.035553
+Tanzania,2017,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,18920.0,8.4887,2228.8567,0.034011
+Tanzania,2017,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,14307.0,6.419,2228.8567,0.025718
+Tanzania,2017,Non-life,insurer,Mayfair Insurance Tanzania,gross_premium,TZS,14303.0,6.4172,2228.8567,0.025711
+Tanzania,2017,Non-life,insurer,Resolution Insurance,gross_premium,TZS,13079.0,5.868,2228.8567,0.023511
+Tanzania,2017,Non-life,insurer,Insurance Group of Tanzania (IGT),gross_premium,TZS,12439.0,5.5809,2228.8567,0.02236
+Tanzania,2017,Non-life,insurer,Maxinsure Tanzania,gross_premium,TZS,12089.0,5.4239,2228.8567,0.021731
+Tanzania,2017,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,11359.0,5.0963,2228.8567,0.020419
+Tanzania,2017,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,9063.0,4.0662,2228.8567,0.016292
+Tanzania,2017,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,7817.0,3.5072,2228.8567,0.014052
+Tanzania,2017,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,7521.0,3.3744,2228.8567,0.01352
+Tanzania,2017,Non-life,insurer,GA Insurance Tanzania,gross_premium,TZS,6036.0,2.7081,2228.8567,0.01085
+Tanzania,2017,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,5962.0,2.6749,2228.8567,0.010717
+Tanzania,2017,Non-life,insurer,First Assurance Tanzania,gross_premium,TZS,4356.0,1.9544,2228.8567,0.00783
+Tanzania,2017,Non-life,insurer,Milembe Insurance,gross_premium,TZS,2388.0,1.0714,2228.8567,0.004293
+Tanzania,2017,Non-life,insurer,Star General Insurance Tanzania,gross_premium,TZS,2193.0,0.9839,2228.8567,0.003942
+Tanzania,2017,Life,class,Group life,gross_premium,TZS,59953.0,26.8985,2228.8567,
+Tanzania,2017,Life,class,Individual life,gross_premium,TZS,20572.0,9.2298,2228.8567,
+Tanzania,2017,Life,class,Other life,gross_premium,TZS,318.0,0.1427,2228.8567,
+Tanzania,2017,Life,total,Total,gross_premium,TZS,80843.0,36.2711,2228.8567,
+Tanzania,2017,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,48413.0,21.721,2228.8567,0.598852
+Tanzania,2017,Life,insurer,NIC Insurance (life business),gross_premium,TZS,15505.0,6.9565,2228.8567,0.191791
+Tanzania,2017,Life,insurer,Alliance Life Assurance,gross_premium,TZS,9715.0,4.3587,2228.8567,0.120171
+Tanzania,2017,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,6194.0,2.779,2228.8567,0.076618
+Tanzania,2017,Life,insurer,Metro Life Assurance Tanzania (formerly Metropolitan Life),gross_premium,TZS,1017.0,0.4563,2228.8567,0.01258
+Tanzania,2018,Non-life,class,Motor,gross_premium,TZS,203151.0,89.7397,2263.7817,
+Tanzania,2018,Non-life,class,Health (general and health insurers),gross_premium,TZS,127850.0,56.4763,2263.7817,
+Tanzania,2018,Non-life,class,Fire and property,gross_premium,TZS,114095.0,50.4002,2263.7817,
+Tanzania,2018,Non-life,class,Personal accident,gross_premium,TZS,45019.0,19.8866,2263.7817,
+Tanzania,2018,Non-life,class,Engineering,gross_premium,TZS,26190.0,11.5691,2263.7817,
+Tanzania,2018,Non-life,class,Other non-life,gross_premium,TZS,23658.0,10.4507,2263.7817,
+Tanzania,2018,Non-life,class,Marine,gross_premium,TZS,22860.0,10.0981,2263.7817,
+Tanzania,2018,Non-life,class,Aviation,gross_premium,TZS,15850.0,7.0016,2263.7817,
+Tanzania,2018,Non-life,class,Oil and gas,gross_premium,TZS,8958.0,3.9571,2263.7817,
+Tanzania,2018,Non-life,total,Total,gross_premium,TZS,587631.0,259.5794,2263.7817,
+Tanzania,2018,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,90680.0,40.0569,2263.7817,0.154315
+Tanzania,2018,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,63032.0,27.8437,2263.7817,0.107265
+Tanzania,2018,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,45125.0,19.9335,2263.7817,0.076791
+Tanzania,2018,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,43522.0,19.2254,2263.7817,0.074063
+Tanzania,2018,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,43041.0,19.0129,2263.7817,0.073245
+Tanzania,2018,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,42554.0,18.7977,2263.7817,0.072416
+Tanzania,2018,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,25739.0,11.3699,2263.7817,0.043801
+Tanzania,2018,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,24105.0,10.6481,2263.7817,0.041021
+Tanzania,2018,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,21741.0,9.6038,2263.7817,0.036998
+Tanzania,2018,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,21187.0,9.3591,2263.7817,0.036055
+Tanzania,2018,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,19914.0,8.7968,2263.7817,0.033889
+Tanzania,2018,Non-life,insurer,Mayfair Insurance Tanzania,gross_premium,TZS,19434.0,8.5848,2263.7817,0.033072
+Tanzania,2018,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,17910.0,7.9115,2263.7817,0.030478
+Tanzania,2018,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,14024.0,6.1949,2263.7817,0.023865
+Tanzania,2018,Non-life,insurer,Resolution Insurance,gross_premium,TZS,13411.0,5.9242,2263.7817,0.022822
+Tanzania,2018,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,13263.0,5.8588,2263.7817,0.02257
+Tanzania,2018,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,12651.0,5.5884,2263.7817,0.021529
+Tanzania,2018,Non-life,insurer,Maxinsure Tanzania,gross_premium,TZS,10605.0,4.6846,2263.7817,0.018047
+Tanzania,2018,Non-life,insurer,Insurance Group of Tanzania (IGT),gross_premium,TZS,10280.0,4.5411,2263.7817,0.017494
+Tanzania,2018,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,7978.0,3.5242,2263.7817,0.013577
+Tanzania,2018,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,7408.0,3.2724,2263.7817,0.012607
+Tanzania,2018,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,5863.0,2.5899,2263.7817,0.009977
+Tanzania,2018,Non-life,insurer,GA Insurance Tanzania,gross_premium,TZS,5296.0,2.3394,2263.7817,0.009012
+Tanzania,2018,Non-life,insurer,First Assurance Tanzania,gross_premium,TZS,5080.0,2.244,2263.7817,0.008645
+Tanzania,2018,Non-life,insurer,Milembe Insurance,gross_premium,TZS,2277.0,1.0058,2263.7817,0.003875
+Tanzania,2018,Non-life,insurer,Star General Insurance Tanzania,gross_premium,TZS,1508.0,0.6661,2263.7817,0.002566
+Tanzania,2018,Life,class,Group life,gross_premium,TZS,83069.0,36.6948,2263.7817,
+Tanzania,2018,Life,class,Individual life,gross_premium,TZS,20845.0,9.208,2263.7817,
+Tanzania,2018,Life,class,Other life,gross_premium,TZS,358.0,0.1581,2263.7817,
+Tanzania,2018,Life,total,Total,gross_premium,TZS,104272.0,46.061,2263.7817,
+Tanzania,2018,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,70802.0,31.276,2263.7817,0.679013
+Tanzania,2018,Life,insurer,Alliance Life Assurance,gross_premium,TZS,12176.0,5.3786,2263.7817,0.116772
+Tanzania,2018,Life,insurer,NIC Insurance (life business),gross_premium,TZS,11276.0,4.981,2263.7817,0.10814
+Tanzania,2018,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,7434.0,3.2839,2263.7817,0.071294
+Tanzania,2018,Life,insurer,Metro Life Assurance Tanzania (formerly Metropolitan Life),gross_premium,TZS,2584.0,1.1415,2263.7817,0.024781
+Tanzania,2019,Non-life,class,Motor,gross_premium,TZS,223627.0,97.7302,2288.2067,
+Tanzania,2019,Non-life,class,Fire and property,gross_premium,TZS,143457.0,62.6941,2288.2067,
+Tanzania,2019,Non-life,class,Health (general and health insurers),gross_premium,TZS,128596.0,56.1995,2288.2067,
+Tanzania,2019,Non-life,class,Engineering,gross_premium,TZS,54701.0,23.9056,2288.2067,
+Tanzania,2019,Non-life,class,Personal accident,gross_premium,TZS,52233.0,22.827,2288.2067,
+Tanzania,2019,Non-life,class,Marine,gross_premium,TZS,31684.0,13.8467,2288.2067,
+Tanzania,2019,Non-life,class,Aviation,gross_premium,TZS,28917.0,12.6374,2288.2067,
+Tanzania,2019,Non-life,class,Other non-life,gross_premium,TZS,27130.0,11.8564,2288.2067,
+Tanzania,2019,Non-life,class,Oil and gas,gross_premium,TZS,4549.0,1.988,2288.2067,
+Tanzania,2019,Non-life,total,Total,gross_premium,TZS,694894.0,303.685,2288.2067,
+Tanzania,2019,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,94299.0,41.2109,2288.2067,0.135703
+Tanzania,2019,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,91635.0,40.0466,2288.2067,0.131869
+Tanzania,2019,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,71445.0,31.2231,2288.2067,0.102814
+Tanzania,2019,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,55230.0,24.1368,2288.2067,0.07948
+Tanzania,2019,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,54959.0,24.0184,2288.2067,0.07909
+Tanzania,2019,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,43106.0,18.8383,2288.2067,0.062032
+Tanzania,2019,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,31369.0,13.709,2288.2067,0.045142
+Tanzania,2019,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,29091.0,12.7134,2288.2067,0.041864
+Tanzania,2019,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,23322.0,10.1923,2288.2067,0.033562
+Tanzania,2019,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,23152.0,10.118,2288.2067,0.033317
+Tanzania,2019,Non-life,insurer,Mayfair Insurance Tanzania,gross_premium,TZS,22160.0,9.6844,2288.2067,0.03189
+Tanzania,2019,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,21650.0,9.4616,2288.2067,0.031156
+Tanzania,2019,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,16663.0,7.2821,2288.2067,0.023979
+Tanzania,2019,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,15062.0,6.5824,2288.2067,0.021675
+Tanzania,2019,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,14673.0,6.4124,2288.2067,0.021115
+Tanzania,2019,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,13876.0,6.0641,2288.2067,0.019969
+Tanzania,2019,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,12846.0,5.614,2288.2067,0.018486
+Tanzania,2019,Non-life,insurer,Insurance Group of Tanzania (IGT),gross_premium,TZS,12258.0,5.357,2288.2067,0.01764
+Tanzania,2019,Non-life,insurer,Resolution Insurance,gross_premium,TZS,9563.0,4.1793,2288.2067,0.013762
+Tanzania,2019,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,9006.0,3.9358,2288.2067,0.01296
+Tanzania,2019,Non-life,insurer,GA Insurance Tanzania,gross_premium,TZS,7104.0,3.1046,2288.2067,0.010223
+Tanzania,2019,Non-life,insurer,Maxinsure Tanzania,gross_premium,TZS,7040.0,3.0766,2288.2067,0.010131
+Tanzania,2019,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,4958.0,2.1668,2288.2067,0.007135
+Tanzania,2019,Non-life,insurer,First Assurance Tanzania,gross_premium,TZS,4798.0,2.0968,2288.2067,0.006905
+Tanzania,2019,Non-life,insurer,Milembe Insurance,gross_premium,TZS,2864.0,1.2516,2288.2067,0.004121
+Tanzania,2019,Non-life,insurer,Beema Star Insurance,gross_premium,TZS,2764.0,1.2079,2288.2067,0.003978
+Tanzania,2019,Life,class,Group life,gross_premium,TZS,96312.0,42.0906,2288.2067,
+Tanzania,2019,Life,class,Individual life,gross_premium,TZS,21354.0,9.3322,2288.2067,
+Tanzania,2019,Life,class,Other life,gross_premium,TZS,1941.0,0.8483,2288.2067,
+Tanzania,2019,Life,total,Total,gross_premium,TZS,119606.0,52.2706,2288.2067,
+Tanzania,2019,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,80997.0,35.3976,2288.2067,0.677198
+Tanzania,2019,Life,insurer,Alliance Life Assurance,gross_premium,TZS,15055.0,6.5794,2288.2067,0.125872
+Tanzania,2019,Life,insurer,NIC Insurance (life business),gross_premium,TZS,11413.0,4.9877,2288.2067,0.095422
+Tanzania,2019,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,10037.0,4.3864,2288.2067,0.083917
+Tanzania,2019,Life,insurer,Metro Life Assurance Tanzania (formerly Metropolitan Life),gross_premium,TZS,2103.0,0.9191,2288.2067,0.017583
+Tanzania,2019,Life,insurer,Bumaco Life Assurance,gross_premium,TZS,1.0,0.0004,2288.2067,8e-06
+Tanzania,2020,Non-life,class,Motor,gross_premium,TZS,227817.0,99.3036,2294.1462,
+Tanzania,2020,Non-life,class,Fire and property,gross_premium,TZS,156750.0,68.3261,2294.1462,
+Tanzania,2020,Non-life,class,Health (general and health insurers),gross_premium,TZS,135426.0,59.0311,2294.1462,
+Tanzania,2020,Non-life,class,Personal accident,gross_premium,TZS,55320.0,24.1135,2294.1462,
+Tanzania,2020,Non-life,class,Marine,gross_premium,TZS,31886.0,13.8989,2294.1462,
+Tanzania,2020,Non-life,class,Other non-life,gross_premium,TZS,28941.0,12.6152,2294.1462,
+Tanzania,2020,Non-life,class,Aviation,gross_premium,TZS,28623.0,12.4765,2294.1462,
+Tanzania,2020,Non-life,class,Engineering,gross_premium,TZS,21885.0,9.5395,2294.1462,
+Tanzania,2020,Non-life,class,Oil and gas,gross_premium,TZS,3306.0,1.4411,2294.1462,
+Tanzania,2020,Non-life,total,Total,gross_premium,TZS,688643.0,300.174,2294.1462,
+Tanzania,2020,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,96025.0,41.8565,2294.1462,0.139441
+Tanzania,2020,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,72891.0,31.7726,2294.1462,0.105847
+Tanzania,2020,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,65507.0,28.554,2294.1462,0.095125
+Tanzania,2020,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,64435.0,28.0867,2294.1462,0.093568
+Tanzania,2020,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,54173.0,23.6136,2294.1462,0.078666
+Tanzania,2020,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,39928.0,17.4043,2294.1462,0.057981
+Tanzania,2020,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,35272.0,15.3748,2294.1462,0.05122
+Tanzania,2020,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,34083.0,14.8565,2294.1462,0.049493
+Tanzania,2020,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,30647.0,13.3588,2294.1462,0.044503
+Tanzania,2020,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,27048.0,11.79,2294.1462,0.039277
+Tanzania,2020,Non-life,insurer,Mayfair Insurance Tanzania,gross_premium,TZS,22225.0,9.6877,2294.1462,0.032274
+Tanzania,2020,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,19023.0,8.292,2294.1462,0.027624
+Tanzania,2020,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,18229.0,7.9459,2294.1462,0.026471
+Tanzania,2020,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,15254.0,6.6491,2294.1462,0.022151
+Tanzania,2020,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,14441.0,6.2947,2294.1462,0.02097
+Tanzania,2020,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,13497.0,5.8832,2294.1462,0.019599
+Tanzania,2020,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,12768.0,5.5655,2294.1462,0.018541
+Tanzania,2020,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,12382.0,5.3972,2294.1462,0.01798
+Tanzania,2020,Non-life,insurer,Insurance Group of Tanzania (IGT),gross_premium,TZS,10474.0,4.5655,2294.1462,0.01521
+Tanzania,2020,Non-life,insurer,GA Insurance Tanzania,gross_premium,TZS,7222.0,3.148,2294.1462,0.010487
+Tanzania,2020,Non-life,insurer,First Assurance Tanzania,gross_premium,TZS,5754.0,2.5081,2294.1462,0.008356
+Tanzania,2020,Non-life,insurer,Resolution Insurance,gross_premium,TZS,5101.0,2.2235,2294.1462,0.007407
+Tanzania,2020,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,4071.0,1.7745,2294.1462,0.005912
+Tanzania,2020,Non-life,insurer,Milembe Insurance,gross_premium,TZS,3764.0,1.6407,2294.1462,0.005466
+Tanzania,2020,Non-life,insurer,Maxinsure Tanzania,gross_premium,TZS,2679.0,1.1678,2294.1462,0.00389
+Tanzania,2020,Non-life,insurer,Beema Star Insurance,gross_premium,TZS,1749.0,0.7624,2294.1462,0.00254
+Tanzania,2020,Life,class,Group life,gross_premium,TZS,109701.0,47.8178,2294.1462,
+Tanzania,2020,Life,class,Individual life,gross_premium,TZS,24638.0,10.7395,2294.1462,
+Tanzania,2020,Life,class,Other life,gross_premium,TZS,3569.0,1.5557,2294.1462,
+Tanzania,2020,Life,class,Difference from the printed total,gross_premium,TZS,-2203.0,-0.9603,2294.1462,
+Tanzania,2020,Life,total,Total,gross_premium,TZS,135705.0,59.1527,2294.1462,
+Tanzania,2020,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,94575.0,41.2245,2294.1462,0.696916
+Tanzania,2020,Life,insurer,Alliance Life Assurance,gross_premium,TZS,16290.0,7.1007,2294.1462,0.12004
+Tanzania,2020,Life,insurer,NIC Insurance (life business),gross_premium,TZS,12552.0,5.4713,2294.1462,0.092495
+Tanzania,2020,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,9063.0,3.9505,2294.1462,0.066785
+Tanzania,2020,Life,insurer,Metro Life Assurance Tanzania (formerly Metropolitan Life),gross_premium,TZS,3141.0,1.3691,2294.1462,0.023146
+Tanzania,2020,Life,insurer,Bumaco Life Assurance,gross_premium,TZS,84.0,0.0366,2294.1462,0.000619
+Tanzania,2021,Non-life,class,Motor,gross_premium,TZS,264738.0,115.2155,2297.7642,
+Tanzania,2021,Non-life,class,Fire and property,gross_premium,TZS,160189.0,69.7152,2297.7642,
+Tanzania,2021,Non-life,class,Health (general and health insurers),gross_premium,TZS,137165.0,59.695,2297.7642,
+Tanzania,2021,Non-life,class,Personal accident,gross_premium,TZS,52481.0,22.84,2297.7642,
+Tanzania,2021,Non-life,class,Other non-life,gross_premium,TZS,36371.0,15.8289,2297.7642,
+Tanzania,2021,Non-life,class,Aviation,gross_premium,TZS,35298.0,15.3619,2297.7642,
+Tanzania,2021,Non-life,class,Marine,gross_premium,TZS,32311.0,14.0619,2297.7642,
+Tanzania,2021,Non-life,class,Engineering,gross_premium,TZS,27373.0,11.9129,2297.7642,
+Tanzania,2021,Non-life,class,Oil and gas,gross_premium,TZS,519.0,0.2259,2297.7642,
+Tanzania,2021,Non-life,total,Total,gross_premium,TZS,746446.0,324.8575,2297.7642,
+Tanzania,2021,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,93495.0,40.6896,2297.7642,0.125254
+Tanzania,2021,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,82967.0,36.1077,2297.7642,0.111149
+Tanzania,2021,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,76233.0,33.177,2297.7642,0.102128
+Tanzania,2021,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,70203.0,30.5527,2297.7642,0.09405
+Tanzania,2021,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,56971.0,24.7941,2297.7642,0.076323
+Tanzania,2021,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,36194.0,15.7518,2297.7642,0.048488
+Tanzania,2021,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,36172.0,15.7423,2297.7642,0.048459
+Tanzania,2021,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,34588.0,15.0529,2297.7642,0.046337
+Tanzania,2021,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,31243.0,13.5971,2297.7642,0.041856
+Tanzania,2021,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,28922.0,12.587,2297.7642,0.038746
+Tanzania,2021,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,27506.0,11.9708,2297.7642,0.036849
+Tanzania,2021,Non-life,insurer,Mayfair Insurance Tanzania,gross_premium,TZS,27081.0,11.7858,2297.7642,0.03628
+Tanzania,2021,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,20633.0,8.9796,2297.7642,0.027642
+Tanzania,2021,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,20325.0,8.8456,2297.7642,0.027229
+Tanzania,2021,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,17255.0,7.5095,2297.7642,0.023116
+Tanzania,2021,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,16016.0,6.9703,2297.7642,0.021456
+Tanzania,2021,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,14450.0,6.2887,2297.7642,0.019358
+Tanzania,2021,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,13060.0,5.6838,2297.7642,0.017496
+Tanzania,2021,Non-life,insurer,First Assurance Tanzania,gross_premium,TZS,12760.0,5.5532,2297.7642,0.017094
+Tanzania,2021,Non-life,insurer,GA Insurance Tanzania,gross_premium,TZS,8240.0,3.5861,2297.7642,0.011039
+Tanzania,2021,Non-life,insurer,Insurance Group of Tanzania (IGT),gross_premium,TZS,6884.0,2.996,2297.7642,0.009222
+Tanzania,2021,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,4137.0,1.8004,2297.7642,0.005542
+Tanzania,2021,Non-life,insurer,Milembe Insurance,gross_premium,TZS,4053.0,1.7639,2297.7642,0.00543
+Tanzania,2021,Non-life,insurer,Resolution Insurance,gross_premium,TZS,3796.0,1.652,2297.7642,0.005085
+Tanzania,2021,Non-life,insurer,Maxinsure Tanzania,gross_premium,TZS,3263.0,1.4201,2297.7642,0.004371
+Tanzania,2021,Non-life,insurer,Beema Star Insurance,gross_premium,TZS,0.0,0.0,2297.7642,0.0
+Tanzania,2021,Non-life,insurer,Jubilee Health Insurance Tanzania,gross_premium,TZS,0.0,0.0,2297.7642,0.0
+Tanzania,2021,Life,class,Group life,gross_premium,TZS,131354.0,57.166,2297.7642,
+Tanzania,2021,Life,class,Individual life,gross_premium,TZS,33665.0,14.6512,2297.7642,
+Tanzania,2021,Life,class,Other life,gross_premium,TZS,25.0,0.0109,2297.7642,
+Tanzania,2021,Life,total,Total,gross_premium,TZS,165045.0,71.8285,2297.7642,
+Tanzania,2021,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,110066.0,47.9013,2297.7642,0.666885
+Tanzania,2021,Life,insurer,Alliance Life Assurance,gross_premium,TZS,20327.0,8.8464,2297.7642,0.12316
+Tanzania,2021,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,13021.0,5.6668,2297.7642,0.078894
+Tanzania,2021,Life,insurer,NIC Insurance (life business),gross_premium,TZS,10993.0,4.7842,2297.7642,0.066606
+Tanzania,2021,Life,insurer,Metro Life Assurance Tanzania (formerly Metropolitan Life),gross_premium,TZS,10483.0,4.5623,2297.7642,0.063516
+Tanzania,2021,Life,insurer,Bumaco Life Assurance,gross_premium,TZS,154.0,0.067,2297.7642,0.000933
+Tanzania,2022,Non-life,class,Motor,gross_premium,TZS,287246.0,124.7251,2303.0337,
+Tanzania,2022,Non-life,class,Fire and property,gross_premium,TZS,177740.0,77.1765,2303.0337,
+Tanzania,2022,Non-life,class,Health (general and health insurers),gross_premium,TZS,139278.0,60.4759,2303.0337,
+Tanzania,2022,Non-life,class,Engineering,gross_premium,TZS,98433.0,42.7406,2303.0337,
+Tanzania,2022,Non-life,class,Personal accident,gross_premium,TZS,65876.0,28.604,2303.0337,
+Tanzania,2022,Non-life,class,Other non-life,gross_premium,TZS,52943.0,22.9884,2303.0337,
+Tanzania,2022,Non-life,class,Marine,gross_premium,TZS,34841.0,15.1283,2303.0337,
+Tanzania,2022,Non-life,class,Aviation,gross_premium,TZS,33057.0,14.3537,2303.0337,
+Tanzania,2022,Non-life,class,Oil and gas,gross_premium,TZS,5708.0,2.4785,2303.0337,
+Tanzania,2022,Non-life,total,Total,gross_premium,TZS,895122.0,388.6708,2303.0337,
+Tanzania,2022,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,139980.0,60.7807,2303.0337,0.156381
+Tanzania,2022,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,93325.0,40.5226,2303.0337,0.10426
+Tanzania,2022,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,90309.0,39.2131,2303.0337,0.10089
+Tanzania,2022,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,71542.0,31.0642,2303.0337,0.079924
+Tanzania,2022,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,55288.0,24.0066,2303.0337,0.061766
+Tanzania,2022,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,42057.0,18.2616,2303.0337,0.046985
+Tanzania,2022,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,40664.0,17.6567,2303.0337,0.045428
+Tanzania,2022,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,34910.0,15.1583,2303.0337,0.039
+Tanzania,2022,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,34297.0,14.8921,2303.0337,0.038315
+Tanzania,2022,Non-life,insurer,Mayfair Insurance Tanzania,gross_premium,TZS,33468.0,14.5321,2303.0337,0.037389
+Tanzania,2022,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,32854.0,14.2655,2303.0337,0.036703
+Tanzania,2022,Non-life,insurer,Jubilee Health Insurance Tanzania,gross_premium,TZS,31702.0,13.7653,2303.0337,0.035416
+Tanzania,2022,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,30106.0,13.0723,2303.0337,0.033633
+Tanzania,2022,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,25525.0,11.0832,2303.0337,0.028516
+Tanzania,2022,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,24241.0,10.5257,2303.0337,0.027081
+Tanzania,2022,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,18699.0,8.1193,2303.0337,0.02089
+Tanzania,2022,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,16583.0,7.2005,2303.0337,0.018526
+Tanzania,2022,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,16530.0,7.1775,2303.0337,0.018467
+Tanzania,2022,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,16348.0,7.0985,2303.0337,0.018263
+Tanzania,2022,Non-life,insurer,First Assurance Tanzania,gross_premium,TZS,15150.0,6.5783,2303.0337,0.016925
+Tanzania,2022,Non-life,insurer,GA Insurance Tanzania,gross_premium,TZS,11093.0,4.8167,2303.0337,0.012393
+Tanzania,2022,Non-life,insurer,Maxinsure Tanzania,gross_premium,TZS,7190.0,3.122,2303.0337,0.008032
+Tanzania,2022,Non-life,insurer,Milembe Insurance,gross_premium,TZS,5425.0,2.3556,2303.0337,0.006061
+Tanzania,2022,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,5406.0,2.3473,2303.0337,0.006039
+Tanzania,2022,Non-life,insurer,Insurance Group of Tanzania (IGT),gross_premium,TZS,2433.0,1.0564,2303.0337,0.002718
+Tanzania,2022,Non-life,insurer,Resolution Insurance,gross_premium,TZS,0.0,0.0,2303.0337,0.0
+Tanzania,2022,Non-life,insurer,Beema Star Insurance,gross_premium,TZS,0.0,0.0,2303.0337,0.0
+Tanzania,2022,Life,class,Group life,gross_premium,TZS,204403.0,88.7538,2303.0337,
+Tanzania,2022,Life,class,Individual life,gross_premium,TZS,37724.0,16.3801,2303.0337,
+Tanzania,2022,Life,class,Other life,gross_premium,TZS,36.0,0.0156,2303.0337,
+Tanzania,2022,Life,total,Total,gross_premium,TZS,242163.0,105.1496,2303.0337,
+Tanzania,2022,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,163114.0,70.8257,2303.0337,0.673571
+Tanzania,2022,Life,insurer,Alliance Life Assurance,gross_premium,TZS,33761.0,14.6594,2303.0337,0.139414
+Tanzania,2022,Life,insurer,NIC Insurance (life business),gross_premium,TZS,19135.0,8.3086,2303.0337,0.079017
+Tanzania,2022,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,14286.0,6.2031,2303.0337,0.058993
+Tanzania,2022,Life,insurer,Metro Life Assurance Tanzania (formerly Metropolitan Life),gross_premium,TZS,11542.0,5.0117,2303.0337,0.047662
+Tanzania,2022,Life,insurer,Bumaco Life Assurance,gross_premium,TZS,327.0,0.142,2303.0337,0.00135
+Tanzania,2023,Non-life,class,Motor,gross_premium,TZS,336793.0,141.329,2383.0426,
+Tanzania,2023,Non-life,class,Fire and property,gross_premium,TZS,183264.0,76.9034,2383.0426,
+Tanzania,2023,Non-life,class,Health (general and health insurers),gross_premium,TZS,161023.0,67.5703,2383.0426,
+Tanzania,2023,Non-life,class,Other non-life,gross_premium,TZS,113981.0,47.83,2383.0426,
+Tanzania,2023,Non-life,class,Aviation,gross_premium,TZS,50320.0,21.1159,2383.0426,
+Tanzania,2023,Non-life,class,"Bonds, guarantees and credit",gross_premium,TZS,40710.0,17.0832,2383.0426,
+Tanzania,2023,Non-life,class,Engineering,gross_premium,TZS,40338.0,16.9271,2383.0426,
+Tanzania,2023,Non-life,class,Marine,gross_premium,TZS,40112.0,16.8323,2383.0426,
+Tanzania,2023,Non-life,class,Liability,gross_premium,TZS,23654.0,9.926,2383.0426,
+Tanzania,2023,Non-life,class,Personal accident,gross_premium,TZS,22586.0,9.4778,2383.0426,
+Tanzania,2023,Non-life,class,Agriculture,gross_premium,TZS,6693.0,2.8086,2383.0426,
+Tanzania,2023,Non-life,class,Oil and gas,gross_premium,TZS,0.0,0.0,2383.0426,
+Tanzania,2023,Non-life,class,Difference from the printed total,gross_premium,TZS,-69217.0,-29.0456,2383.0426,
+Tanzania,2023,Non-life,total,Total,gross_premium,TZS,950257.0,398.7579,2383.0426,
+Tanzania,2023,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,110279.0,46.2766,2383.0426,0.116052
+Tanzania,2023,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,109211.0,45.8284,2383.0426,0.114928
+Tanzania,2023,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,83994.0,35.2465,2383.0426,0.088391
+Tanzania,2023,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,74606.0,31.307,2383.0426,0.078511
+Tanzania,2023,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,62405.0,26.1871,2383.0426,0.065672
+Tanzania,2023,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,44774.0,18.7886,2383.0426,0.047118
+Tanzania,2023,Non-life,insurer,Mayfair Insurance Tanzania,gross_premium,TZS,42829.0,17.9724,2383.0426,0.045071
+Tanzania,2023,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,41081.0,17.2389,2383.0426,0.043231
+Tanzania,2023,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,38697.0,16.2385,2383.0426,0.040723
+Tanzania,2023,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,38609.0,16.2016,2383.0426,0.04063
+Tanzania,2023,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,38012.0,15.951,2383.0426,0.040002
+Tanzania,2023,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,37651.0,15.7995,2383.0426,0.039622
+Tanzania,2023,Non-life,insurer,Jubilee Health Insurance Tanzania,gross_premium,TZS,32189.0,13.5075,2383.0426,0.033874
+Tanzania,2023,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,29372.0,12.3254,2383.0426,0.03091
+Tanzania,2023,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,28506.0,11.962,2383.0426,0.029998
+Tanzania,2023,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,25933.0,10.8823,2383.0426,0.027291
+Tanzania,2023,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,19262.0,8.0829,2383.0426,0.02027
+Tanzania,2023,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,18740.0,7.8639,2383.0426,0.019721
+Tanzania,2023,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,17845.0,7.4883,2383.0426,0.018779
+Tanzania,2023,Non-life,insurer,First Assurance Tanzania,gross_premium,TZS,15031.0,6.3075,2383.0426,0.015818
+Tanzania,2023,Non-life,insurer,GA Insurance Tanzania,gross_premium,TZS,12258.0,5.1438,2383.0426,0.0129
+Tanzania,2023,Non-life,insurer,Maxinsure Tanzania,gross_premium,TZS,10241.0,4.2974,2383.0426,0.010777
+Tanzania,2023,Non-life,insurer,Milembe Insurance,gross_premium,TZS,6942.0,2.9131,2383.0426,0.007305
+Tanzania,2023,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,6434.0,2.6999,2383.0426,0.006771
+Tanzania,2023,Non-life,insurer,Insurance Group of Tanzania (IGT),gross_premium,TZS,2660.0,1.1162,2383.0426,0.002799
+Tanzania,2023,Non-life,insurer,CRDB Insurance Company,gross_premium,TZS,1840.0,0.7721,2383.0426,0.001936
+Tanzania,2023,Non-life,insurer,Resolution Insurance,gross_premium,TZS,821.0,0.3445,2383.0426,0.000864
+Tanzania,2023,Non-life,insurer,Beema Star Insurance,gross_premium,TZS,34.0,0.0143,2383.0426,3.6e-05
+Tanzania,2023,Life,class,Group life,gross_premium,TZS,218661.0,91.7571,2383.0426,
+Tanzania,2023,Life,class,Individual life,gross_premium,TZS,44031.0,18.4768,2383.0426,
+Tanzania,2023,Life,total,Total,gross_premium,TZS,262693.0,110.2343,2383.0426,
+Tanzania,2023,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,177183.0,74.3516,2383.0426,0.674487
+Tanzania,2023,Life,insurer,Alliance Life Assurance,gross_premium,TZS,37615.0,15.7844,2383.0426,0.14319
+Tanzania,2023,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,22827.0,9.5789,2383.0426,0.086896
+Tanzania,2023,Life,insurer,Metro Life Assurance Tanzania (formerly Metropolitan Life),gross_premium,TZS,12758.0,5.3537,2383.0426,0.048566
+Tanzania,2023,Life,insurer,NIC Insurance (life business),gross_premium,TZS,11773.0,4.9403,2383.0426,0.044817
+Tanzania,2023,Life,insurer,Bumaco Life Assurance,gross_premium,TZS,537.0,0.2253,2383.0426,0.002044
+Tanzania,2024,Non-life,class,Motor,gross_premium,TZS,379968.0,146.2596,2597.9004,
+Tanzania,2024,Non-life,class,Fire and property,gross_premium,TZS,202915.0,78.1073,2597.9004,
+Tanzania,2024,Non-life,class,Health (general and health insurers),gross_premium,TZS,187478.0,72.1652,2597.9004,
+Tanzania,2024,Non-life,class,Other non-life,gross_premium,TZS,95551.0,36.7801,2597.9004,
+Tanzania,2024,Non-life,class,Engineering,gross_premium,TZS,75989.0,29.2502,2597.9004,
+Tanzania,2024,Non-life,class,Aviation,gross_premium,TZS,59473.0,22.8927,2597.9004,
+Tanzania,2024,Non-life,class,"Bonds, guarantees and credit",gross_premium,TZS,39563.0,15.2288,2597.9004,
+Tanzania,2024,Non-life,class,Marine,gross_premium,TZS,37112.0,14.2854,2597.9004,
+Tanzania,2024,Non-life,class,Liability,gross_premium,TZS,35142.0,13.5271,2597.9004,
+Tanzania,2024,Non-life,class,Personal accident,gross_premium,TZS,19173.0,7.3802,2597.9004,
+Tanzania,2024,Non-life,class,Agriculture,gross_premium,TZS,7834.0,3.0155,2597.9004,
+Tanzania,2024,Non-life,class,Oil and gas,gross_premium,TZS,4463.0,1.7179,2597.9004,
+Tanzania,2024,Non-life,total,Total,gross_premium,TZS,1144661.0,440.61,2597.9004,
+Tanzania,2024,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,131154.0,50.4846,2597.9004,0.114579
+Tanzania,2024,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,127046.0,48.9033,2597.9004,0.11099
+Tanzania,2024,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,120663.0,46.4464,2597.9004,0.105414
+Tanzania,2024,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,84311.0,32.4535,2597.9004,0.073656
+Tanzania,2024,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,70698.0,27.2135,2597.9004,0.061763
+Tanzania,2024,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,59097.0,22.748,2597.9004,0.051628
+Tanzania,2024,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,50677.0,19.5069,2597.9004,0.044272
+Tanzania,2024,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,49021.0,18.8695,2597.9004,0.042826
+Tanzania,2024,Non-life,insurer,Mayfair Insurance Tanzania,gross_premium,TZS,47610.0,18.3263,2597.9004,0.041593
+Tanzania,2024,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,42636.0,16.4117,2597.9004,0.037248
+Tanzania,2024,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,42180.0,16.2362,2597.9004,0.036849
+Tanzania,2024,Non-life,insurer,Jubilee Health Insurance Tanzania,gross_premium,TZS,41366.0,15.9229,2597.9004,0.036138
+Tanzania,2024,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,38249.0,14.723,2597.9004,0.033415
+Tanzania,2024,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,32745.0,12.6044,2597.9004,0.028607
+Tanzania,2024,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,31256.0,12.0313,2597.9004,0.027306
+Tanzania,2024,Non-life,insurer,CRDB Insurance Company,gross_premium,TZS,26899.0,10.3541,2597.9004,0.0235
+Tanzania,2024,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,25953.0,9.99,2597.9004,0.022673
+Tanzania,2024,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,21152.0,8.142,2597.9004,0.018479
+Tanzania,2024,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,20595.0,7.9276,2597.9004,0.017992
+Tanzania,2024,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,19288.0,7.4245,2597.9004,0.01685
+Tanzania,2024,Non-life,insurer,First Assurance Tanzania,gross_premium,TZS,17020.0,6.5514,2597.9004,0.014869
+Tanzania,2024,Non-life,insurer,GA Insurance Tanzania,gross_premium,TZS,14276.0,5.4952,2597.9004,0.012472
+Tanzania,2024,Non-life,insurer,Maxinsure Tanzania,gross_premium,TZS,9442.0,3.6345,2597.9004,0.008249
+Tanzania,2024,Non-life,insurer,Milembe Insurance,gross_premium,TZS,7931.0,3.0528,2597.9004,0.006929
+Tanzania,2024,Non-life,insurer,Resolution Insurance,gross_premium,TZS,6882.0,2.6491,2597.9004,0.006012
+Tanzania,2024,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,6434.0,2.4766,2597.9004,0.005621
+Tanzania,2024,Non-life,insurer,Beema Star Insurance,gross_premium,TZS,81.0,0.0312,2597.9004,7.1e-05
+Tanzania,2024,Non-life,insurer,Insurance Group of Tanzania (IGT),gross_premium,TZS,0.0,0.0,2597.9004,0.0
+Tanzania,2024,Life,class,Group life,gross_premium,TZS,263932.0,101.5943,2597.9004,
+Tanzania,2024,Life,class,Individual life,gross_premium,TZS,45061.0,17.3452,2597.9004,
+Tanzania,2024,Life,total,Total,gross_premium,TZS,308993.0,118.9395,2597.9004,
+Tanzania,2024,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,202569.0,77.9741,2597.9004,0.655578
+Tanzania,2024,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,37149.0,14.2996,2597.9004,0.120226
+Tanzania,2024,Life,insurer,Alliance Life Assurance,gross_premium,TZS,35726.0,13.7519,2597.9004,0.115621
+Tanzania,2024,Life,insurer,Metro Life Assurance Tanzania (formerly Metropolitan Life),gross_premium,TZS,18010.0,6.9325,2597.9004,0.058286
+Tanzania,2024,Life,insurer,NIC Insurance (life business),gross_premium,TZS,14780.0,5.6892,2597.9004,0.047833
+Tanzania,2024,Life,insurer,Bumaco Life Assurance,gross_premium,TZS,759.0,0.2922,2597.9004,0.002456
+Tanzania,2025,Non-life,class,Motor,gross_premium,TZS,460262.0,181.3788,2537.5737,
+Tanzania,2025,Non-life,class,Fire and property,gross_premium,TZS,216748.0,85.4155,2537.5737,
+Tanzania,2025,Non-life,class,Health (general and health insurers),gross_premium,TZS,213153.0,83.9987,2537.5737,
+Tanzania,2025,Non-life,class,Other non-life,gross_premium,TZS,158228.0,62.3541,2537.5737,
+Tanzania,2025,Non-life,class,Engineering,gross_premium,TZS,66962.0,26.3882,2537.5737,
+Tanzania,2025,Non-life,class,"Bonds, guarantees and credit",gross_premium,TZS,66065.0,26.0347,2537.5737,
+Tanzania,2025,Non-life,class,Aviation,gross_premium,TZS,62972.0,24.8158,2537.5737,
+Tanzania,2025,Non-life,class,Marine,gross_premium,TZS,43335.0,17.0773,2537.5737,
+Tanzania,2025,Non-life,class,Liability,gross_premium,TZS,39268.0,15.4746,2537.5737,
+Tanzania,2025,Non-life,class,Personal accident,gross_premium,TZS,23972.0,9.4468,2537.5737,
+Tanzania,2025,Non-life,class,Agriculture,gross_premium,TZS,12119.0,4.7758,2537.5737,
+Tanzania,2025,Non-life,class,Oil and gas,gross_premium,TZS,3523.0,1.3883,2537.5737,
+Tanzania,2025,Non-life,total,Total,gross_premium,TZS,1366613.0,538.5511,2537.5737,
+Tanzania,2025,Non-life,insurer,Alliance Insurance Corporation,gross_premium,TZS,153167.0,60.3596,2537.5737,0.112078
+Tanzania,2025,Non-life,insurer,Strategis Insurance Tanzania,gross_premium,TZS,152207.0,59.9813,2537.5737,0.111375
+Tanzania,2025,Non-life,insurer,Zanzibar Insurance Corporation,gross_premium,TZS,149686.0,58.9878,2537.5737,0.109531
+Tanzania,2025,Non-life,insurer,NIC Insurance (general business),gross_premium,TZS,117142.0,46.163,2537.5737,0.085717
+Tanzania,2025,Non-life,insurer,Jubilee Allianz General Insurance Tanzania (formerly Jubilee Insurance; SanlamAllianz from 2025),gross_premium,TZS,110048.0,43.3674,2537.5737,0.080526
+Tanzania,2025,Non-life,insurer,Heritage Insurance Company Tanzania,gross_premium,TZS,71072.0,28.0079,2537.5737,0.052006
+Tanzania,2025,Non-life,insurer,CRDB Insurance Company,gross_premium,TZS,55671.0,21.9387,2537.5737,0.040736
+Tanzania,2025,Non-life,insurer,Reliance Insurance Company Tanzania,gross_premium,TZS,55486.0,21.8658,2537.5737,0.040601
+Tanzania,2025,Non-life,insurer,MUA Insurance Tanzania (formerly Phoenix),gross_premium,TZS,53294.0,21.002,2537.5737,0.038997
+Tanzania,2025,Non-life,insurer,Jubilee Health Insurance Tanzania,gross_premium,TZS,48175.0,18.9847,2537.5737,0.035251
+Tanzania,2025,Non-life,insurer,Mayfair Insurance Tanzania,gross_premium,TZS,45707.0,18.0121,2537.5737,0.033445
+Tanzania,2025,Non-life,insurer,Sanlam General Insurance Tanzania (formerly Niko and Imperial),gross_premium,TZS,42180.0,16.6222,2537.5737,0.030865
+Tanzania,2025,Non-life,insurer,Assemble Insurance Tanzania (formerly AAR),gross_premium,TZS,39218.0,15.4549,2537.5737,0.028697
+Tanzania,2025,Non-life,insurer,Britam Insurance Tanzania (formerly Real and Royal),gross_premium,TZS,39212.0,15.4526,2537.5737,0.028693
+Tanzania,2025,Non-life,insurer,MO Assurance (formerly Golden Crescent),gross_premium,TZS,35388.0,13.9456,2537.5737,0.025895
+Tanzania,2025,Non-life,insurer,ICEA Lion General Insurance Tanzania (formerly Lion of Tanzania),gross_premium,TZS,34068.0,13.4254,2537.5737,0.024929
+Tanzania,2025,Non-life,insurer,Meticulous General Insurance (formerly Metropolitan and Momentum),gross_premium,TZS,30023.0,11.8314,2537.5737,0.021969
+Tanzania,2025,Non-life,insurer,Newtan Insurance (formerly UAP and Century),gross_premium,TZS,27720.0,10.9238,2537.5737,0.020284
+Tanzania,2025,Non-life,insurer,Bumaco Insurance,gross_premium,TZS,22030.0,8.6815,2537.5737,0.01612
+Tanzania,2025,Non-life,insurer,Tanzindia Assurance,gross_premium,TZS,21476.0,8.4632,2537.5737,0.015715
+Tanzania,2025,Non-life,insurer,GA Insurance Tanzania,gross_premium,TZS,17296.0,6.816,2537.5737,0.012656
+Tanzania,2025,Non-life,insurer,First Assurance Tanzania,gross_premium,TZS,16217.0,6.3908,2537.5737,0.011867
+Tanzania,2025,Non-life,insurer,Maxinsure Tanzania,gross_premium,TZS,9560.0,3.7674,2537.5737,0.006995
+Tanzania,2025,Non-life,insurer,Milembe Insurance,gross_premium,TZS,9023.0,3.5558,2537.5737,0.006602
+Tanzania,2025,Non-life,insurer,Resolution Insurance,gross_premium,TZS,7084.0,2.7916,2537.5737,0.005184
+Tanzania,2025,Non-life,insurer,MGen Tanzania Insurance,gross_premium,TZS,4372.0,1.7229,2537.5737,0.003199
+Tanzania,2025,Non-life,insurer,Beema Star Insurance,gross_premium,TZS,91.0,0.0359,2537.5737,6.7e-05
+Tanzania,2025,Non-life,insurer,Insurance Group of Tanzania (IGT),gross_premium,TZS,0.0,0.0,2537.5737,0.0
+Tanzania,2025,Life,class,Group life,gross_premium,TZS,302124.0,119.0602,2537.5737,
+Tanzania,2025,Life,class,Individual life,gross_premium,TZS,56676.0,22.3347,2537.5737,
+Tanzania,2025,Life,total,Total,gross_premium,TZS,358800.0,141.3949,2537.5737,
+Tanzania,2025,Life,insurer,SanlamAllianz Life Tanzania (formerly Sanlam Life and African Life),gross_premium,TZS,210172.0,82.824,2537.5737,0.585764
+Tanzania,2025,Life,insurer,Jubilee Life Insurance Corporation of Tanzania,gross_premium,TZS,57581.0,22.6914,2537.5737,0.160482
+Tanzania,2025,Life,insurer,Alliance Life Assurance,gross_premium,TZS,38557.0,15.1944,2537.5737,0.107461
+Tanzania,2025,Life,insurer,Metro Life Assurance Tanzania (formerly Metropolitan Life),gross_premium,TZS,25892.0,10.2034,2537.5737,0.072163
+Tanzania,2025,Life,insurer,NIC Insurance (life business),gross_premium,TZS,24969.0,9.8397,2537.5737,0.06959
+Tanzania,2025,Life,insurer,Bumaco Life Assurance,gross_premium,TZS,1353.0,0.5332,2537.5737,0.003771
+Tanzania,2025,Life,insurer,Suma JKT Life Assurance,gross_premium,TZS,275.0,0.1084,2537.5737,0.000766

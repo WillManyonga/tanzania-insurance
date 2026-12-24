@@ -4,6 +4,8 @@ Tanzania's insurance market by insurer: **life and general (non-life) business, 
 
 This is the Tanzania instance of the pan-African insurance dataset. It uses the shared `lifedata` pipeline, and its outputs have the same schema as the Botswana and Angola repositories.
 
+**Country profile:** [COUNTRY_PROFILE.md](COUNTRY_PROFILE.md) has the main indicators, premium by class and every insurer's premium for the latest two years, in local currency and US dollars. The explorer's Country profile page shows the same for every year, and `data/processed/country_profile.csv` holds the table. Rebuild with `python tools/country_profile.py`.
+
 ## What is in it
 
 | | 2003 | 2004–2013 | 2014 | 2015–2018 | 2019–2020 | 2021–2022 | 2023–2025 (IFRS 17) |
