@@ -1,0 +1,2 @@
+option,value,note
+fill_gaps_up_to_years,2,"Years without a published list: add the companies on both the nearest earlier and the nearest later list, marked with an asterisk; gaps longer than this many years are left empty"
