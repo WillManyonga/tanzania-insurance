@@ -18,9 +18,9 @@ TYPES = [  # key, label, group: companies are followed from year to year within 
     ("hmo", "Health maintenance organisations", "hmo"), ("medical_aid", "Medical aid funds", "medical_aid"),
     ("reinsurer", "Reinsurers", "reinsurers"), ("contact_office", "Reinsurers' contact offices", "contact_office"),
     ("broker", "Insurance brokers", "brokers"), ("broker_re", "Insurance and reinsurance brokers", "brokers"), ("reinsurance_broker", "Reinsurance brokers", "reinsurance_brokers"),
-    ("intermediary", "Brokers and loss adjusters, not split", "brokers"), ("bancassurance", "Bancassurance agents (banks)", "bancassurance"), ("agent_company", "Agents that are companies", "agent_company"),
+    ("mip", "Medical insurance providers", "mip"), ("intermediary", "Brokers and loss adjusters, not split", "brokers"), ("bancassurance", "Bancassurance agents (banks)", "bancassurance"), ("agent_company", "Agents that are companies", "agent_company"),
     ("uma", "Underwriting management agencies", "uma"), ("aggregator", "Web aggregators", "aggregator"), ("digital_platform", "Digital platforms", "digital"),
-    ("loss_adjuster", "Loss adjusters and assessors", "adjusters"), ("claims_agent", "Claims agents", "claims"), ("risk_surveyor", "Risk surveyors", "surveyors"),
+    ("loss_adjuster", "Loss adjusters and assessors", "adjusters"), ("claims_agent", "Claims agents", "claims"), ("motor_assessor", "Motor assessors", "motor_assessors"), ("surveyor", "Insurance surveyors", "surveyors"), ("risk_surveyor", "Risk surveyors", "surveyors"), ("risk_manager", "Risk managers", "risk_managers"),
     ("investigator", "Investigators", "investigators"), ("actuarial_firm", "Actuarial firms", "actuaries"),
     ("multiple_agent", "Multiple agents", "agents"), ("corporate_agent", "Corporate agents", "agents"), ("agency", "Insurance agencies", "agents"), ("agent", "Agents", "agents"), ("individual_agent", "Individual agents", "agents")]
 GROUP = {k: g for k, _, g in TYPES}
@@ -40,7 +40,7 @@ def words(n):
     n = n.lower().replace("&", " and ").replace("’", "'").replace("d'", " ").replace("l'", " ")
     n = "".join({"é": "e", "è": "e", "ê": "e", "ç": "c", "ã": "a", "á": "a", "â": "a", "í": "i", "ó": "o", "ô": "o", "ú": "u", "à": "a"}.get(c, c) for c in n)
     n = re.sub(r"\bt/a\b", " ", re.sub(r"\bre-\s?ins", "reins", re.sub(r"\(\d{4}\)", " ", n)))
-    n = re.sub(r"\((t|u|z|ea|e\.a|tz|smc)\)", " ", n)
+    n = re.sub(r"\((t|u|z|k|g|ea|e\.a\.?|tz|smc)\)", " ", n)
     n = re.sub(r"\b([a-z])\.\s?(?=[a-z]\b)", r"\1", n)
     return [w for w in re.split(r"[^a-z0-9']+", n.replace("'", "")) if w]
 
@@ -116,6 +116,8 @@ def fill_reported(rows, returned, label, url):
 
 
 def build(code, iso, rows, counts, aliases, profile, out, members=None, fill=0):
+    extra = set((profile or {}).get("generic_words", []))   # words that do not tell this market's companies apart
+    GENERIC.update(extra), WEAK.update(extra)
     aliases = [(re.compile(a["pattern"], re.I), a["segment"], a["entity"]) for a in aliases if a["iso3"] in ("", iso)]
     seg_of = {"life": "life"}
     names, returned = set(), {}
@@ -156,7 +158,8 @@ def build(code, iso, rows, counts, aliases, profile, out, members=None, fill=0):
         shown = None
         if g in ("insurers", "micro", "hmo") and names:
             shown = n if r["basis"] == "returns" and n in {d for _, d in names} else ent if ent and (seg, ent) in names else known.find(seg, ent or n) or (known.find("life", ent or n) if t in ("composite", "insurer") else None)
-        r["explorer"], r["label"] = shown or "", ent or shown or n
+        shown = r.get("explorer_name") or shown
+        r["explorer"], r["label"] = shown or "", ent or (None if t == "composite" and r.get("explorer_name") else shown) or n
         r["short"], r["long"] = core(r["label"]), core(r["label"], WEAK)
         r["book"] = g + ("|life" if seg == "life" else "")
     where = {}
@@ -181,12 +184,14 @@ def build(code, iso, rows, counts, aliases, profile, out, members=None, fill=0):
             continue
         seen.add(k)
         keep.append(r)
-        rec.append([r["year"], r["type"], r["name"], r["entity"], r["explorer"] or None, {"register": 0, "filings": 0, "returns": 1, "licence_date": 2, "filled": 3}[r["basis"]], source(r["source"], r["url"])])
+        rec.append([r["year"], r["type"], r["name"], r["entity"], r["explorer"] or None, {"register": 0, "filings": 0, "returns": 1, "licence_date": 2, "filled": 3}[r["basis"]], source(r["source"], r["url"])] + ([r["classes"]] if r.get("classes") else []))
     cnt = [[int(c["year"]), c["type"], int(c["count"]), source(c["source"], c["url"])] for c in counts]
     used = {r[1] for r in rec} | {c[1] for c in cnt}
     J = dict(country=profile["country"] if profile else code, regulator=profile["regulator"] if profile else "", zone=bool(profile and profile.get("zone")), types=[[k, l, g] for k, l, g in TYPES if k in used], sources=src, rows=rec, counts=cnt)
     if members:
         J["members"] = members
+    if profile and profile.get("classes_note"):
+        J["classes"] = profile["classes_note"]
     with open(out, "w", encoding="utf-8") as f:
         json.dump(J, f, ensure_ascii=False, separators=(",", ":"))
     return [dict(iso3=iso, year=r["year"], as_at=r["as_at"], type=r["type"], name=r["name"], entity=r["entity"], explorer_name=r["explorer"], basis=r["basis"], source=r["source"], url=r["url"]) for r in keep]
@@ -207,7 +212,8 @@ def main():
                            [[names[c["iso3"]], int(c["year"]), c["type"], int(c["count"])] for c in counts if c["iso3"] != iso and c["type"] in ("general", "life", "reinsurer")] if code == "zone" else None)
     else:
         iso = rows[0]["iso3"] if rows else counts[0]["iso3"]
-        prof = json.load(open(os.path.join(out, "profile.json"), encoding="utf-8"))
+        own = os.path.join(ROOT, "reference", "register_profile.json")
+        prof = json.load(open(own if os.path.exists(own) else os.path.join(out, "profile.json"), encoding="utf-8"))
         table = build("", iso, rows, counts, aliases, prof, os.path.join(out, "register.json"), fill=int(options.get("fill_gaps_up_to_years", 0)))
     with open(os.path.join(ROOT, "data", "processed", "register.csv"), "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, list(table[0]), lineterminator="\n")
