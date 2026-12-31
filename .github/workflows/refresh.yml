@@ -36,6 +36,14 @@ jobs:
         id: build
         run: ./run_all.sh
 
+      # Only PDFs that are new or changed are converted; a failure here never blocks the data refresh.
+      - name: Markdown copies of new reports
+        continue-on-error: true
+        run: |
+          sudo apt-get install -y tesseract-ocr
+          pip install pymupdf opencv-python-headless numpy rapidocr-onnxruntime
+          python tools/pdf_to_markdown.py
+
       - name: Tests
         run: PYTHONPATH=src python -m pytest -q tests
 
@@ -44,6 +52,7 @@ jobs:
         run: |
           git config user.name "life-data-refresh-bot"
           git config user.email "actions@users.noreply.github.com"
+          [ -d reports ] && git add reports
           git add COUNTRY_PROFILE.md data/raw data/processed validation site/data config/sources.csv config/fx_usd.csv
           if git diff --cached --quiet; then
             echo "No changes"

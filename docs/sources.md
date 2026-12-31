@@ -4,7 +4,10 @@
 |---|---|---|---|
 | Annual Insurance Market Performance Report | PDF, one a year (2019–2021 in one volume) | 2015 to 2025 | Market life premium by class, claims by class, life insurers' income statement; to 2018 also appendix tables by insurer (3B: long-term gross premium by insurer; 4B: life insurers' income statements) |
 
-TIRA publishes no quarterly statistics files. In recent reports, figures by insurer appear mainly in a
+| Quarterly market reports | PDF, irregular | Q3 2019, Q1 2020, Q2 2021, Q4 2021 | Market figures by class for part of a year; kept in `data/raw` and `reports/`, only Q2 2021 is in the datasets |
+| TIRA audited financial statements | PDF (scans) | Years to 30 June 2021 to 2025 | The regulator's own accounts: levies, licence fees, costs; kept in `data/raw` and `reports/` |
+
+TIRA publishes no quarterly statistics workbooks. In recent reports, figures by insurer appear mainly in a
 "market leaders" chart (gross premium, claims paid, claim ratio). The pipeline reads that only where it
 is printed as a table, so insurer-level coverage after 2018 depends on what each year's report prints.
 The 2025 report splits life premium into group credit life and other classes; earlier reports print

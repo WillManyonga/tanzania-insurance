@@ -25,6 +25,24 @@ This is the Tanzania instance of the pan-African insurance dataset. It uses the 
 
 April–June 2021 is in `data/processed/quarter_2021_apr_jun.csv` (market by class). It is one quarter, not year to date, so it is kept out of the annual tables.
 
+## The reports themselves, searchable
+
+Every TIRA report used here is kept twice, under the same name:
+
+| | Where | Example |
+|---|---|---|
+| Original PDF | `data/raw/<kind>/<year>/` | `TZA_2018_annual_report.pdf` |
+| Markdown copy, tables included | [`reports/`](reports/README.md) | [`TZA_2018_annual_report.md`](reports/TZA_2018_annual_report.md) |
+
+There are three kinds: `annual_report` (2004–2013, 2015–2025), `quarterly_report` (Q3 2019, Q1 2020, Q2 and Q4 2021) and `regulator_accounts` (TIRA's own audited accounts, years to June 2021–2025). Names follow `TZA_<year>[_Q<quarter>]_<kind>`.
+
+- `reports/tables.csv` lists every table found, with its report, page and title. Start there to find figures that are not in the datasets.
+- `reports/checks.csv` says how each page was read. Pages that are scans, or whose text is garbled in the PDF, were read by OCR and say so; confirm a figure from them in the PDF. Measured on proved tables, OCR got 99.0% of figures right in 2022 and 92.5% in 2021. The 2007 appendices are too coarsely scanned to read, and say so. `[?]` marks a figure that two OCR engines read differently.
+- The datasets in `data/processed` do **not** use these copies. They have their own, stricter readings (below).
+- `python tools/pdf_to_markdown.py` converts any new PDF; the scheduled refresh runs it.
+
+**Missing:** the 2014 report. TIRA's link for 2014 opens the 2013 report again.
+
 ## How the tables are read
 
 **Printed as text (most years).** `src/lifedata/pdf_layout.py` reads the tables by column position from `pdftotext -layout`. `reference/pdf_tables.csv` lists every table: year, pages, which side holds the insurers, segment, measure and units.

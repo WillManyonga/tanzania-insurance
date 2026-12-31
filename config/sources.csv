@@ -11,7 +11,7 @@ annual_report,2018,,direct,https://www.tira.go.tz/uploads/documents/en-170246145
 annual_report,2017,,direct,https://www.tira.go.tz/uploads/documents/en-1702461407-TiraAnnualReport2017.pdf,,,
 annual_report,2016,,direct,https://www.tira.go.tz/uploads/documents/en-1702461162-TiraAnnualReport2016.pdf,,,
 annual_report,2015,,direct,https://www.tira.go.tz/uploads/documents/en-1702461066-TiraAnnualReport2015.pdf,,,
-annual_report,2013,,direct,https://www.tira.go.tz/uploads/documents/en-1702458408-TiraAnnualReport2013_compressed.pdf,,,
+annual_report,2013,,direct,https://www.tira.go.tz/uploads/documents/en-1702458408-TiraAnnualReport2013_compressed.pdf,,,"TIRA lists this same file twice, as the report for 2013 and for 2014; the 2014 report itself is not on its site"
 annual_report,2012,,direct,https://www.tira.go.tz/uploads/documents/en-1702457467-TiraAnnualReport2012.pdf,,,
 annual_report,2011,,direct,https://www.tira.go.tz/uploads/documents/en-1702457413-TiraAnnualReport2011.pdf,,,
 annual_report,2010,,direct,https://www.tira.go.tz/uploads/documents/en-1702457188-TIraAnnualReport2010.pdf,,,
@@ -21,3 +21,11 @@ annual_report,2007,,direct,https://www.tira.go.tz/uploads/documents/en-170245340
 annual_report,2006,,direct,https://www.tira.go.tz/uploads/documents/en-1702453339-TiraAnnualReport2006.pdf,,,
 annual_report,2005,,direct,https://www.tira.go.tz/uploads/documents/en-1702451125-TiraAnnualReport2005.pdf,,,
 annual_report,2004,,direct,https://www.tira.go.tz/uploads/documents/en-1702450764-TiraAnnualReport2004.pdf,,,
+quarterly_report,2021,4,direct,https://www.tira.go.tz/uploads/documents/en-1662556454-TANZANIA INSURANCE QUARTERLY PERFORMANCE STATISTICS.pdf,,,October-December 2021 (one quarter); TIRA lists it without a date
+quarterly_report,2020,1,direct,https://www.tira.go.tz/uploads/documents/en-1662555983-January-March 2020 - Tanzania Insurance Market Performance Report .pdf,,,January-March 2020
+quarterly_report,2019,3,direct,https://www.tira.go.tz/uploads/documents/en-1662555843-January-September 2019 - Tanzania Insurance Market Performance Report .pdf,,,January-September 2019 (year to date)
+regulator_accounts,2025,,direct,https://www.tira.go.tz/uploads/documents/en-1779019299-TIRA Audited Financials 2024-2025..pdf,,,Year ended 30 June 2025: the accounts of TIRA itself; scanned
+regulator_accounts,2024,,direct,https://www.tira.go.tz/uploads/documents/en-1749643745-TIRA Audited Financials 2023-2024.pdf,,,Year ended 30 June 2024: the accounts of TIRA itself; scanned
+regulator_accounts,2023,,direct,https://www.tira.go.tz/uploads/documents/en-1723824185-TIRA Audited Financials June 30 2023.pdf,,,Year ended 30 June 2023: the accounts of TIRA itself; scanned
+regulator_accounts,2022,,direct,https://www.tira.go.tz/uploads/documents/en-1723824112-TIRA Audited Financials June 30 2022.pdf,,,Year ended 30 June 2022: the accounts of TIRA itself; scanned
+regulator_accounts,2021,,direct,https://www.tira.go.tz/uploads/documents/en-1723823846-TIRA Audited Financials June 30 2021.pdf,,,Year ended 30 June 2021: the accounts of TIRA itself; scanned
