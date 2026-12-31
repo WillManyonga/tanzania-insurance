@@ -1,6 +1,6 @@
 # Validation summary - Tanzania (Tanzania Insurance Regulatory Authority (TIRA))
 
-- Source files: 22 downloaded, 0 listed but not available
+- Source files: 30 downloaded, 0 listed but not available
 - Tables seen: 87; read: 87; not understood: 0; errors: 0
 - Values extracted: 12436; on standard lines and measures: 10943
 - Unmapped company names: 0
